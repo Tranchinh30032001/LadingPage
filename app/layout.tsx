@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google"; // Dùng Inter cho phổ biến, hoặc Geist
+import { Inter } from "next/font/google";
 import "./globals.css";
 import { cn } from "@/lib/utils";
+import { Header } from "@/components/Header";
+import { Footer } from "@/components/Footer";
 
 const fontHeading = Inter({
   subsets: ["latin"],
@@ -18,7 +20,7 @@ export const metadata: Metadata = {
     template: "%s | Tên Công Ty",
     default: "Tên Công Ty - Giải pháp tối ưu cho bạn",
   },
-  description: "Mô tả ngắn gọn chuẩn SEO về sản phẩm/dịch vụ của landing page (khoảng 150-160 ký tự).",
+  description: "Mô tả ngắn gọn chuẩn SEO về sản phẩm/dịch vụ của landing page.",
   openGraph: {
     type: "website",
     locale: "vi_VN",
@@ -41,7 +43,9 @@ export default function RootLayout({
           fontBody.variable
         )}
       >
-        {children}
+        <Header />
+        <main>{children}</main>
+        <Footer />
       </body>
     </html>
   );
