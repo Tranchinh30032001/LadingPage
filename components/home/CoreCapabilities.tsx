@@ -62,14 +62,14 @@ export function CoreCapabilities() {
   };
 
   return (
-    <section className="py-20 bg-white">
+    <section className="py-10 bg-white">
       <div className="container">
         <FadeIn>
           <div className="flex flex-col items-center text-center mb-16 gap-4">
-            <h2 className="text-3xl font-bold uppercase tracking-wider text-zinc-600">
+            <h2 className="text-3xl font-bold uppercase text-zinc-600">
               Core Capabilities
             </h2>
-            <p className="text-lg font-medium text-zinc-500 max-w-3xl">
+            <p className="text-lg font-medium text-zinc-500">
               Explore the core keywords that define our expertise: from AI-driven smart manufacturing to high-precision engineering solutions
             </p>
           </div>
@@ -82,7 +82,7 @@ export function CoreCapabilities() {
               key={cap.title}
               className="bg-[#555555] rounded-lg p-8 flex flex-col items-center text-center shadow-lg"
             >
-              <h3 className="text-[#1DF659] font-bold text-xl uppercase mb-8 min-h-[56px] flex items-center justify-center">
+              <h3 className="text-primary font-bold text-xl uppercase mb-8 min-h-[56px] flex items-center justify-center">
                 {cap.title}
               </h3>
               <ul className="text-white space-y-2 text-sm leading-relaxed text-left w-full pl-4 list-disc marker:text-white">
@@ -93,18 +93,6 @@ export function CoreCapabilities() {
             </motion.div>
           ))}
         </StaggerContainer>
-
-        <FadeIn delay={0.4}>
-          <div className="flex justify-center">
-            <Button
-              asChild
-              size="lg"
-              className="bg-[#1DF659] text-black hover:bg-[#1DF659]/90 font-semibold text-lg px-12 py-6 rounded-md"
-            >
-              <Link href="/contact">Contact us</Link>
-            </Button>
-          </div>
-        </FadeIn>
       </div>
     </section>
   );

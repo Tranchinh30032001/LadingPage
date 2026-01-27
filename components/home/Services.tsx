@@ -69,14 +69,14 @@ const services = [
 
 export function Services() {
   return (
-    <section className="py-20 bg-white">
+    <section className="py-10 bg-white">
       <div className="container">
         <FadeIn>
           <div className="flex flex-col items-center text-center mb-16 gap-4">
-            <h2 className="text-3xl font-bold uppercase tracking-wider text-zinc-600">
+            <h2 className="text-3xl font-bold uppercase text-zinc-600">
               Services
             </h2>
-            <p className="text-lg font-medium text-zinc-500 max-w-2xl">
+            <p className="text-lg font-medium text-zinc-500">
               Innovating Software, Robotics, and Industrial Solutions Beyond Boundaries
             </p>
           </div>

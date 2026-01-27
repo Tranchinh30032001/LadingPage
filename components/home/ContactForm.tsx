@@ -15,14 +15,14 @@ export function ContactForm() {
   };
 
   return (
-    <section className="py-20 bg-[#f4f4f5]">
-      <div className="container max-w-4xl">
+    <section className="py-10 container bg-[#F6F6F6]">
+      <div className="max-w-4xl mx-auto">
         <FadeIn>
           <div className="flex flex-col items-center text-center mb-12 gap-4">
-            <h2 className="text-3xl font-bold uppercase tracking-wider text-[#1DF659]">
+            <h2 className="text-[1.75rem] font-bold uppercase text-primary">
               Let&apos;s Build Something Great Together
             </h2>
-            <p className="text-lg text-zinc-600 max-w-2xl">
+            <p className="text-sm font-medium text-zinc-500">
               Whatever your ambition, we&apos;d love to design and build your next big idea or lend a hand on an existing one.
             </p>
           </div>
@@ -93,7 +93,7 @@ export function ContactForm() {
               <Button
                 type="submit"
                 size="lg"
-                className="bg-zinc-500 hover:bg-zinc-600 text-white min-w-[200px] text-lg py-6"
+                className="btn-primary"
               >
                 Submit
               </Button>

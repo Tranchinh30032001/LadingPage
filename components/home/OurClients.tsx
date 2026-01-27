@@ -26,14 +26,14 @@ export function OurClients() {
   };
 
   return (
-    <section className="py-20 bg-zinc-50">
+    <section className="py-10 bg-white">
       <div className="container">
         <FadeIn>
           <div className="flex flex-col items-center text-center mb-16 gap-4">
-            <h2 className="text-3xl font-bold uppercase tracking-wider text-zinc-600">
+            <h2 className="text-3xl font-bold uppercase text-zinc-600">
               Our Clients
             </h2>
-            <p className="text-lg font-medium text-zinc-500 max-w-4xl">
+            <p className="text-lg font-medium text-zinc-500">
               We are proud to serve a diverse portfolio of 20+ Japanese enterprises operating across both Japan and Vietnam, spanning multiple high-tech domains such as Retails, Logistics, Health Care, Education, Semiconductors & Electronics, Precision Engineering, etc.
             </p>
           </div>
@@ -44,7 +44,7 @@ export function OurClients() {
             <motion.div
               variants={itemVariants}
               key={client.name}
-              className="relative w-full h-24 flex items-center justify-center p-4 grayscale transition-all duration-300 hover:grayscale-0 hover:scale-105"
+              className="relative w-full h-24 flex items-center justify-center p-4 transition-all duration-300 hover:scale-105"
             >
               <Image
                 src={client.src}

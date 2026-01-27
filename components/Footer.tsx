@@ -11,12 +11,12 @@ export function Footer() {
             <Link href="/" className="inline-block">
               <div className="relative w-fit">
                 <span className="text-5xl font-bold tracking-tighter text-white">
-                  VA<span className="text-[#1DF659]">IX</span>
+                  VA<span className="text-primary">IX</span>
                 </span>
                 {/* Decorative dots to match logo style */}
                 <div className="absolute -top-1 right-0 flex gap-0.5">
-                  <div className="w-1.5 h-1.5 rounded-full bg-[#1DF659]/80"></div>
-                  <div className="w-1.5 h-1.5 rounded-full bg-[#1DF659]"></div>
+                  <div className="w-1.5 h-1.5 rounded-full bg-primary/80"></div>
+                  <div className="w-1.5 h-1.5 rounded-full bg-primary"></div>
                 </div>
               </div>
             </Link>
@@ -26,35 +26,35 @@ export function Footer() {
           <div className="flex flex-col space-y-6">
             <div className="space-y-2">
               <h3 className="text-2xl font-light text-white">Contact</h3>
-              <div className="h-0.5 w-full bg-[#1DF659]"></div>
+              <div className="h-0.5 w-full bg-primary"></div>
             </div>
 
             <div className="space-y-4 text-sm md:text-base font-light">
               <div>
-                <p className="text-[#1DF659] mb-1">Email</p>
+                <p className="text-primary mb-1">Email</p>
                 <a
                   href="mailto:contact@vaixgroup.com"
-                  className="hover:text-[#1DF659] transition-colors"
+                  className="hover:text-primary transition-colors"
                 >
                   contact@vaixgroup.com
                 </a>
               </div>
 
               <div>
-                <p className="text-[#1DF659] mb-1">Vietnam</p>
+                <p className="text-primary mb-1">Vietnam</p>
                 <a
                   href="tel:+84333846868"
-                  className="hover:text-[#1DF659] transition-colors"
+                  className="hover:text-primary transition-colors"
                 >
                   (+84)333-84-6868
                 </a>
               </div>
 
               <div>
-                <p className="text-[#1DF659] mb-1">Japan</p>
+                <p className="text-primary mb-1">Japan</p>
                 <a
                   href="tel:+819099558079"
-                  className="hover:text-[#1DF659] transition-colors"
+                  className="hover:text-primary transition-colors"
                 >
                   (+81)909-955-8079
                 </a>
@@ -66,7 +66,7 @@ export function Footer() {
           <div className="flex flex-col space-y-6">
             <div className="space-y-2">
               <h3 className="text-2xl font-light text-white">Our Services</h3>
-              <div className="h-0.5 w-full bg-[#1DF659]"></div>
+              <div className="h-0.5 w-full bg-primary"></div>
             </div>
 
             <ul className="space-y-3 text-sm md:text-base font-light">
@@ -83,7 +83,7 @@ export function Footer() {
                 <li key={service}>
                   <Link
                     href="#"
-                    className="hover:text-[#1DF659] transition-colors"
+                    className="hover:text-primary transition-colors"
                   >
                     {service}
                   </Link>
@@ -96,12 +96,12 @@ export function Footer() {
           <div className="flex flex-col space-y-6">
             <div className="space-y-2">
               <h3 className="text-2xl font-light text-white">Our Offices</h3>
-              <div className="h-0.5 w-full bg-[#1DF659]"></div>
+              <div className="h-0.5 w-full bg-primary"></div>
             </div>
 
             <div className="space-y-6 text-sm md:text-base font-light">
               <div>
-                <p className="text-[#1DF659] uppercase mb-2">VAIX VIETNAM</p>
+                <p className="text-primary uppercase mb-2">VAIX VIETNAM</p>
                 <p>Phone: (+84)333-84-6868</p>
                 <p className="mt-1">
                   Address: No. 2A, Lane 4, Vong Thi, Tay Ho, Ha Noi, Vietnam
@@ -109,7 +109,7 @@ export function Footer() {
               </div>
 
               <div>
-                <p className="text-[#1DF659] uppercase mb-2">VAIX JAPAN</p>
+                <p className="text-primary uppercase mb-2">VAIX JAPAN</p>
                 <p>Phone: (+81)909-955-8079</p>
                 <p className="mt-1">
                   Address: Ryoka Building, 11th Floor, 4-6-2 Muromachi, Nihonbashi, Chuo-ku, Tokyo, Japan
@@ -126,7 +126,7 @@ export function Footer() {
           </p>
 
           <div className="flex items-center gap-4 order-1 md:order-2">
-            <span className="text-[#1DF659]">Connect us</span>
+            <span className="text-primary">Connect us</span>
             <div className="flex gap-4">
               <Link
                 href="#"
