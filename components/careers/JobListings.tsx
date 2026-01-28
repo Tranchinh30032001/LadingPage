@@ -7,10 +7,12 @@ import { Search } from "lucide-react";
 import { JobCard } from "./JobCard";
 import { Pagination } from "./Pagination";
 import { FadeIn, StaggerContainer } from "../ui/motion-wrapper";
+import Link from "next/link";
 
 interface Job {
   id: string;
   image: string;
+  slug: string;
   location: string;
   title: string;
   description: string;
@@ -21,6 +23,7 @@ export const JOBS_DATA: Job[] = [
   {
     id: "1",
     image: "/images/careers/card-careers1.png",
+    slug: "account-manager-vaix-japan",
     location: "Tokyo",
     title: "Account Manager, N2+",
     description:
@@ -30,6 +33,7 @@ export const JOBS_DATA: Job[] = [
   {
     id: "2",
     image: "/images/careers/card-careers1.png",
+    slug: "cpp-developer",
     location: "Hanoi",
     title: "C/C ++ Developer, N3+",
     description:
@@ -40,6 +44,7 @@ export const JOBS_DATA: Job[] = [
     id: "3",
     image: "/images/careers/card-careers1.png",
     location: "Hanoi",
+    slug: "project-manager-n2",
     title: "Project Manager - N2+",
     description:
       "Coordinate internal resources and third parties/vendors for the flawless execution of projects. Ensure that all ...",
@@ -48,6 +53,7 @@ export const JOBS_DATA: Job[] = [
   {
     id: "4",
     image: "/images/careers/card-careers1.png",
+    slug: "php-laravel-lead",
     location: "Hanoi",
     title: "PHP Laravel Lead",
     description:
@@ -57,6 +63,7 @@ export const JOBS_DATA: Job[] = [
   {
     id: "5",
     image: "/images/careers/card-careers1.png",
+    slug: "comtor-n2",
     location: "Hanoi",
     title: "Comtor, N2+",
     description:
@@ -66,6 +73,7 @@ export const JOBS_DATA: Job[] = [
   {
     id: "6",
     image: "/images/careers/card-careers1.png",
+    slug: "test-lead-it",
     location: "Hanoi",
     title: "Test Lead",
     description:
@@ -75,6 +83,7 @@ export const JOBS_DATA: Job[] = [
   {
     id: "7",
     image: "/images/careers/card-careers1.png",
+    slug: "react-native-developer",
     location: "Hanoi",
     title: "React Native Developer",
     description:
@@ -84,6 +93,7 @@ export const JOBS_DATA: Job[] = [
   {
     id: "8",
     image: "/images/careers/card-careers1.png",
+    slug: "python-developer",
     location: "Hanoi",
     title: "Python Developer",
     description:
@@ -93,6 +103,7 @@ export const JOBS_DATA: Job[] = [
   {
     id: "9",
     image: "/images/careers/card-careers1.png",
+    slug: "cpp-developer",
     location: "Hanoi",
     title: "CAD Engineer, N2+",
     description:
@@ -102,6 +113,7 @@ export const JOBS_DATA: Job[] = [
   {
     id: "10",
     image: "/images/careers/card-careers1.png",
+    slug: "c-plus-plus-fresher",
     location: "Hanoi",
     title: "C C++ Fresher",
     description:
@@ -111,6 +123,7 @@ export const JOBS_DATA: Job[] = [
   {
     id: "11",
     image: "/images/careers/card-careers1.png",
+    slug: "flutter-developer",
     location: "Hanoi",
     title: "Flutter Developer",
     description:
@@ -120,96 +133,7 @@ export const JOBS_DATA: Job[] = [
   {
     id: "12",
     image: "/images/careers/card-careers1.png",
-    location: "Hanoi",
-    title: "JavaScript Developer",
-    description:
-      "Develop performant backend according to BA requirements. Design and develop a integrated audience layout on vietnamese ...",
-    href: "/careers/javascript-developer"
-  },
-  {
-    id: "13",
-    image: "/images/careers/card-careers1.png",
-    location: "Hanoi",
-    title: "JavaScript Developer",
-    description:
-      "Develop performant backend according to BA requirements. Design and develop a integrated audience layout on vietnamese ...",
-    href: "/careers/javascript-developer"
-  },
-  {
-    id: "14",
-    image: "/images/careers/card-careers1.png",
-    location: "Hanoi",
-    title: "JavaScript Developer",
-    description:
-      "Develop performant backend according to BA requirements. Design and develop a integrated audience layout on vietnamese ...",
-    href: "/careers/javascript-developer"
-  },
-  {
-    id: "15",
-    image: "/images/careers/card-careers1.png",
-    location: "Hanoi",
-    title: "JavaScript Developer",
-    description:
-      "Develop performant backend according to BA requirements. Design and develop a integrated audience layout on vietnamese ...",
-    href: "/careers/javascript-developer"
-  },
-  {
-    id: "16",
-    image: "/images/careers/card-careers1.png",
-    location: "Hanoi",
-    title: "JavaScript Developer",
-    description:
-      "Develop performant backend according to BA requirements. Design and develop a integrated audience layout on vietnamese ...",
-    href: "/careers/javascript-developer"
-  },
-  {
-    id: "17",
-    image: "/images/careers/card-careers1.png",
-    location: "Hanoi",
-    title: "JavaScript Developer",
-    description:
-      "Develop performant backend according to BA requirements. Design and develop a integrated audience layout on vietnamese ...",
-    href: "/careers/javascript-developer"
-  },
-  {
-    id: "18",
-    image: "/images/careers/card-careers1.png",
-    location: "Hanoi",
-    title: "JavaScript Developer",
-    description:
-      "Develop performant backend according to BA requirements. Design and develop a integrated audience layout on vietnamese ...",
-    href: "/careers/javascript-developer"
-  },
-  {
-    id: "19",
-    image: "/images/careers/card-careers1.png",
-    location: "Hanoi",
-    title: "JavaScript Developer",
-    description:
-      "Develop performant backend according to BA requirements. Design and develop a integrated audience layout on vietnamese ...",
-    href: "/careers/javascript-developer"
-  },
-  {
-    id: "20",
-    image: "/images/careers/card-careers1.png",
-    location: "Hanoi",
-    title: "JavaScript Developer",
-    description:
-      "Develop performant backend according to BA requirements. Design and develop a integrated audience layout on vietnamese ...",
-    href: "/careers/javascript-developer"
-  },
-  {
-    id: "21",
-    image: "/images/careers/card-careers1.png",
-    location: "Hanoi",
-    title: "JavaScript Developer",
-    description:
-      "Develop performant backend according to BA requirements. Design and develop a integrated audience layout on vietnamese ...",
-    href: "/careers/javascript-developer"
-  },
-  {
-    id: "22",
-    image: "/images/careers/card-careers1.png",
+    slug: "javascript-developer",
     location: "Hanoi",
     title: "JavaScript Developer",
     description:
@@ -223,7 +147,7 @@ const ITEMS_PER_PAGE = 6;
 export function JobListings() {
   const [searchQuery, setSearchQuery] = useState("");
   const [currentPage, setCurrentPage] = useState(1);
-  const [selectedJobId, setSelectedJobId] = useState<string | null>("2");
+  // const [selectedJobId, setSelectedJobId] = useState<string | null>("2");
 
   const filteredJobs = useMemo(() => {
     if (!searchQuery.trim()) return JOBS_DATA;
@@ -245,7 +169,7 @@ export function JobListings() {
 
   const handlePageChange = (page: number) => {
     setCurrentPage(page);
-    window.scrollTo({ top: 700, behavior: "smooth" });
+    window.scrollTo({ top: 800, behavior: "smooth" });
   };
 
   const handleSearch = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -279,24 +203,14 @@ export function JobListings() {
         >
           {paginatedJobs.map((job, index) => (
             <FadeIn key={job.id} delay={index * 0.05} direction="up">
-              <div
-                onClick={() => setSelectedJobId(job.id)}
-                onKeyDown={(e) => {
-                  if (e.key === "Enter" || e.key === " ") {
-                    setSelectedJobId(job.id);
-                  }
-                }}
-                className="cursor-pointer"
-              >
+              <Link href={`/careers/${job.slug}`} className="cursor-pointer">
                 <JobCard
                   image={job.image}
                   location={job.location}
                   title={job.title}
                   description={job.description}
-                  href={job.href}
-                  isSelected={selectedJobId === job.id}
                 />
-              </div>
+              </Link>
             </FadeIn>
           ))}
         </StaggerContainer>
