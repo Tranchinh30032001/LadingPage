@@ -11,7 +11,6 @@ const navItems = [
   { id: "philosophy", label: "Our Philosophy" },
   { id: "tie-up", label: "Capital Tie-up with Systems Nakashima" },
   { id: "management-board", label: "Management Board" },
-  { id: "contact", label: "Contact" },
 ]
 
 export function CompanyNavigation() {

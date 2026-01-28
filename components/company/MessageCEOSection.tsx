@@ -5,28 +5,25 @@ import { FadeIn, ScaleIn } from "@/components/ui/motion-wrapper"
 export function MessageCEOSection() {
   return (
     <section id="message" className="scroll-mt-24 container">
-      <FadeIn>
-        <h2 className="text-2xl font-bold text-gray-700 mb-8">Message from the CEO</h2>
-      </FadeIn>
-
       <div className="grid md:grid-cols-2 gap-8 items-start">
-        <FadeIn className="space-y-6" delay={0.1}>
-          <h3 className="text-lg font-bold text-[oklch(0.646_0.222_41.116)]">
-            &quot;Bridging Engineering Excellence with Client Success&quot;
+        {/* Left: Message Content with Background */}
+        <FadeIn className="bg-[#F6F6F6] p-6 md:p-8 rounded-lg space-y-6" delay={0.1}>
+          <h2 className="text-2xl font-bold text-gray-700">Message from the CEO</h2>
+
+          <h3 className="text-sm font-bold text-primary">
+            &quot;Client Success Above All – Empowered by AI, Driven by Trust&quot;
           </h3>
 
           <div className="text-sm text-gray-600 space-y-4 leading-relaxed">
             <p>
-              As the founder of VAIX, my journey began at Hanoi University of Science and Technology (HUST), where I built a solid foundation in engineering passion and technical discipline. This path led me to Japan, where I spent 10 years at leading semiconductor corporations, specializing in the development of sophisticated industrial robotics.
+              My journey began at Hanoi University of Science and Technology (HUST), where I forged a foundation in technical discipline. With 10 years of experience in Japan&apos;s semiconductor and robotics industry, I have always believed in one principle: Technology must solve real-world problems.
             </p>
             <p>
-              Through a decade of working in the heart of the world's most demanding industry, I learned that technology is only as valuable as the trust it builds. This experience shaped our core philosophy: &quot;Client Success Above All.&quot;
+              At VAIX, we are moving beyond traditional IT outsourcing. In this new era, we integrate AI Solutions into the core of every project to enhance efficiency and create breakthrough value for our Japanese partners. We combine the rigorous precision of Japan with the high-speed AI innovation of Vietnam.
             </p>
             <p>
-              At VAIX, we don't just provide outsourcing services; we provide peace of mind. By blending the rigorous quality standards of Japan with the creative agility of Vietnamese engineers, we deliver solutions that are not only technically superior but also deeply aligned with our clients' business goals.
-            </p>
-            <p>
-              Whether you are in Japan or Vietnam, we are committed to being your most reliable partner in the digital and automation era. We listen, we understand, and we execute with the precision of a master engineer.
+              Our philosophy is simple: &quot;Client Success Above All.&quot; We don&apos;t just deliver software; we deliver &quot;Peace of Mind&quot; through technical mastery and absolute reliability.
+              In the age of AI, VAIX is committed to being your most trusted technical partner. We listen, we understand, and we execute with precision.
             </p>
             <p className="italic pt-4">
               Hanoi, January 6th, 2026
@@ -34,12 +31,17 @@ export function MessageCEOSection() {
           </div>
         </FadeIn>
 
-        <ScaleIn className="flex flex-col items-center" delay={0.2}>
-          <div className="relative w-full aspect-[3/4] max-w-sm rounded overflow-hidden shadow-lg bg-gray-200 mb-4">
+        {/* Right: CEO Image */}
+        <ScaleIn className="flex flex-col items-center justify-center" delay={0.3}>
+          <div className="relative w-full aspect-[3/4] max-w-sm rounded-lg overflow-hidden shadow-lg bg-gray-200 mb-4">
             {/* Replace with actual CEO image */}
-            <div className="absolute inset-0 flex items-center justify-center text-gray-400">
-              CEO Image
-            </div>
+            {/* <Image
+              src="/hero-image.png"
+              alt="Corporate team collaboration"
+              fill
+              className="object-cover"
+              priority
+            /> */}
           </div>
           <div className="text-center">
             <h4 className="text-xl font-bold text-gray-800">NGUYEN VIET HUNG</h4>

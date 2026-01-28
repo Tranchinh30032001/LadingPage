@@ -1,7 +1,7 @@
 'use client'
 
 import Image from "next/image";
-import { FadeIn, StaggerContainer } from "@/components/ui/motion-wrapper";
+import { FadeIn } from "@/components/ui/motion-wrapper";
 import { motion } from "framer-motion";
 
 const clients = [
@@ -19,17 +19,65 @@ const clients = [
   { name: "Antech", src: "/images/home/antech.svg", width: 180, height: 45 },
 ];
 
-export function OurClients() {
-  const itemVariants = {
-    hidden: { opacity: 0, scale: 0.8 },
-    visible: { opacity: 1, scale: 1, transition: { duration: 0.5 } },
-  };
+// Split clients into 3 rows
+const row1 = clients.slice(0, 4);
+const row2 = clients.slice(4, 8);
+const row3 = clients.slice(8, 12);
+
+interface InfiniteRowProps {
+  items: typeof clients;
+  direction?: "left" | "right";
+  duration?: number;
+}
+
+function InfiniteRow({ items, direction = "left", duration = 25 }: InfiniteRowProps) {
+  // Duplicate items for seamless loop
+  const duplicatedItems = [...items, ...items, ...items];
+
+  const animateX = direction === "left"
+    ? [0, "-33.33%"]
+    : ["-33.33%", 0];
 
   return (
-    <section className="py-10 bg-white">
+    <div className="relative w-full overflow-hidden">
+      <motion.div
+        className="flex gap-8 md:gap-12"
+        animate={{ x: animateX }}
+        transition={{
+          x: {
+            repeat: Infinity,
+            repeatType: "loop",
+            duration: duration,
+            ease: "linear",
+          },
+        }}
+      >
+        {duplicatedItems.map((client, index) => (
+          <motion.div
+            key={`${client.name}-${index}`}
+            className="flex-shrink-0 w-[180px] md:w-[220px] h-20 flex items-center justify-center p-4"
+            whileHover={{ scale: 1.1 }}
+          >
+            <Image
+              src={client.src}
+              alt={`${client.name} logo`}
+              width={client.width}
+              height={client.height}
+              className="max-h-14 w-auto object-contain"
+            />
+          </motion.div>
+        ))}
+      </motion.div>
+    </div>
+  );
+}
+
+export function OurClients() {
+  return (
+    <section className="py-10 bg-white overflow-hidden">
       <div className="container">
         <FadeIn>
-          <div className="flex flex-col items-center text-center mb-16 gap-4">
+          <div className="flex flex-col items-center text-center mb-12 gap-4">
             <h2 className="text-3xl font-bold uppercase text-zinc-600">
               Our Clients
             </h2>
@@ -39,23 +87,12 @@ export function OurClients() {
           </div>
         </FadeIn>
 
-        <StaggerContainer className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8 md:gap-12 items-center justify-items-center">
-          {clients.map((client) => (
-            <motion.div
-              variants={itemVariants}
-              key={client.name}
-              className="relative w-full h-24 flex items-center justify-center p-4 transition-all duration-300 hover:scale-105"
-            >
-              <Image
-                src={client.src}
-                alt={`${client.name} logo`}
-                width={client.width}
-                height={client.height}
-                className="max-h-16 w-auto object-contain"
-              />
-            </motion.div>
-          ))}
-        </StaggerContainer>
+        {/* 3 Row Infinite Carousel */}
+        <div className="space-y-8">
+          <InfiniteRow items={row1} direction="left" duration={25} />
+          <InfiniteRow items={row2} direction="right" duration={20} />
+          <InfiniteRow items={row3} direction="left" duration={30} />
+        </div>
       </div>
     </section>
   );

@@ -14,7 +14,7 @@ export const metadata = {
 
 export default function CompanyPage() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-between gap-20 bg-zinc-50 dark:bg-black">
+    <main className="flex min-h-screen flex-col items-center justify-between gap-10 bg-zinc-50 dark:bg-black">
       <CompanyIntroSection />
       <AboutSection />
       <MessageCEOSection />
