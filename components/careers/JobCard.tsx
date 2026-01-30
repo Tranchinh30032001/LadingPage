@@ -48,7 +48,9 @@ export function JobCard({
         {/* Button */}
         <div className="mt-2 flex justify-center">
           <Button asChild className="rounded-[5px] mt-3 px-8 text-[#565656] font-medium">
-            <a href={href}>Learn more</a>
+            <a href={href} aria-label="Learn more">
+              Learn more
+            </a>
           </Button>
         </div>
       </div>

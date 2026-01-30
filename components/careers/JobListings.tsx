@@ -203,14 +203,13 @@ export function JobListings() {
         >
           {paginatedJobs.map((job, index) => (
             <FadeIn key={job.id} delay={index * 0.05} direction="up">
-              <Link href={`/careers/${job.slug}`} className="cursor-pointer">
-                <JobCard
-                  image={job.image}
-                  location={job.location}
-                  title={job.title}
-                  description={job.description}
-                />
-              </Link>
+              <JobCard
+                image={job.image}
+                location={job.location}
+                title={job.title}
+                description={job.description}
+                href={`/careers/${job.slug}`}
+              />
             </FadeIn>
           ))}
         </StaggerContainer>
