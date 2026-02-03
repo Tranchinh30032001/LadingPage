@@ -304,5 +304,27 @@
         "description": "We are a family with a shared goal to bring technology for life. As a team, we work, we grow, and we have fun together !"
       }
     }
+  },
+  "contact": {
+    "title": "Connect with us now !",
+    "description": "Thank you for your interest in our services. We look forward to supporting you with professionalism and dedication !",
+    "form": {
+      "title": "Fill out the below form and we will get in touch with you shortly !",
+      "checkboxes": {
+        "costEstimation": "Request for an Cost Estimation / IT Consulting",
+        "visitOffice": "Request to visit our Office"
+      },
+      "fields": {
+        "fullName": "Full name",
+        "email": "Email",
+        "phoneNumber": "Phone number",
+        "role": "Role",
+        "company": "Company",
+        "location": "Location",
+        "message": "How can we help you?"
+      },
+      "attachFile": "Attach File",
+      "submit": "Send"
+    }
   }
 }

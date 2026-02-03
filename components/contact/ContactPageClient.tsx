@@ -4,7 +4,32 @@ import { useState } from "react";
 import { Phone, Mail, MapPin, Paperclip } from "lucide-react";
 import { FadeIn } from "@/components/ui/motion-wrapper";
 
-export default function ContactPage() {
+interface ContactPageProps {
+  translations: {
+    title: string;
+    description: string;
+    form: {
+      title: string;
+      checkboxes: {
+        costEstimation: string;
+        visitOffice: string;
+      };
+      fields: {
+        fullName: string;
+        email: string;
+        phoneNumber: string;
+        role: string;
+        company: string;
+        location: string;
+        message: string;
+      };
+      attachFile: string;
+      submit: string;
+    };
+  };
+}
+
+export default function ContactPageClient({ translations: t }: ContactPageProps) {
   const [formData, setFormData] = useState({
     requestType: [] as string[],
     fullName: "",
@@ -60,11 +85,10 @@ export default function ContactPage() {
             <div className="space-y-8">
               <div>
                 <h1 className="text-3xl md:text-4xl font-bold text-primary mb-4">
-                  Connect with us now !
+                  {t.title}
                 </h1>
                 <p className="text-sm text-muted-foreground leading-relaxed">
-                  Thank you for your interest in our services. We look forward to
-                  supporting you with professionalism and dedication !
+                  {t.description}
                 </p>
               </div>
 
@@ -110,7 +134,7 @@ export default function ContactPage() {
           <FadeIn delay={0.2}>
             <div className="bg-[#F5F5F5] rounded-2xl p-8 md:p-12">
               <h2 className="text-xl font-bold text-[#4A4A4A] mb-8 text-center">
-                Fill out the below form and we will get in touch with you shortly !
+                {t.form.title}
               </h2>
 
               <form onSubmit={handleSubmit} className="space-y-5">
@@ -124,7 +148,7 @@ export default function ContactPage() {
                       className="w-5 h-5 mt-0.5 rounded border-2 border-gray-400 text-primary focus:ring-2 focus:ring-primary/20"
                     />
                     <span className="text-sm text-[#6B6B6B] leading-relaxed">
-                      Request for an Cost Estimation / IT Consulting
+                      {t.form.checkboxes.costEstimation}
                     </span>
                   </label>
 
@@ -136,7 +160,7 @@ export default function ContactPage() {
                       className="w-5 h-5 mt-0.5 rounded border-2 border-gray-400 text-primary focus:ring-2 focus:ring-primary/20"
                     />
                     <span className="text-sm text-[#6B6B6B] leading-relaxed">
-                      Request to visit our Office
+                      {t.form.checkboxes.visitOffice}
                     </span>
                   </label>
                 </div>
@@ -146,7 +170,7 @@ export default function ContactPage() {
                   <input
                     type="text"
                     name="fullName"
-                    placeholder="Full name"
+                    placeholder={t.form.fields.fullName}
                     value={formData.fullName}
                     onChange={handleInputChange}
                     className="w-full px-4 py-3 bg-white border border-gray-300 rounded-lg text-sm text-[#4A4A4A] placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all"
@@ -156,7 +180,7 @@ export default function ContactPage() {
                   <input
                     type="email"
                     name="email"
-                    placeholder="Email"
+                    placeholder={t.form.fields.email}
                     value={formData.email}
                     onChange={handleInputChange}
                     className="w-full px-4 py-3 bg-white border border-gray-300 rounded-lg text-sm text-[#4A4A4A] placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all"
@@ -166,7 +190,7 @@ export default function ContactPage() {
                   <input
                     type="tel"
                     name="phoneNumber"
-                    placeholder="Phone number"
+                    placeholder={t.form.fields.phoneNumber}
                     value={formData.phoneNumber}
                     onChange={handleInputChange}
                     className="w-full px-4 py-3 bg-white border border-gray-300 rounded-lg text-sm text-[#4A4A4A] placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all"
@@ -175,7 +199,7 @@ export default function ContactPage() {
                   <input
                     type="text"
                     name="role"
-                    placeholder="Role"
+                    placeholder={t.form.fields.role}
                     value={formData.role}
                     onChange={handleInputChange}
                     className="w-full px-4 py-3 bg-white border border-gray-300 rounded-lg text-sm text-[#4A4A4A] placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all"
@@ -184,7 +208,7 @@ export default function ContactPage() {
                   <input
                     type="text"
                     name="company"
-                    placeholder="Company"
+                    placeholder={t.form.fields.company}
                     value={formData.company}
                     onChange={handleInputChange}
                     className="w-full px-4 py-3 bg-white border border-gray-300 rounded-lg text-sm text-[#4A4A4A] placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all"
@@ -193,7 +217,7 @@ export default function ContactPage() {
                   <input
                     type="text"
                     name="location"
-                    placeholder="Location"
+                    placeholder={t.form.fields.location}
                     value={formData.location}
                     onChange={handleInputChange}
                     className="w-full px-4 py-3 bg-white border border-gray-300 rounded-lg text-sm text-[#4A4A4A] placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all"
@@ -201,7 +225,7 @@ export default function ContactPage() {
 
                   <textarea
                     name="message"
-                    placeholder="How can we help you?"
+                    placeholder={t.form.fields.message}
                     value={formData.message}
                     onChange={handleInputChange}
                     rows={4}
@@ -213,7 +237,7 @@ export default function ContactPage() {
                 <div className="pt-2">
                   <label className="inline-flex items-center gap-2 px-5 py-2.5 border-2 border-gray-300 rounded-lg text-sm text-[#6B6B6B] cursor-pointer hover:bg-white hover:border-gray-400 transition-all">
                     <Paperclip className="h-4 w-4" />
-                    <span>Attach File</span>
+                    <span>{t.form.attachFile}</span>
                     <input
                       type="file"
                       onChange={handleFileChange}
@@ -233,7 +257,7 @@ export default function ContactPage() {
                     type="submit"
                     className="px-12 py-3 bg-primary text-black font-semibold rounded-lg hover:bg-primary/80 hover:shadow-lg transition-all duration-300 transform hover:scale-105"
                   >
-                    Send
+                    {t.form.submit}
                   </button>
                 </div>
               </form>

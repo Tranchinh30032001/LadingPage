@@ -304,5 +304,27 @@
         "description": "Chúng tôi là một gia đình với mục tiêu chung là mang công nghệ vào cuộc sống. Với tư cách là một đội, chúng tôi làm việc, chúng tôi phát triển và chúng tôi vui vẻ cùng nhau !"
       }
     }
+  },
+  "contact": {
+    "title": "Kết nối với chúng tôi ngay !",
+    "description": "Cảm ơn bạn đã quan tâm đến dịch vụ của chúng tôi. Chúng tôi mong được hỗ trợ bạn với sự chuyên nghiệp và tận tâm !",
+    "form": {
+      "title": "Điền vào biểu mẫu bên dưới và chúng tôi sẽ liên hệ với bạn trong thời gian sớm nhất !",
+      "checkboxes": {
+        "costEstimation": "Yêu cầu Ước tính Chi phí / Tư vấn CNTT",
+        "visitOffice": "Yêu cầu tham quan Văn phòng"
+      },
+      "fields": {
+        "fullName": "Họ và tên",
+        "email": "Email",
+        "phoneNumber": "Số điện thoại",
+        "role": "Chức vụ",
+        "company": "Công ty",
+        "location": "Địa điểm",
+        "message": "Chúng tôi có thể giúp gì cho bạn?"
+      },
+      "attachFile": "Đính kèm Tệp",
+      "submit": "Gửi"
+    }
   }
 }

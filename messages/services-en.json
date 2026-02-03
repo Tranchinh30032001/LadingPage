@@ -8,6 +8,77 @@
     "seo": {
       "title": "Offshore Development Center (ODC) Services | VAIX",
       "description": "Build your dedicated development team in Vietnam. Cost-effective offshore software development with skilled engineers."
+    },
+    "detail": {
+      "whatIsOdc": {
+        "title": "What is ODC?",
+        "definition": {
+          "subtitle": "Definition",
+          "text": "ODC stands for Offshore Development Center. It is a long-term outsourcing model where a dedicated software development team is set up offshore to work exclusively for a client. The team operates as an extension of the client's in-house organization, following the same processes, standards, and working culture."
+        },
+        "whoShouldUse": {
+          "subtitle": "Who Should Use ODC?",
+          "text": "ODC is suitable for companies that require continuous software development, long-term resource stability, and scalable engineering capacity. It is ideal for enterprises, startups, and organizations looking to reduce operational costs while maintaining quality and control. Companies expanding digital products or modernizing legacy systems can greatly benefit from the ODC model."
+        },
+        "prosAndCons": {
+          "subtitle": "Pros and Cons",
+          "pros": "ODC provides cost efficiency, stable and dedicated teams, flexible scaling, and strong process control. It enables long-term collaboration and knowledge retention, leading to higher productivity and consistent quality.",
+          "cons": "Initial setup may require time for alignment and onboarding, and effective communication management is essential to overcome time zone and cultural differences."
+        }
+      },
+      "whyVaix": {
+        "title": "Why VAIX?",
+        "items": [
+          {
+            "title": "Cost saving",
+            "description": "Saving 35%-50% compared to onsite team."
+          },
+          {
+            "title": "Smooth Communication",
+            "description": "Our BrSEs act as your cultural and technical translators, ensuring requirements are captured perfectly in Japanese."
+          },
+          {
+            "title": "Elite Talents",
+            "description": "We recruit top-tier graduates, mostly from HUST, ensuring high logical thinking and technical agility."
+          },
+          {
+            "title": "Flexibility Scaling",
+            "description": "You can quickly scale up or down as needed without concerns about fixed overhead costs."
+          }
+        ]
+      },
+      "offshoreServices": {
+        "title": "Our Offshore Services",
+        "items": [
+          {
+            "title": "Offshore Mobile App Development"
+          },
+          {
+            "title": "Offshore Web & Web App Development"
+          },
+          {
+            "title": "Offshore ERP/MES Development"
+          },
+          {
+            "title": "Offshore Testing"
+          },
+          {
+            "title": "Offshore Robotics Development"
+          },
+          {
+            "title": "Offshore CAD/CAM Design"
+          },
+          {
+            "title": "Offshore VR/AR Development"
+          },
+          {
+            "title": "Offshore AI Development"
+          },
+          {
+            "title": "Offshore Product Development"
+          }
+        ]
+      }
     }
   },
   "web-development": {
@@ -18,6 +89,69 @@
     "seo": {
       "title": "Web & Web App Development Services | VAIX",
       "description": "Custom web application development using React, Next.js, and modern technologies. Scalable and performant solutions."
+    },
+    "detail": {
+      "whyVaix": {
+        "title": "Why VAIX?",
+        "items": [
+          {
+            "title": "Cost optimization",
+            "description": "Saving 35%-50% compared to onsite team."
+          },
+          {
+            "title": "One-time Delivery",
+            "description": "We deliver development projects based on clearly defined scope, schedule, and quality requirements."
+          },
+          {
+            "title": "Diverse development engagement models",
+            "description": "We offer diverse development engagement models to flexibly meet different project scopes, timelines, and business needs"
+          },
+          {
+            "title": "Improvement Capability",
+            "description": "We design the web & web apps that are able to improve to enhance performance, usability, and long-term stability."
+          }
+        ]
+      },
+      "tailorMade": {
+        "title": "Tailor-made Web Solutions",
+        "paragraphs": [
+          "We provide web and web application development services for Japanese enterprises both in Japan and in Vietnam, focusing on flexible responses to individual business requirements. As a compact and dedicated outsourcing team, we work closely with our clients to develop corporate websites that emphasize clarity, usability, and reliability, as well as practical web applications that support daily operations and internal workflows.",
+          "Our development approach prioritizes simple and maintainable designs, ensuring long-term usability and scalability. We carefully follow agreed specifications, schedules, and quality standards throughout each project. Clear communication and shared understanding are maintained to avoid risks and misunderstandings. Security, system stability, and operational continuity are always taken into consideration. Through continuous support and post-release maintenance, we aim to build long-term, trusted partnerships with our Japanese clients."
+        ]
+      },
+      "kintone": {
+        "title": "Kintone Customization",
+        "whatIsKintone": {
+          "subtitle": "What is Kintone?",
+          "text": "Kintone is a web database type business application construction cloud service provided by Cybozu, Inc. Applications such as project management, progress management, and daily report management can be created without programming. Business owners can modify it as necessary, and it is possible to operate the application more in line with the business. It also can house SNS that activates connections between employees; so you can quickly share information within your team or your corporation."
+        },
+        "whatVaixCanDo": {
+          "subtitle": "What VAIX can do?",
+          "items": [
+            "API Integration: Connecting Kintone with your existing ERP or external web services.",
+            "Plugin Development: Creating custom features that the standard Kintone platform lacks.",
+            "JavaScript/CSS Customization: Overhauling the UI/UX to match your professional branding."
+          ]
+        },
+        "process": {
+          "subtitle": "Process of developing a Kintone application",
+          "items": [
+            {
+              "title": "Create",
+              "description": "Build an app from scratch or use one of available templates for sales, admin, HR, and more. If you need help to customize your Kintone application, feel free to discuss with us anytime."
+            },
+            {
+              "title": "Use",
+              "description": "Once your apps are built, you can track your data through custom views to see the metrics that matter most for your bottom line. If necessary, you can even request us to add custom workflows to effectively manage your tasks."
+            },
+            {
+              "title": "Optimize",
+              "description": "After using the app, if you need to change a workflow or update the information of your database app, we can support you to redesign and relaunch the app that best suits your company."
+            }
+          ]
+        },
+        "videoTitle": "Kintone Introduction Video"
+      }
     }
   },
   "mobile-app": {
@@ -28,6 +162,49 @@
     "seo": {
       "title": "Mobile App Development Services | VAIX",
       "description": "iOS and Android app development. Native and cross-platform solutions using React Native and Flutter."
+    },
+    "detail": {
+      "whyVaix": {
+        "title": "Why VAIX?",
+        "items": [
+          {
+            "title": "End-to-End Support",
+            "description": "From concept consulting to App Store/Google Play submission."
+          },
+          {
+            "title": "QA Excellence",
+            "description": "We have a total array of standard devices to ensure compatibility across all screen sizes and OS version."
+          },
+          {
+            "title": "Post-Launch Companion",
+            "description": "We provide continuous updates to keep up with new OS releases."
+          },
+          {
+            "title": "Latest Technology Adoption",
+            "description": "We always keep up-to-date with the latest technologies to improve development efficiency, system stability and long-term maintainability."
+          }
+        ]
+      },
+      "developmentProcess": {
+        "title": "Mobile App Development Process"
+      },
+      "coreServices": {
+        "title": "Core Services",
+        "items": [
+          {
+            "title": "Native App Development",
+            "description": "iOS and Android-based Mobile App Development & Maintenance. VAIX provides full-scale native mobile app development services. Our Mobile App experts combine sophisticated tools and components, flexible user-friendly approaches to design apps that can easily be navigated with comfort and ease by any customers."
+          },
+          {
+            "title": "Hybrid App Development",
+            "description": "The demand for cross-platform functional applications continues to grow, and Hybrid helps save time from developing this alike for any new platforms coupled to maximise the promotion of Multiple Applications, which leave room to target larger audience and boost performance for mobile environments."
+          },
+          {
+            "title": "App Maintenance & Support",
+            "description": "We will help to upgrade old apps to modern versions and maintain the next wave of applications on on-going after launch by monitoring performance, fixing bugs, covering tech new, migrating to new languages or better cloud and supporting small later needs and business-focused."
+          }
+        ]
+      }
     }
   },
   "erp-mes": {
@@ -38,6 +215,103 @@
     "seo": {
       "title": "ERP & MES Development Services | VAIX",
       "description": "Custom ERP and MES solutions for manufacturing and enterprise. Optimize your business processes."
+    },
+    "detail": {
+      "whyVaix": {
+        "title": "Why VAIX?",
+        "items": [
+          {
+            "title": "Japanese Quality Standards",
+            "description": "We don't just write code: we build solutions with adherence to the highest QAQC standards required by Japanese stakeholders."
+          },
+          {
+            "title": "Deep Integration Expertise",
+            "description": "We bridge the gap between IT and OT (Information Technology / Operational Technology), ensuring your ERP seamlessly to factory operations and PLCs systems."
+          },
+          {
+            "title": "Post-Launch Companion",
+            "description": "We provide continuous support including bug fixes and upgrading after delivery."
+          },
+          {
+            "title": "Optimized Cost-to-Quality Ratio",
+            "description": "High-level Vietnamese engineering talent paired with fast, agile project management (Agile/Waterfall) tailored by Japanese expectation."
+          }
+        ]
+      },
+      "whatIsErpMes": {
+        "title": "What is ERP and MES?",
+        "definition": {
+          "subtitle": "Definition",
+          "erp": "ERP (Enterprise Resource Planning) is an integrated system that manages and automates core business processes such as finance, procurement, sales, inventory, and human resources. ERP provides a centralized view of business operations, enabling better data sharing, resource optimization, and decision-making across an entire organization.",
+          "mes": "MES (Manufacturing Execution System) is a system that monitors, controls, and optimizes manufacturing operations at the shop floor in real-time. MES connects production planning with actual execution, ensuring accuracy, traceability, and production efficiency."
+        },
+        "comparison": {
+          "subtitle": "Comparison between ERP & MES",
+          "headers": [
+            "Criteria",
+            "ERP System",
+            "MES System"
+          ],
+          "rows": [
+            {
+              "criteria": "Role",
+              "erp": "Strategic Command",
+              "mes": "Front-line Execution"
+            },
+            {
+              "criteria": "Time Horizon",
+              "erp": "Periodic (Days/Months)",
+              "mes": "Real-time (Seconds/Minutes)"
+            },
+            {
+              "criteria": "Data Touch",
+              "erp": "Financials, Orders, Logistics",
+              "mes": "Machine status, WIP Parameters"
+            },
+            {
+              "criteria": "Primary Goal",
+              "erp": "Resource & Cost Optimization",
+              "mes": "Productivity & Quality Excellence"
+            }
+          ]
+        },
+        "challenge": {
+          "subtitle": "The Core Challenge: The \"Black Hole\" in Production",
+          "description": "While many Japanese manufacturers in Vietnam or abroad struggle to meet tough productivity despite having management systems in place?",
+          "issues": [
+            {
+              "title": "The Information Gap",
+              "text": "ERP knows the schedule for 1,000+ units. But if data doesn't flow, plans and realities diverge. Value is lost."
+            },
+            {
+              "title": "Down-Line Black Hole",
+              "text": "Physical workflow of data remains unsure when quality defects occur."
+            },
+            {
+              "title": "Traceability Issues",
+              "text": "Difficulty to traced manual process when defects occur: operator, time, or hidden issues."
+            },
+            {
+              "title": "Resource Waste",
+              "text": "Unskilled machine downtime causes detection late due to hidden issues."
+            }
+          ]
+        },
+        "solution": {
+          "subtitle": "Our Solution",
+          "erp": {
+            "title": "ERP (Enterprise Resource Planning) – The Strategic Brain",
+            "scope": "Finances, HR, Procurement, Sales, and Master Planning.",
+            "value": "Centralizes data across departments, ensuring transparency and compliance with strict Japanese accounting and management standards. It provides the \"big picture\" of the business."
+          },
+          "mes": {
+            "title": "MES (Manufacturing Execution System) – The Execution Muscle",
+            "scope": "Bridges the gap between ERP (Planned Environment/ERP) Execution and the factory floor, real-time monitoring and Quality Control.",
+            "value": "Directly supports Maneuver by eliminating waste (Muda), ensuring zero-defect production, and providing real-time feedback from the lines and operations.",
+            "moduleTitle": "MES Manufacturing Resource System"
+          }
+        }
+      }
     }
   },
   "robotics": {
@@ -48,6 +322,85 @@
     "seo": {
       "title": "Robotics Development Services | VAIX",
       "description": "Custom robotics and automation solutions. Industrial robots, ROS development, and intelligent systems."
+    },
+    "detail": {
+      "whyVaix": {
+        "title": "Why VAIX?",
+        "items": [
+          {
+            "title": "Advanced Kinematic Mastery",
+            "description": "Specialized expertise in 6-axis and n-axis systems, ensuring fluid movement across complex spatial coordinates."
+          },
+          {
+            "title": "High-Speed Accuracy",
+            "description": "Our controllers maintain micrometer-level precision even at peak operational velocities."
+          },
+          {
+            "title": "Seamless Integration",
+            "description": "Designed to plug into existing production lines with minimal downtime and maximum compatibility."
+          },
+          {
+            "title": "Robust Reliability",
+            "description": "Built to withstand 24/7 industrial cycles while reducing mechanical wear through optimized trajectory planning."
+          }
+        ]
+      },
+      "ourServices": {
+        "title": "Our services",
+        "items": [
+          {
+            "title": "Custom Control System Design",
+            "description": "Tailored architectures for specialized robots, including SCARA, Delta, and articulated 6-axis arms."
+          },
+          {
+            "title": "Motion Synchronization",
+            "description": "Advanced algorithms that ensure all axes work in perfect harmony, eliminating vibrations and lag."
+          },
+          {
+            "title": "Trajectory & Path Optimization",
+            "description": "Programming intelligent paths that reduce cycle times and energy consumption."
+          },
+          {
+            "title": "Firmware & Software Development",
+            "description": "Developing intuitive interfaces and real-time processing software for complex robotic tasks."
+          }
+        ]
+      },
+      "technologies": {
+        "title": "Technologies",
+        "headers": [
+          "Domain",
+          "Tools & Technologies",
+          "Purpose"
+        ],
+        "rows": [
+          {
+            "domain": "Mechanical Engineering",
+            "tools": "SolidWorks, Autodesk Fusion 360, CATIA",
+            "purpose": "3D modeling, structural analysis (FEA), and dynamic motion simulation for robotic linkages."
+          },
+          {
+            "domain": "Electrical & PCB Design",
+            "tools": "Altium Designer, EPLAN, KiCad",
+            "purpose": "Schematic design, PCB layout for custom controllers, and industrial electrical cabinet wiring."
+          },
+          {
+            "domain": "Core Programming",
+            "tools": "C, C++, Python, Linux (Ubuntu)",
+            "purpose": "High-performance firmware development, real-time processing, and AI integration for vision systems."
+          },
+          {
+            "domain": "Control Systems",
+            "tools": "MATLAB/Simulink, ROS/ROS2, PLC (Siemens/Beckhoff)",
+            "purpose": "Kinematic modeling, PID control tuning, and path planning for multi-axis synchronization."
+          },
+          {
+            "domain": "Industrial Communication",
+            "tools": "EtherCAT, CANopen, Modbus TCP/IP",
+            "purpose": "High-speed communication protocols to ensure sub-millisecond latency between axes."
+          }
+        ]
+      }
     }
   },
   "ai-solutions": {
@@ -58,6 +411,81 @@
     "seo": {
       "title": "AI Solutions & Machine Learning Services | VAIX",
       "description": "Custom AI and machine learning solutions. Computer vision, NLP, predictive analytics, and intelligent automation."
+    },
+    "detail": {
+      "whyVaix": {
+        "title": "Why VAIX?",
+        "items": [
+          {
+            "title": "Customization at Core",
+            "description": "We build models tailored specifically to your industry's data and challenges."
+          },
+          {
+            "title": "Rapid Deployment",
+            "description": "By leveraging proven frameworks like Roboflow and advanced LLM architectures, we move from Proof of Concept (PoC) to production in record time"
+          },
+          {
+            "title": "Scalable Architecture",
+            "description": "Our solutions are designed to grow with your business, ensuring high performance whether you are processing ten images or ten million."
+          },
+          {
+            "title": "Data Security & Privacy",
+            "description": "We prioritize the integrity of your proprietary data, implementing robust encryption and local deployment options for sensitive enterprise information."
+          }
+        ]
+      },
+      "ourServices": {
+        "title": "Our services",
+        "items": [
+          {
+            "title": "Advanced Computer Vision (Powered by Roboflow)",
+            "description": "Transform visual data into automated decisions. We utilize the Roboflow ecosystem to manage datasets and deploy high-accuracy models"
+          },
+          {
+            "title": "AI Chatbots",
+            "description": "Unlock the collective knowledge of your organization. We build private, secure AI assistants that act as a \"Second Brain\" for your employees"
+          },
+          {
+            "title": "Customize AI solutions",
+            "description": "Optimize your floor and supply chain with AI-driven analytics. Our solutions help you move from reactive to proactive management."
+          }
+        ]
+      },
+      "technologies": {
+        "title": "Technologies",
+        "headers": [
+          "Domain",
+          "Tools & Technologies",
+          "Purpose"
+        ],
+        "rows": [
+          {
+            "domain": "Mechanical Engineering",
+            "tools": "SolidWorks, Autodesk Fusion 360, CATIA",
+            "purpose": "3D modeling, structural analysis (FEA), and dynamic motion simulation for robotic linkages."
+          },
+          {
+            "domain": "Electrical & PCB Design",
+            "tools": "Altium Designer, EPLAN, KiCad",
+            "purpose": "Schematic design, PCB layout for custom controllers, and industrial electrical cabinet wiring."
+          },
+          {
+            "domain": "Core Programming",
+            "tools": "C, C++, Python, Linux (Ubuntu)",
+            "purpose": "High-performance firmware development, real-time processing, and AI integration for vision systems."
+          },
+          {
+            "domain": "Control Systems",
+            "tools": "MATLAB/Simulink, ROS/ROS2, PLC (Siemens/Beckhoff)",
+            "purpose": "Kinematic modeling, PID control tuning, and path planning for multi-axis synchronization."
+          },
+          {
+            "domain": "Industrial Communication",
+            "tools": "EtherCAT, CANopen, Modbus TCP/IP",
+            "purpose": "High-speed communication protocols to ensure sub-millisecond latency between axes."
+          }
+        ]
+      }
     }
   },
   "vr-ar": {
@@ -68,6 +496,104 @@
     "seo": {
       "title": "VR/AR Development Services | VAIX",
       "description": "Virtual reality and augmented reality development. Immersive experiences for training, marketing, and entertainment."
+    },
+    "detail": {
+      "whyVaix": {
+        "title": "Why VAIX?",
+        "items": [
+          {
+            "title": "Risk-Free Safety Mastery",
+            "description": "Master safety simulations and common error scenarios in a safe, risk-free virtual setting to eliminate workplace accidents and human lives."
+          },
+          {
+            "title": "Optimized Process Efficiency",
+            "description": "Streamline operations with high-precision production, embedded real-time feedback, and scenario loops to impact your physical assembly line."
+          },
+          {
+            "title": "Precision AR Maintenance",
+            "description": "Reduce downtime using real-time AR guidance, service alerts, and remote expert collaboration. Maintain technical standards with step-by-step visualized procedures."
+          },
+          {
+            "title": "Enterprise-Grade Stability",
+            "description": "Deploy highly stable, scalable 3D environment built for long-term industrial reliability and seamless multi-user collaboration."
+          }
+        ]
+      },
+      "ourServices": {
+        "title": "Our services",
+        "items": [
+          {
+            "title": "VR Industrial Safety Mastery",
+            "focus": "Zero-accident culture training",
+            "content": "Simulates high-risk scenarios and hazards in a ultra-realistic virtual space for testing and refining protocol flows, without risking actual production."
+          },
+          {
+            "title": "VR Technical Process Training",
+            "focus": "Skill standardization and competency tracking",
+            "benefit": "Reduces learning time (50%) by offering step-by-step VR assembly lines with real-time quality control for entire workflows."
+          },
+          {
+            "title": "AR Intelligent Maintenance Support",
+            "focus": "Minimizing downtime and maintenance costs",
+            "howItWorks": "AR overlays digital manuals, schematics, and remote expert guidance over real equipment—enabling technicians to perform repair-level work on site."
+          },
+          {
+            "title": "Smart Factory Process Simulation",
+            "focus": "Operational efficiency & scenario stress-testing",
+            "application": "Advanced production process simulation lets you test complex line before deployment to detect absent ahead-of-time during factory ramp-up or expansions."
+          }
+        ]
+      },
+      "coreTechnologies": {
+        "title": "Core Technologies"
+      },
+      "techEngine": {
+        "title": "Tech Engine",
+        "items": [
+          {
+            "title": "3D MODELING",
+            "tools": [
+              "3DS MAX",
+              "ZBRUSH",
+              "SUBSTANCE PAINTER",
+              "PHOTOSHOP",
+              "MARVELOUS DESIGNER"
+            ]
+          },
+          {
+            "title": "3D INTERACTION & VR TRAINING",
+            "tools": [
+              "UNREAL ENGINE",
+              "UNITY",
+              "OCULUS, META QUEST",
+              "VIVE/VIVEPORT",
+              "PICO NEO",
+              "SKYWORTH"
+            ]
+          },
+          {
+            "title": "3D ANIMATION",
+            "tools": [
+              "CINEMA 4D",
+              "3DS MAX",
+              "MAYA",
+              "PHOTOSHOP",
+              "AFTER EFFECT"
+            ]
+          },
+          {
+            "title": "UX/UI DESIGN",
+            "tools": [
+              "SKETCHAPP",
+              "ADOBE XD",
+              "FIGMA",
+              "ILLUSTRATOR",
+              "PHOTOSHOP",
+              "AFTER EFFECT"
+            ]
+          }
+        ]
+      }
     }
   },
   "cad-cam-design": {
@@ -78,6 +604,53 @@
     "seo": {
       "title": "CAD/CAM Design Services | VAIX",
       "description": "Professional CAD/CAM design services. 3D modeling, mechanical design, and manufacturing support."
+    },
+    "detail": {
+      "whyVaix": {
+        "title": "Why VAIX?",
+        "items": [
+          {
+            "title": "Japanese Standards Compliance",
+            "description": "We are well-versed in JIS (Japanese Industrial Standards) and possess the cultural fluency to work in harmony with global design and engineering teams."
+          },
+          {
+            "title": "Cost-Efficiency & Scalability",
+            "description": "Reduce your overhead costs significantly without compromising on the speed or quality of your deliverables."
+          },
+          {
+            "title": "Security & Confidentiality",
+            "description": "We implement enterprise-grade data protection protocols to ensure your intellectual property and design blueprints remain secure."
+          },
+          {
+            "title": "Seamless Communication",
+            "description": "Our project managers are proficient in Japanese, ensuring that technical requirements are understood perfectly and feedback is implemented instantly."
+          }
+        ]
+      },
+      "ourServices": {
+        "title": "Our services",
+        "items": [
+          {
+            "title": "CAD Design",
+            "description": "Provide comprehensive 2D and 3D CAD design services tailored for precision manufacturing and tool/die development. Whether you need conceptual sketches or detailed engineering blueprints, we deliver top-notch results ready for production."
+          },
+          {
+            "title": "3D Modeling",
+            "description": "We provide 3D modeling services for industrial manufacturing, custom mechanical parts, and product visualization. Turn concepts into precise and detailed 3D models."
+          },
+          {
+            "title": "CAD Tracing",
+            "description": "We trace old drawings from paper copies, PDF files, or (blurry) raster images into 2D CAD data. This service is very suitable for clients in the machinery or automotive industry to perform retrofit, obsolete spare parts, or fabricate molds."
+          },
+          {
+            "title": "Disassembly Drawing",
+            "description": "We specialize in extracting part drawings from assembly models to create detailed part drawings for manufacturing."
+          }
+        ]
+      },
+      "toolsAndSoftwares": {
+        "title": "Tools & Softwares"
+      }
     }
   }
 }
