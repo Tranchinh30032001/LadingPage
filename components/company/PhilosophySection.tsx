@@ -17,37 +17,42 @@ function PhilosophyCard({ title, icon: Icon, children }: { title: string, icon: 
   )
 }
 
-export function PhilosophySection() {
+interface PhilosophySectionProps {
+  translations: {
+    title: string;
+    vision: { title: string; content: string };
+    mission: { title: string; content: string };
+    values: { title: string; value1: string; value2: string; value3: string; value4: string };
+  };
+}
+
+export function PhilosophySection({ translations: t }: PhilosophySectionProps) {
   return (
     <section id="philosophy" className="scroll-mt-24 container">
       <FadeIn>
-        <h2 className="text-2xl font-bold text-gray-700 mb-8">Our Philosophy</h2>
+        <h2 className="text-2xl font-bold text-gray-700 mb-8">{t.title}</h2>
       </FadeIn>
 
       <StaggerContainer className="grid md:grid-cols-3 gap-6" staggerChildren={0.2}>
         <FadeIn>
-          <PhilosophyCard title="VISION" icon={ScanEye}>
-            <p>
-              To provide high-precision engineering and software solutions that bridge the technical gap between Japan and Vietnam, delivering &quot;Japan-quality&quot; reliability with &quot;Agile-Vietnam&quot; speed.
-            </p>
+          <PhilosophyCard title={t.vision.title} icon={ScanEye}>
+            <p>{t.vision.content}</p>
           </PhilosophyCard>
         </FadeIn>
 
         <FadeIn>
-          <PhilosophyCard title="MISSION" icon={Goal}>
-            <p>
-              To become the most trusted specialized partner for Japanese enterprises in the Semiconductor and Automation industries, recognized not by our size, but by the complexity of the challenges we solve.
-            </p>
+          <PhilosophyCard title={t.mission.title} icon={Goal}>
+            <p>{t.mission.content}</p>
           </PhilosophyCard>
         </FadeIn>
 
         <FadeIn>
-          <PhilosophyCard title="VALUES" icon={HandHeart}>
+          <PhilosophyCard title={t.values.title} icon={HandHeart}>
             <div className="space-y-1">
-              <p>Monozukuri Mindset</p>
-              <p>Deep Support</p>
-              <p>Integrity & Transparency</p>
-              <p>HUST Excellence</p>
+              <p>{t.values.value1}</p>
+              <p>{t.values.value2}</p>
+              <p>{t.values.value3}</p>
+              <p>{t.values.value4}</p>
             </div>
           </PhilosophyCard>
         </FadeIn>

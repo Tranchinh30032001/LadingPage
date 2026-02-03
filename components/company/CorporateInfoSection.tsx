@@ -2,61 +2,76 @@ import * as React from "react"
 import { FadeIn, StaggerContainer } from "@/components/ui/motion-wrapper"
 
 
-export function CorporateInfoSection() {
+interface CorporateInfoSectionProps {
+  translations: {
+    title: string;
+    companyName: { label: string; value1: string; value2: string };
+    established: { label: string; value: string };
+    capital: { label: string; value: string };
+    business: { label: string; value1: string; value2: string; value3: string };
+    representative: { label: string; value: string };
+    headquarter: { label: string; value: string };
+    branch: { label: string; value1: string; value2: string };
+    tel: { label: string };
+    email: { label: string };
+  };
+}
+
+export function CorporateInfoSection({ translations: t }: CorporateInfoSectionProps) {
   return (
     <section id="corporate-info" className="scroll-mt-24 container">
       <FadeIn>
-        <h2 className="text-2xl font-bold text-gray-700 mb-8">Corporate Information</h2>
+        <h2 className="text-2xl font-bold text-gray-700 mb-8">{t.title}</h2>
       </FadeIn>
 
       <StaggerContainer className="border border-gray-200 rounded-lg overflow-hidden text-sm" staggerChildren={0.05}>
         <FadeIn className="grid grid-cols-[140px_1fr] md:grid-cols-[200px_1fr] border-b border-gray-100 last:border-0">
-          <div className="bg-gray-50/50 p-4 font-medium text-gray-600">Company Name</div>
+          <div className="bg-gray-50/50 p-4 font-medium text-gray-600">{t.companyName.label}</div>
           <div className="p-4 text-gray-700">
-            <p className="font-semibold">VAIX Vietnam Artificial Intelligence Company Limited</p>
-            <p>VAIX CO., LTD</p>
+            <p className="font-semibold">{t.companyName.value1}</p>
+            <p>{t.companyName.value2}</p>
           </div>
         </FadeIn>
 
         <FadeIn className="grid grid-cols-[140px_1fr] md:grid-cols-[200px_1fr] border-b border-gray-100 last:border-0">
-          <div className="bg-gray-50/50 p-4 font-medium text-gray-600">Date of establishment</div>
-          <div className="p-4 text-gray-700">November 11, 2020</div>
+          <div className="bg-gray-50/50 p-4 font-medium text-gray-600">{t.established.label}</div>
+          <div className="p-4 text-gray-700">{t.established.value}</div>
         </FadeIn>
 
         <FadeIn className="grid grid-cols-[140px_1fr] md:grid-cols-[200px_1fr] border-b border-gray-100 last:border-0">
-          <div className="bg-gray-50/50 p-4 font-medium text-gray-600">Capital</div>
-          <div className="p-4 text-gray-700">2 billion VND</div>
+          <div className="bg-gray-50/50 p-4 font-medium text-gray-600">{t.capital.label}</div>
+          <div className="p-4 text-gray-700">{t.capital.value}</div>
         </FadeIn>
 
         <FadeIn className="grid grid-cols-[140px_1fr] md:grid-cols-[200px_1fr] border-b border-gray-100 last:border-0">
-          <div className="bg-gray-50/50 p-4 font-medium text-gray-600">Business</div>
+          <div className="bg-gray-50/50 p-4 font-medium text-gray-600">{t.business.label}</div>
           <div className="p-4 text-gray-700 space-y-1">
-            <p>Software Outsourcing Services</p>
-            <p>Robotics Development</p>
-            <p>CAD/CAM Design</p>
+            <p>{t.business.value1}</p>
+            <p>{t.business.value2}</p>
+            <p>{t.business.value3}</p>
           </div>
         </FadeIn>
 
         <FadeIn className="grid grid-cols-[140px_1fr] md:grid-cols-[200px_1fr] border-b border-gray-100 last:border-0">
-          <div className="bg-gray-50/50 p-4 font-medium text-gray-600">Representative</div>
-          <div className="p-4 text-gray-700">NGUYEN VIET HUNG</div>
+          <div className="bg-gray-50/50 p-4 font-medium text-gray-600">{t.representative.label}</div>
+          <div className="p-4 text-gray-700">{t.representative.value}</div>
         </FadeIn>
 
         <FadeIn className="grid grid-cols-[140px_1fr] md:grid-cols-[200px_1fr] border-b border-gray-100 last:border-0">
-          <div className="bg-gray-50/50 p-4 font-medium text-gray-600">Headquarter</div>
-          <div className="p-4 text-gray-700">No. 2A, Lane 4, Vong Thi, Tay Ho, Ha Noi, Vietnam</div>
+          <div className="bg-gray-50/50 p-4 font-medium text-gray-600">{t.headquarter.label}</div>
+          <div className="p-4 text-gray-700">{t.headquarter.value}</div>
         </FadeIn>
 
         <FadeIn className="grid grid-cols-[140px_1fr] md:grid-cols-[200px_1fr] border-b border-gray-100 last:border-0">
-          <div className="bg-gray-50/50 p-4 font-medium text-gray-600">Branch Office</div>
+          <div className="bg-gray-50/50 p-4 font-medium text-gray-600">{t.branch.label}</div>
           <div className="p-4 text-gray-700">
-            <p>VAIX JAPAN CO., LTD</p>
-            <p>Ryoka Building, 11th Floor, 4-6-2 Muromachi, Nihonbashi, Chuo-ku, Tokyo, Japan</p>
+            <p>{t.branch.value1}</p>
+            <p>{t.branch.value2}</p>
           </div>
         </FadeIn>
 
         <FadeIn className="grid grid-cols-[140px_1fr] md:grid-cols-[200px_1fr] border-b border-gray-100 last:border-0">
-          <div className="bg-gray-50/50 p-4 font-medium text-gray-600">Tel</div>
+          <div className="bg-gray-50/50 p-4 font-medium text-gray-600">{t.tel.label}</div>
           <div className="p-4 text-gray-700 space-y-2">
             <div className="flex items-center gap-2">
               <span className="text-xl">🇻🇳</span>
@@ -70,7 +85,7 @@ export function CorporateInfoSection() {
         </FadeIn>
 
         <FadeIn className="grid grid-cols-[140px_1fr] md:grid-cols-[200px_1fr] border-b border-gray-100 last:border-0">
-          <div className="bg-gray-50/50 p-4 font-medium text-gray-600">Email</div>
+          <div className="bg-gray-50/50 p-4 font-medium text-gray-600">{t.email.label}</div>
           <div className="p-4 text-gray-700">contact@vaixgroup.com</div>
         </FadeIn>
       </StaggerContainer>

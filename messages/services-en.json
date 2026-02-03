@@ -1,0 +1,83 @@
+{
+  "cta": "Contact us",
+  "offshore": {
+    "title": "Offshore Development Center",
+    "shortTitle": "ODC",
+    "heroSubtitle": "Dedicated talents mostly from HUST, breaking down language and geographical barriers",
+    "heroDescription": "We provide high-quality ODC services that help to scale your tech teams seamlessly while meeting the rigorous quality and security standards. By acting as a dedicated extension of your in-house team, we serve as a reliable strategic partner committed to your long-term growth and success.",
+    "seo": {
+      "title": "Offshore Development Center (ODC) Services | VAIX",
+      "description": "Build your dedicated development team in Vietnam. Cost-effective offshore software development with skilled engineers."
+    }
+  },
+  "web-development": {
+    "title": "Web & Web App Development",
+    "shortTitle": "Web Development",
+    "heroSubtitle": "Flexible Web Solutions & Specialized Kintone Customization",
+    "heroDescription": "We deliver flexible, secure web applications and specialized Kintone customizations tailored to your specific business workflows. Our focus on stability and continuous improvement ensures your systems remain reliable, efficient, and sustainable for the long term.",
+    "seo": {
+      "title": "Web & Web App Development Services | VAIX",
+      "description": "Custom web application development using React, Next.js, and modern technologies. Scalable and performant solutions."
+    }
+  },
+  "mobile-app": {
+    "title": "Mobile App Development",
+    "shortTitle": "Mobile App",
+    "heroSubtitle": "Create Engaging Mobile Experiences for iOS & Android",
+    "heroDescription": "Native and cross-platform mobile applications built with React Native and Flutter. We create intuitive, performant apps that engage users and drive business results.",
+    "seo": {
+      "title": "Mobile App Development Services | VAIX",
+      "description": "iOS and Android app development. Native and cross-platform solutions using React Native and Flutter."
+    }
+  },
+  "erp-mes": {
+    "title": "ERP・MES Development",
+    "shortTitle": "ERP/MES",
+    "heroSubtitle": "Streamline Your Business Operations with Custom Solutions",
+    "heroDescription": "Enterprise resource planning and manufacturing execution systems tailored to your business. We optimize workflows, improve efficiency, and provide real-time visibility into your operations.",
+    "seo": {
+      "title": "ERP & MES Development Services | VAIX",
+      "description": "Custom ERP and MES solutions for manufacturing and enterprise. Optimize your business processes."
+    }
+  },
+  "robotics": {
+    "title": "Robotics Development",
+    "shortTitle": "Robotics",
+    "heroSubtitle": "Automate with Intelligent Robotics Solutions",
+    "heroDescription": "Advanced robotics solutions and automation systems designed for industrial applications. We develop custom robots, ROS-based systems, and intelligent automation to transform your operations.",
+    "seo": {
+      "title": "Robotics Development Services | VAIX",
+      "description": "Custom robotics and automation solutions. Industrial robots, ROS development, and intelligent systems."
+    }
+  },
+  "ai-solutions": {
+    "title": "AI Solutions",
+    "shortTitle": "AI Solutions",
+    "heroSubtitle": "Transform Your Business with Artificial Intelligence",
+    "heroDescription": "Custom AI and machine learning solutions that drive real business value. From computer vision to NLP, predictive analytics to intelligent automation, we help you leverage the power of AI.",
+    "seo": {
+      "title": "AI Solutions & Machine Learning Services | VAIX",
+      "description": "Custom AI and machine learning solutions. Computer vision, NLP, predictive analytics, and intelligent automation."
+    }
+  },
+  "vr-ar": {
+    "title": "VR/AR Development",
+    "shortTitle": "VR/AR",
+    "heroSubtitle": "Create Immersive Virtual & Augmented Reality Experiences",
+    "heroDescription": "Immersive virtual and augmented reality solutions for training, marketing, and entertainment. We build cutting-edge XR experiences that captivate and engage your audience.",
+    "seo": {
+      "title": "VR/AR Development Services | VAIX",
+      "description": "Virtual reality and augmented reality development. Immersive experiences for training, marketing, and entertainment."
+    }
+  },
+  "cad-cam-design": {
+    "title": "CAD/CAM Design",
+    "shortTitle": "CAD/CAM",
+    "heroSubtitle": "Precision Engineering Design Services",
+    "heroDescription": "Professional CAD/CAM design services for manufacturing and engineering. We provide 3D modeling, mechanical design, and complete manufacturing support to bring your products to life.",
+    "seo": {
+      "title": "CAD/CAM Design Services | VAIX",
+      "description": "Professional CAD/CAM design services. 3D modeling, mechanical design, and manufacturing support."
+    }
+  }
+}

@@ -6,12 +6,16 @@ import { FadeIn, ScaleIn } from "@/components/ui/motion-wrapper"
 import { Separator } from "../Separator"
 
 
-export function CompanyIntroSection() {
+interface CompanyIntroSectionProps {
+  title: string;
+}
+
+export function CompanyIntroSection({ title }: CompanyIntroSectionProps) {
   return (
     <>
       <section className="container w-[80%] mx-auto px-4 py-8 md:py-12">
         <FadeIn className="text-center mb-12">
-          <h1 className="text-3xl font-bold uppercase tracking-wider text-gray-700">About Us</h1>
+          <h1 className="text-3xl font-bold uppercase tracking-wider text-gray-700">{title}</h1>
         </FadeIn>
 
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-24 relative">

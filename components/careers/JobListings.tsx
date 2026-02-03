@@ -144,7 +144,12 @@ export const JOBS_DATA: Job[] = [
 
 const ITEMS_PER_PAGE = 6;
 
-export function JobListings() {
+interface JobListingsProps {
+  searchPlaceholder: string;
+  noResults: string;
+}
+
+export function JobListings({ searchPlaceholder, noResults }: JobListingsProps) {
   const [searchQuery, setSearchQuery] = useState("");
   const [currentPage, setCurrentPage] = useState(1);
   // const [selectedJobId, setSelectedJobId] = useState<string | null>("2");
@@ -187,7 +192,7 @@ export function JobListings() {
               <Search className="absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-gray-500" />
               <input
                 type="text"
-                placeholder="Search job"
+                placeholder={searchPlaceholder}
                 value={searchQuery}
                 onChange={handleSearch}
                 className="w-full rounded-[10px] bg-[#E5E5E5] py-3 pl-11 pr-4 text-sm text-gray-700 placeholder:text-gray-500 focus:outline-none"
@@ -217,7 +222,7 @@ export function JobListings() {
         {/* No Results */}
         {paginatedJobs.length === 0 && (
           <div className="py-16 text-center">
-            <p className="text-gray-500">No jobs found matching your search criteria.</p>
+            <p className="text-gray-500">{noResults}</p>
           </div>
         )}
 

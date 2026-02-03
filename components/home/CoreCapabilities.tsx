@@ -5,57 +5,7 @@ import { Button } from "@/components/ui/button";
 import { FadeIn, StaggerContainer } from "@/components/ui/motion-wrapper";
 import { motion } from "framer-motion";
 
-const capabilities = [
-  {
-    title: "Web & Mobile App Development",
-    items: [
-      "Full-stack development",
-      "UI/UX Design",
-      "Kintone Customization",
-    ],
-  },
-  {
-    title: "Smart Factory & AI",
-    items: [
-      "Roboflow-based computer vision applications",
-      "AI solutions for improving production management efficiency",
-      "AI Chatbots",
-    ],
-  },
-  {
-    title: "DX Solutions",
-    items: [
-      "ERP",
-      "MES",
-      "Smart Warehousing",
-    ],
-  },
-  {
-    title: "VR/AR Application",
-    items: [
-      "Training: Safety simulations, process training, and common error scenarios",
-      "Industrial& Manufacturing: production process simulation, maintenance guidance",
-    ],
-  },
-  {
-    title: "C/C++ Programming",
-    items: [
-      "Windows",
-      "Linux",
-      "Embedded Systems",
-    ],
-  },
-  {
-    title: "FPGA Programming",
-    items: [
-      "VHDL & Verilog design and development",
-      "DSP implementation",
-      "FPGA-based embedded systems and IoT applications",
-    ],
-  },
-];
-
-export function CoreCapabilities() {
+export function CoreCapabilities({ translations }: { translations: any }) {
   const cardVariants = {
     hidden: { opacity: 0, y: 20 },
     visible: { opacity: 1, y: 0, transition: { duration: 0.5 } },
@@ -67,16 +17,16 @@ export function CoreCapabilities() {
         <FadeIn>
           <div className="flex flex-col items-center text-center mb-16 gap-4">
             <h2 className="text-3xl font-bold uppercase text-zinc-600">
-              Core Capabilities
+              {translations.title}
             </h2>
             <p className="text-lg font-medium text-zinc-500">
-              Explore the core keywords that define our expertise: from AI-driven smart manufacturing to high-precision engineering solutions
+              {translations.subtitle}
             </p>
           </div>
         </FadeIn>
 
         <StaggerContainer className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
-          {capabilities.map((cap) => (
+          {translations.categories.map((cap: any) => (
             <motion.div
               variants={cardVariants}
               key={cap.title}
@@ -86,7 +36,7 @@ export function CoreCapabilities() {
                 {cap.title}
               </h3>
               <ul className="text-white space-y-2 text-sm leading-relaxed text-left w-full pl-4 list-disc marker:text-white">
-                {cap.items.map((item, index) => (
+                {cap.items.map((item: string, index: number) => (
                   <li key={index}>{item}</li>
                 ))}
               </ul>

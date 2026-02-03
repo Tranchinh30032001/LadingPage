@@ -72,17 +72,17 @@ function InfiniteRow({ items, direction = "left", duration = 25 }: InfiniteRowPr
   );
 }
 
-export function OurClients() {
+export function OurClients({ translations }: { translations: any }) {
   return (
     <section className="py-10 bg-white overflow-hidden">
       <div className="container">
         <FadeIn>
           <div className="flex flex-col items-center text-center mb-12 gap-4">
             <h2 className="text-3xl font-bold uppercase text-zinc-600">
-              Our Clients
+              {translations.title}
             </h2>
             <p className="text-lg font-medium text-zinc-500">
-              We are proud to serve a diverse portfolio of 20+ Japanese enterprises operating across both Japan and Vietnam, spanning multiple high-tech domains such as Retails, Logistics, Health Care, Education, Semiconductors & Electronics, Precision Engineering, etc.
+              {translations.description}
             </p>
           </div>
         </FadeIn>

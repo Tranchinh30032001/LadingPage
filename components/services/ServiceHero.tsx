@@ -10,6 +10,7 @@ interface ServiceHeroProps {
   description: string;
   imageSrc: string;
   imageAlt: string;
+  cta: string;
 }
 
 export function ServiceHero({
@@ -17,7 +18,8 @@ export function ServiceHero({
   subtitle,
   description,
   imageSrc,
-  imageAlt
+  imageAlt,
+  cta
 }: ServiceHeroProps) {
   return (
     <>
@@ -45,7 +47,7 @@ export function ServiceHero({
             </FadeIn>
             <FadeIn delay={0.4}>
               <Button asChild size="lg" className="btn-primary">
-                <Link href="/contact">Contact us</Link>
+                <Link href="/contact">{cta}</Link>
               </Button>
             </FadeIn>
           </div>

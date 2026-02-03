@@ -1,0 +1,172 @@
+{
+  "metadata": {
+    "siteName": "VAIX Group",
+    "title": "VAIX Group - Empowering Industries Through Software, AI & Robotics",
+    "description": "VAIX Group is a trusted technology hub dedicated to the Japanese market, driven by a strong passion for bridging the gap between complex business challenges and efficient technical execution.",
+    "keywords": "software development, AI solutions, robotics, offshore development, Vietnam, Japan"
+  },
+  "header": {
+    "nav": {
+      "home": "Home",
+      "company": "Company",
+      "services": "Services",
+      "careers": "Careers",
+      "contact": "Contact"
+    },
+    "languageSwitcher": {
+      "label": "Language",
+      "en": "English",
+      "ja": "日本語",
+      "vi": "Tiếng Việt"
+    }
+  },
+  "footer": {
+    "contact": {
+      "title": "Contact",
+      "email": "Email",
+      "vietnam": "Vietnam",
+      "japan": "Japan"
+    },
+    "services": {
+      "title": "Our Services",
+      "items": [
+        "Offshore Development Center",
+        "Web App Development",
+        "Mobile App Development",
+        "ERP • MES Development",
+        "Robotics Development",
+        "AI Solutions",
+        "VR/AR Development",
+        "CAD/ CAM Design"
+      ]
+    },
+    "offices": {
+      "title": "Our Offices",
+      "vaixVietnam": "VAIX VIETNAM",
+      "vaixJapan": "VAIX JAPAN",
+      "phone": "Phone",
+      "address": "Address",
+      "vietnamAddress": "No. 2A, Lane 4, Vong Thi, Tay Ho, Ha Noi, Vietnam",
+      "japanAddress": "Ryoka Building, 11th Floor, 4-6-2 Muromachi, Nihonbashi, Chuo-ku, Tokyo, Japan"
+    },
+    "copyright": "Copyright 2026 VaixGroup | All right reserved.",
+    "connectUs": "Connect us"
+  },
+  "home": {
+    "hero": {
+      "title": "Empowering Industries Through Software, AI & Robotics",
+      "description": "VAIX Group is a trusted technology hub dedicated to the Japanese market, driven by a strong passion for bridging the gap between complex business challenges and efficient technical execution. We go beyond simply delivering services; we partner with our clients to create long-term success through unwavering commitment, transparency, and top-tier engineering talent.",
+      "cta": "Contact us",
+      "imageAlt": "Corporate team collaboration"
+    },
+    "services": {
+      "title": "Services",
+      "subtitle": "Innovating Software, Robotics, and Industrial Solutions Beyond Boundaries",
+      "items": [
+        {
+          "title": "Offshore Development Center",
+          "description": "A dedicated team of managers and developers who have been handpicked to complement the client's skill set and culture."
+        },
+        {
+          "title": "Web & Web Application Development",
+          "description": "We offer end-to-end services from planning sitemap and wire-frame, design page layouts to actual implementation and maintenance."
+        },
+        {
+          "title": "Mobile Application Development",
+          "description": "We build native, hybrid, and cross-platform apps that run on all major operating systems like iOS, Android, Window Phone, etc."
+        },
+        {
+          "title": "AI Solutions",
+          "description": "We empower enterprises with cutting-edge AI integration to automate complex tasks, optimize manufacturing workflows, and drive data-led decision making."
+        },
+        {
+          "title": "ERP • MES Development",
+          "description": "We assist you in digital transformation by ensuring real-time data visibility and optimized resource management"
+        },
+        {
+          "title": "Robotics Development",
+          "description": "We provide cutting-edge control solutions for 4-axis and 5-axis industrial robots, ensuring seamless motion synchronization and high-speed accuracy"
+        },
+        {
+          "title": "VR/AR Development",
+          "description": "We deliver immersive XR solutions that transform industrial training and operational guidance into high-fidelity, interactive digital experiences"
+        },
+        {
+          "title": "CAD/CAM Design",
+          "description": "Our expert CAD/CAM solutions are designed to streamline your product development lifecycle, reducing material waste and accelerating time-to-market."
+        }
+      ]
+    },
+    "coreCapabilities": {
+      "title": "Core Capabilities",
+      "subtitle": "Explore the core keywords that define our expertise: from AI-driven smart manufacturing to high-precision engineering solutions",
+      "categories": [
+        {
+          "title": "Web & Mobile App Development",
+          "items": [
+            "Full-stack development",
+            "UI/UX Design",
+            "Kintone Customization"
+          ]
+        },
+        {
+          "title": "Smart Factory & AI",
+          "items": [
+            "Roboflow-based computer vision applications",
+            "AI solutions for improving production management efficiency",
+            "AI Chatbots"
+          ]
+        },
+        {
+          "title": "DX Solutions",
+          "items": [
+            "ERP",
+            "MES",
+            "Smart Warehousing"
+          ]
+        },
+        {
+          "title": "VR/AR Application",
+          "items": [
+            "Training: Safety simulations, process training, and common error scenarios",
+            "Industrial& Manufacturing: production process simulation, maintenance guidance"
+          ]
+        },
+        {
+          "title": "C/C++ Programming",
+          "items": [
+            "Windows",
+            "Linux",
+            "Embedded Systems"
+          ]
+        },
+        {
+          "title": "FPGA Programming",
+          "items": [
+            "VHDL & Verilog design and development",
+            "DSP implementation",
+            "FPGA-based embedded systems and IoT applications"
+          ]
+        }
+      ]
+    },
+    "ourClients": {
+      "title": "Our Clients",
+      "description": "We are proud to serve a diverse portfolio of 20+ Japanese enterprises operating across both Japan and Vietnam, spanning multiple high-tech domains such as Retails, Logistics, Health Care, Education, Semiconductors & Electronics, Precision Engineering, etc."
+    },
+    "contactForm": {
+      "title": "Let's Build Something Great Together",
+      "subtitle": "Whatever your ambition, we'd love to design and build your next big idea or lend a hand on an existing one.",
+      "fields": {
+        "firstName": "First Name",
+        "lastName": "Last Name",
+        "email": "Email",
+        "phone": "Phone Number",
+        "company": "Company",
+        "role": "Role",
+        "message": "Message"
+      },
+      "submit": "Submit"
+    }
+  }
+}

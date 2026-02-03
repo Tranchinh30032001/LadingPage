@@ -3,7 +3,7 @@
 import { Button } from "@/components/ui/button";
 import { FadeIn, StaggerContainer, motion } from "@/components/ui/motion-wrapper";
 
-export function ContactForm() {
+export function ContactForm({ translations }: { translations: any }) {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     console.log("Form submitted");
@@ -20,10 +20,10 @@ export function ContactForm() {
         <FadeIn>
           <div className="flex flex-col items-center text-center mb-12 gap-4">
             <h2 className="text-[1.75rem] font-bold uppercase text-primary">
-              Let&apos;s Build Something Great Together
+              {translations.title}
             </h2>
             <p className="text-sm font-medium text-zinc-500">
-              Whatever your ambition, we&apos;d love to design and build your next big idea or lend a hand on an existing one.
+              {translations.subtitle}
             </p>
           </div>
         </FadeIn>
@@ -33,7 +33,7 @@ export function ContactForm() {
             <motion.div variants={itemVariants} className="space-y-2">
               <input
                 type="text"
-                placeholder="First Name"
+                placeholder={translations.fields.firstName}
                 className="w-full rounded-md border border-input bg-white px-3 py-3 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
                 required
               />
@@ -41,7 +41,7 @@ export function ContactForm() {
             <motion.div variants={itemVariants} className="space-y-2">
               <input
                 type="text"
-                placeholder="Last Name"
+                placeholder={translations.fields.lastName}
                 className="w-full rounded-md border border-input bg-white px-3 py-3 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
                 required
               />
@@ -49,7 +49,7 @@ export function ContactForm() {
             <motion.div variants={itemVariants} className="space-y-2">
               <input
                 type="email"
-                placeholder="Email"
+                placeholder={translations.fields.email}
                 className="w-full rounded-md border border-input bg-white px-3 py-3 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
                 required
               />
@@ -57,21 +57,21 @@ export function ContactForm() {
             <motion.div variants={itemVariants} className="space-y-2">
               <input
                 type="tel"
-                placeholder="Phone Number"
+                placeholder={translations.fields.phone}
                 className="w-full rounded-md border border-input bg-white px-3 py-3 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
               />
             </motion.div>
             <motion.div variants={itemVariants} className="space-y-2">
               <input
                 type="text"
-                placeholder="Company"
+                placeholder={translations.fields.company}
                 className="w-full rounded-md border border-input bg-white px-3 py-3 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
               />
             </motion.div>
             <motion.div variants={itemVariants} className="space-y-2">
               <input
                 type="text"
-                placeholder="Role"
+                placeholder={translations.fields.role}
                 className="w-full rounded-md border border-input bg-white px-3 py-3 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
               />
             </motion.div>
@@ -80,7 +80,7 @@ export function ContactForm() {
           <FadeIn delay={0.4}>
             <div className="space-y-2">
               <textarea
-                placeholder="Message"
+                placeholder={translations.fields.message}
                 rows={6}
                 className="w-full rounded-md border border-input bg-white px-3 py-3 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 resize-none"
                 required
@@ -95,7 +95,7 @@ export function ContactForm() {
                 size="lg"
                 className="btn-primary"
               >
-                Submit
+                {translations.submit}
               </Button>
             </div>
           </FadeIn>

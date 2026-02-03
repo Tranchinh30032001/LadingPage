@@ -2,8 +2,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import * as React from "react";
-import { ChevronDown, Globe } from "lucide-react";
-
+import { Globe } from "lucide-react";
 import {
   NavigationMenu,
   NavigationMenuContent,
@@ -13,20 +12,49 @@ import {
   NavigationMenuTrigger,
   navigationMenuTriggerStyle
 } from "@/components/ui/navigation-menu";
-import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
-import { serviceNavItems } from "@/lib/services/services";
-import { usePathname } from "next/navigation";
+import { useTranslations, useLocale } from 'next-intl';
+import { usePathname, useRouter } from 'next/navigation';
+import { locales, localeNames } from '@/i18n-config';
 
+
+const SERVICE_SLUGS = [
+  "offshore",
+  "web-development",
+  "mobile-app",
+  "erp-mes",
+  "robotics",
+  "ai-solutions",
+  "vr-ar",
+  "cad-cam-design"
+];
 
 export function Header() {
+  const t = useTranslations();
+  const locale = useLocale();
   const pathname = usePathname();
+  const router = useRouter();
+
+  // Create service navigation items from translations
+  const serviceNavItems = SERVICE_SLUGS.map(slug => ({
+    title: t(`services.${slug}.title`),
+    href: `/services/${slug}`
+  }));
+
+  // Function to switch locale
+  const switchLocale = (newLocale: string) => {
+    // Remove current locale from pathname
+    const pathWithoutLocale = pathname.replace(`/${locale}`, '');
+    // Navigate to new locale
+    router.push(`/${newLocale}${pathWithoutLocale}`);
+  };
+
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/80 backdrop-blur-md supports-[backdrop-filter]:bg-background/60 flex justify-center">
       <div className="container flex h-16 items-center justify-between">
         {/* Logo Section */}
         <div className="flex w-[200px] justify-start">
-          <Link href="/" className="flex items-center space-x-2">
+          <Link href={`/${locale}`} className="flex items-center space-x-2">
             <Image
               src="/vaix-logo.svg"
               alt="VAIX Logo"
@@ -44,20 +72,20 @@ export function Header() {
             <NavigationMenuList className="gap-6">
               <NavigationMenuItem>
                 <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>
-                  <Link href="/">Home</Link>
+                  <Link href={`/${locale}`}>{t('header.nav.home')}</Link>
                 </NavigationMenuLink>
               </NavigationMenuItem>
               <NavigationMenuItem>
                 <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>
-                  <Link href="/company">Company</Link>
+                  <Link href={`/${locale}/company`}>{t('header.nav.company')}</Link>
                 </NavigationMenuLink>
               </NavigationMenuItem>
               <NavigationMenuItem>
-                <NavigationMenuTrigger>Services</NavigationMenuTrigger>
+                <NavigationMenuTrigger>{t('header.nav.services')}</NavigationMenuTrigger>
                 <NavigationMenuContent>
                   <ul className="flex flex-col w-[280px] p-4 bg-[#565656] ">
                     {serviceNavItems.map((service) => (
-                      <ListItem key={service.href} href={service.href}>
+                      <ListItem key={service.href} href={`/${locale}${service.href}`}>
                         {service.title}
                       </ListItem>
                     ))}
@@ -66,12 +94,12 @@ export function Header() {
               </NavigationMenuItem>
               <NavigationMenuItem>
                 <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>
-                  <Link href="/careers">Careers</Link>
+                  <Link href={`/${locale}/careers`}>{t('header.nav.careers')}</Link>
                 </NavigationMenuLink>
               </NavigationMenuItem>
               <NavigationMenuItem>
                 <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>
-                  <Link href="/contact">Contact</Link>
+                  <Link href={`/${locale}/contact`}>{t('header.nav.contact')}</Link>
                 </NavigationMenuLink>
               </NavigationMenuItem>
             </NavigationMenuList>
@@ -80,16 +108,33 @@ export function Header() {
 
         {/* Language Selector - Right Aligned */}
         <div className="flex w-[200px] justify-end items-center space-x-4">
-          <Button
-            variant="ghost"
-            size="sm"
-            className="hidden md:flex items-center gap-1 font-medium"
-          >
-            <Globe className="h-4 w-4" />
-            <span>EN</span>
-            <ChevronDown className="h-3 w-3 opacity-50" />
-          </Button>
-          {/* Mobile Menu Toggle would go here */}
+          <NavigationMenu>
+            <NavigationMenuList>
+              <NavigationMenuItem>
+                <NavigationMenuTrigger className="flex items-center gap-1 font-medium">
+                  <Globe className="h-4 w-4" />
+                  <span>{locale.toUpperCase()}</span>
+                </NavigationMenuTrigger>
+                <NavigationMenuContent>
+                  <ul className="flex flex-col w-[150px] p-2 bg-background">
+                    {locales.map((loc) => (
+                      <li key={loc}>
+                        <button
+                          onClick={() => switchLocale(loc)}
+                          className={cn(
+                            "w-full text-left px-3 py-2 text-sm rounded-sm hover:bg-accent transition-colors",
+                            locale === loc && "bg-accent"
+                          )}
+                        >
+                          {localeNames[loc]}
+                        </button>
+                      </li>
+                    ))}
+                  </ul>
+                </NavigationMenuContent>
+              </NavigationMenuItem>
+            </NavigationMenuList>
+          </NavigationMenu>
         </div>
       </div>
     </header>

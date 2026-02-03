@@ -1,0 +1,308 @@
+{
+  "metadata": {
+    "siteName": "VAIX Group",
+    "title": "VAIX Group - Empowering Industries Through Software, AI & Robotics",
+    "description": "VAIX Group is a trusted technology hub dedicated to the Japanese market, driven by a strong passion for bridging the gap between complex business challenges and efficient technical execution.",
+    "keywords": "software development, AI solutions, robotics, offshore development, Vietnam, Japan"
+  },
+  "header": {
+    "nav": {
+      "home": "Home",
+      "company": "Company",
+      "services": "Services",
+      "careers": "Careers",
+      "contact": "Contact"
+    },
+    "languageSwitcher": {
+      "label": "Language",
+      "en": "English",
+      "ja": "日本語",
+      "vi": "Tiếng Việt"
+    }
+  },
+  "footer": {
+    "contact": {
+      "title": "Contact",
+      "email": "Email",
+      "vietnam": "Vietnam",
+      "japan": "Japan"
+    },
+    "services": {
+      "title": "Our Services",
+      "items": [
+        "Offshore Development Center",
+        "Web App Development",
+        "Mobile App Development",
+        "ERP • MES Development",
+        "Robotics Development",
+        "AI Solutions",
+        "VR/AR Development",
+        "CAD/ CAM Design"
+      ]
+    },
+    "offices": {
+      "title": "Our Offices",
+      "vaixVietnam": "VAIX VIETNAM",
+      "vaixJapan": "VAIX JAPAN",
+      "phone": "Phone",
+      "address": "Address",
+      "vietnamAddress": "No. 2A, Lane 4, Vong Thi, Tay Ho, Ha Noi, Vietnam",
+      "japanAddress": "Ryoka Building, 11th Floor, 4-6-2 Muromachi, Nihonbashi, Chuo-ku, Tokyo, Japan"
+    },
+    "copyright": "Copyright 2026 VaixGroup | All right reserved.",
+    "connectUs": "Connect us"
+  },
+  "home": {
+    "hero": {
+      "title": "Empowering Industries Through Software, AI & Robotics",
+      "description": "VAIX Group is a trusted technology hub dedicated to the Japanese market, driven by a strong passion for bridging the gap between complex business challenges and efficient technical execution. We go beyond simply delivering services; we partner with our clients to create long-term success through unwavering commitment, transparency, and top-tier engineering talent.",
+      "cta": "Contact us",
+      "imageAlt": "Corporate team collaboration"
+    },
+    "services": {
+      "title": "Services",
+      "subtitle": "Innovating Software, Robotics, and Industrial Solutions Beyond Boundaries",
+      "items": [
+        {
+          "title": "Offshore Development Center",
+          "description": "A dedicated team of managers and developers who have been handpicked to complement the client's skill set and culture."
+        },
+        {
+          "title": "Web & Web Application Development",
+          "description": "We offer end-to-end services from planning sitemap and wire-frame, design page layouts to actual implementation and maintenance."
+        },
+        {
+          "title": "Mobile Application Development",
+          "description": "We build native, hybrid, and cross-platform apps that run on all major operating systems like iOS, Android, Window Phone, etc."
+        },
+        {
+          "title": "AI Solutions",
+          "description": "We empower enterprises with cutting-edge AI integration to automate complex tasks, optimize manufacturing workflows, and drive data-led decision making."
+        },
+        {
+          "title": "ERP • MES Development",
+          "description": "We assist you in digital transformation by ensuring real-time data visibility and optimized resource management"
+        },
+        {
+          "title": "Robotics Development",
+          "description": "We provide cutting-edge control solutions for 4-axis and 5-axis industrial robots, ensuring seamless motion synchronization and high-speed accuracy"
+        },
+        {
+          "title": "VR/AR Development",
+          "description": "We deliver immersive XR solutions that transform industrial training and operational guidance into high-fidelity, interactive digital experiences"
+        },
+        {
+          "title": "CAD/CAM Design",
+          "description": "Our expert CAD/CAM solutions are designed to streamline your product development lifecycle, reducing material waste and accelerating time-to-market."
+        }
+      ]
+    },
+    "coreCapabilities": {
+      "title": "Core Capabilities",
+      "subtitle": "Explore the core keywords that define our expertise: from AI-driven smart manufacturing to high-precision engineering solutions",
+      "categories": [
+        {
+          "title": "Web & Mobile App Development",
+          "items": [
+            "Full-stack development",
+            "UI/UX Design",
+            "Kintone Customization"
+          ]
+        },
+        {
+          "title": "Smart Factory & AI",
+          "items": [
+            "Roboflow-based computer vision applications",
+            "AI solutions for improving production management efficiency",
+            "AI Chatbots"
+          ]
+        },
+        {
+          "title": "DX Solutions",
+          "items": [
+            "ERP",
+            "MES",
+            "Smart Warehousing"
+          ]
+        },
+        {
+          "title": "VR/AR Application",
+          "items": [
+            "Training: Safety simulations, process training, and common error scenarios",
+            "Industrial& Manufacturing: production process simulation, maintenance guidance"
+          ]
+        },
+        {
+          "title": "C/C++ Programming",
+          "items": [
+            "Windows",
+            "Linux",
+            "Embedded Systems"
+          ]
+        },
+        {
+          "title": "FPGA Programming",
+          "items": [
+            "VHDL & Verilog design and development",
+            "DSP implementation",
+            "FPGA-based embedded systems and IoT applications"
+          ]
+        }
+      ]
+    },
+    "ourClients": {
+      "title": "Our Clients",
+      "description": "We are proud to serve a diverse portfolio of 20+ Japanese enterprises operating across both Japan and Vietnam, spanning multiple high-tech domains such as Retails, Logistics, Health Care, Education, Semiconductors & Electronics, Precision Engineering, etc."
+    },
+    "contactForm": {
+      "title": "Let's Build Something Great Together",
+      "subtitle": "Whatever your ambition, we'd love to design and build your next big idea or lend a hand on an existing one.",
+      "fields": {
+        "firstName": "First Name",
+        "lastName": "Last Name",
+        "email": "Email",
+        "phone": "Phone Number",
+        "company": "Company",
+        "role": "Role",
+        "message": "Message"
+      },
+      "submit": "Submit"
+    }
+  },
+  "company": {
+    "intro": {
+      "title": "About Us"
+    },
+    "about": {
+      "title": "About VAIX Vietnam",
+      "paragraph1": "Established in 2020 as a joint venture with Systems Nakashima Co., Ltd, VAIX Vietnam is a boutique engineering hub dedicated to the success of Japanese enterprises. Our strength lies in an elite team of engineers, primarily alumni of Hanoi University of Science and Technology (HUST), who master both high-level technology and Japanese work ethics. We specialize in outsourcing services such as Offshore Development Centers (ODC), Web & Mobile App Development, ERP/MES, Industrial Robotics (4/5-axis control), and CAD/CAM design. By focusing on a \"Small but Specialized\" model, we ensure every project receives our full attention and deep technical expertise.",
+      "paragraph2": "At VAIX, we go beyond traditional outsourcing through our commitment to the Monozukuri spirit of craftsmanship. We don't just deliver code; we accompany our clients as a trusted partner throughout the entire development lifecycle and long-term maintenance phase. The client's satisfaction is our top priority, ensuring that our solutions are not only high-quality but also perfectly aligned with their business goals. Whether in Japan or Vietnam, VAIX is dedicated to providing personalized support and sustainable value that lasts well after project completion."
+    },
+    "message": {
+      "title": "Message from the CEO",
+      "subtitle": "\"Client Success Above All – Empowered by AI, Driven by Trust\"",
+      "paragraph1": "My journey began at Hanoi University of Science and Technology (HUST), where I forged a foundation in technical discipline. With 10 years of experience in Japan's semiconductor and robotics industry, I have always believed in one principle: Technology must solve real-world problems.",
+      "paragraph2": "At VAIX, we are moving beyond traditional IT outsourcing. In this new era, we integrate AI Solutions into the core of every project to enhance efficiency and create breakthrough value for our Japanese partners. We combine the rigorous precision of Japan with the high-speed AI innovation of Vietnam.",
+      "paragraph3": "Our philosophy is simple: \"Client Success Above All.\" We don't just deliver software; we deliver \"Peace of Mind\" through technical mastery and absolute reliability. In the age of AI, VAIX is committed to being your most trusted technical partner. We listen, we understand, and we execute with precision.",
+      "date": "Hanoi, January 6th, 2026",
+      "ceoName": "NGUYEN VIET HUNG",
+      "ceoTitle": "Founder & CEO"
+    },
+    "corporateInfo": {
+      "title": "Corporate Information",
+      "companyName": {
+        "label": "Company Name",
+        "value1": "VAIX Vietnam Artificial Intelligence Company Limited",
+        "value2": "VAIX CO., LTD"
+      },
+      "established": {
+        "label": "Date of establishment",
+        "value": "November 11, 2020"
+      },
+      "capital": {
+        "label": "Capital",
+        "value": "2 billion VND"
+      },
+      "business": {
+        "label": "Business",
+        "value1": "Software Outsourcing Services",
+        "value2": "Robotics Development",
+        "value3": "CAD/CAM Design"
+      },
+      "representative": {
+        "label": "Representative",
+        "value": "NGUYEN VIET HUNG"
+      },
+      "headquarter": {
+        "label": "Headquarter",
+        "value": "No. 2A, Lane 4, Vong Thi, Tay Ho, Ha Noi, Vietnam"
+      },
+      "branch": {
+        "label": "Branch Office",
+        "value1": "VAIX JAPAN CO., LTD",
+        "value2": "Ryoka Building, 11th Floor, 4-6-2 Muromachi, Nihonbashi, Chuo-ku, Tokyo, Japan"
+      },
+      "tel": {
+        "label": "Tel"
+      },
+      "email": {
+        "label": "Email"
+      }
+    },
+    "philosophy": {
+      "title": "Our Philosophy",
+      "vision": {
+        "title": "VISION",
+        "content": "To provide high-precision engineering and software solutions that bridge the technical gap between Japan and Vietnam, delivering \"Japan-quality\" reliability with \"Agile-Vietnam\" speed."
+      },
+      "mission": {
+        "title": "MISSION",
+        "content": "To become the most trusted specialized partner for Japanese enterprises in the Semiconductor and Automation industries, recognized not by our size, but by the complexity of the challenges we solve."
+      },
+      "values": {
+        "title": "VALUES",
+        "value1": "Monozukuri Mindset",
+        "value2": "Deep Support",
+        "value3": "Integrity & Transparency",
+        "value4": "HUST Excellence"
+      }
+    },
+    "tieUp": {
+      "title": "Capital Tie-up with Systems Nakashima",
+      "intro": "This capital tie-up brings great meaning to both organizations by merging VAIX's agile technical talent with Systems Nakashima's deep industrial expertise, creating a powerful synergy that accelerates innovation in CAD, robotics, and global digital transformation.",
+      "imageCaptionSigning": "Signing Ceremony in 2020",
+      "aboutTitle": "About Systems Nakashima Company",
+      "aboutDescription": "Founded in 1985 as part of the Nakashima Group, Systems Nakashima has evolved from its roots in marine propeller design into a leader in industrial IT solutions. Driven by the philosophy of \"Optimal Creation,\" Systems Nakashima delivers sophisticated technology that solves real-world engineering and business challenges through four businesses:",
+      "business1": "Optimal creation based on our original CAD.",
+      "business2": "Optimal creation through business system development and implementation support, leveraging the Nakashima Group's manufacturing expertise.",
+      "business3": "Optimal creation through flexible system development, being an early adopter of the no-code platform Kintone.",
+      "business4": "Optimal creation in municipal DX, centered on our founding location of Okayama.",
+      "learnMore": "To learn more about our partner, explore the",
+      "websiteLink": "Systems Nakashima official website"
+    }
+  },
+  "careers": {
+    "hero": {
+      "title1": "Code Your Future",
+      "title2": "Impact the World",
+      "description": "VAIX believes in every individual's potential. We value learning, collaborating, and growing together. Share your profile with us. If there's a match, we'll reach out and take the next step with you.",
+      "cta": "Apply now"
+    },
+    "jobListings": {
+      "searchPlaceholder": "Search job",
+      "noResults": "No jobs found matching your search criteria."
+    },
+    "growWithUs": {
+      "title": "Grow with us",
+      "subtitle": "We have built a nurturing working environment, where we care about your growth and empower you to develop your technology passions.",
+      "benefits": {
+        "healthcare": {
+          "title": "Personal Healthcare",
+          "description": "All staffs benefit from a premium health care program, they can choose a place for medical examination and treatment according to government's regulations"
+        },
+        "enhancement": {
+          "title": "Personal Enhancement",
+          "description": "We focus intensively on human resources and offer learning opportunities for continuous personal growth. We have training program that suits each staff."
+        },
+        "career": {
+          "title": "Progressive Career Path",
+          "description": "We always observe and acknowledge the performance of every staff. We create equal opportunities for everyone to expand their career prospects and to move up to the positions which fit with their proven abilities."
+        },
+        "beyond": {
+          "title": "Break Limit & Beyond",
+          "description": "We believe in the limitless capabilities of human intelligence and continuously strive for new technology peaks. VAIX promotes and facilitates growth so that you can always be at your best."
+        }
+      }
+    },
+    "weAreVaixers": {
+      "title": "We are",
+      "titleHighlight": "VAIXERS",
+      "subtitle": "Join our team to work in a highly unified environment where we grow together as one.",
+      "card": {
+        "title1": "VAIX is more than just",
+        "title2": "a workplace !",
+        "description": "We are a family with a shared goal to bring technology for life. As a team, we work, we grow, and we have fun together !"
+      }
+    }
+  }
+}

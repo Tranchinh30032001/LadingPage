@@ -1,6 +1,7 @@
 import React from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { getMessages } from 'next-intl/server';
 import { getAllServiceSlugs, getServiceBySlug } from "@/lib/services/services";
 import { OffshoreContent } from "@/components/services/offshore/OffshoreContent";
 import { WebDevelopmentContent } from "@/components/services/web-development/WebDevelopmentContent";
@@ -11,11 +12,10 @@ import { AiSolutionsContent } from "@/components/services/ai-solutions/AiSolutio
 import { VrArContent } from "@/components/services/vr-ar/VrArContent";
 import { CadCamContent } from "@/components/services/cad-cam-design/CadCamContent";
 import { ServiceHero } from "@/components/services/ServiceHero";
-// Import service-specific content components
-
+import type { Locale } from "@/i18n-config";
 
 interface PageProps {
-  params: Promise<{ slug: string }>;
+  params: Promise<{ slug: string; locale: Locale }>;
 }
 
 // Generate static paths for all services (SEO optimization)
@@ -26,8 +26,8 @@ export async function generateStaticParams() {
 
 // Generate metadata for each service page (SEO optimization)
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
-  const { slug } = await params;
-  const service = getServiceBySlug(slug);
+  const { slug, locale } = await params;
+  const service = await getServiceBySlug(slug, locale);
 
   if (!service) {
     return {
@@ -38,7 +38,6 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return {
     title: service.seo.title,
     description: service.seo.description,
-    keywords: service.seo.keywords,
     openGraph: {
       title: service.seo.title,
       description: service.seo.description,
@@ -60,8 +59,9 @@ const serviceContentMap: Record<string, React.ComponentType> = {
 };
 
 export default async function ServicePage({ params }: PageProps) {
-  const { slug } = await params;
-  const service = getServiceBySlug(slug);
+  const { slug, locale } = await params;
+  const service = await getServiceBySlug(slug, locale);
+  const messages = await getMessages({ locale }) as any;
 
   if (!service) {
     notFound();
@@ -78,6 +78,7 @@ export default async function ServicePage({ params }: PageProps) {
         description={service.heroDescription}
         imageSrc={service.heroImage}
         imageAlt={service.title}
+        cta={messages.services.cta}
       />
 
       {/* Service-specific content */}

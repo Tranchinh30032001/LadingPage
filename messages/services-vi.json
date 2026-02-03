@@ -1,0 +1,83 @@
+{
+  "cta": "Liên hệ với chúng tôi",
+  "offshore": {
+    "title": "Trung Tâm Phát Triển Offshore",
+    "shortTitle": "ODC",
+    "heroSubtitle": "Đội ngũ chuyên trách chủ yếu từ HUST, vượt qua rào cản ngôn ngữ và địa lý",
+    "heroDescription": "Chúng tôi cung cấp dịch vụ ODC chất lượng cao giúp mở rộng đội ngũ công nghệ của bạn một cách liền mạch trong khi đáp ứng các tiêu chuẩn chất lượng và bảo mật nghiêm ngặt. Bằng cách hoạt động như một phần mở rộng chuyên trách của đội ngũ nội bộ, chúng tôi phục vụ như một đối tác chiến lược đáng tin cậy cam kết với sự phát triển và thành công lâu dài của bạn.",
+    "seo": {
+      "title": "Dịch Vụ Trung Tâm Phát Triển Offshore (ODC) | VAIX",
+      "description": "Xây dựng đội ngũ phát triển chuyên trách tại Việt Nam. Phát triển phần mềm offshore tiết kiệm chi phí với các kỹ sư lành nghề."
+    }
+  },
+  "web-development": {
+    "title": "Phát Triển Web & Ứng Dụng Web",
+    "shortTitle": "Phát Triển Web",
+    "heroSubtitle": "Giải Pháp Web Linh Hoạt & Tùy Chỉnh Kintone Chuyên Biệt",
+    "heroDescription": "Chúng tôi cung cấp các ứng dụng web linh hoạt, an toàn và tùy chỉnh Kintone chuyên biệt được thiết kế phù hợp với quy trình làm việc cụ thể của doanh nghiệp bạn. Sự tập trung vào sự ổn định và cải tiến liên tục đảm bảo hệ thống của bạn duy trì độ tin cậy, hiệu quả và bền vững lâu dài.",
+    "seo": {
+      "title": "Dịch Vụ Phát Triển Web & Ứng Dụng Web | VAIX",
+      "description": "Phát triển ứng dụng web tùy chỉnh sử dụng React, Next.js và công nghệ hiện đại. Giải pháp có khả năng mở rộng và hiệu suất cao."
+    }
+  },
+  "mobile-app": {
+    "title": "Phát Triển Ứng Dụng Di Động",
+    "shortTitle": "Ứng Dụng Di Động",
+    "heroSubtitle": "Tạo Trải Nghiệm Di Động Hấp Dẫn cho iOS & Android",
+    "heroDescription": "Ứng dụng di động native và đa nền tảng được xây dựng với React Native và Flutter. Chúng tôi tạo ra các ứng dụng trực quan, hiệu suất cao thu hút người dùng và mang lại kết quả kinh doanh.",
+    "seo": {
+      "title": "Dịch Vụ Phát Triển Ứng Dụng Di Động | VAIX",
+      "description": "Phát triển ứng dụng iOS và Android. Giải pháp native và đa nền tảng sử dụng React Native và Flutter."
+    }
+  },
+  "erp-mes": {
+    "title": "Phát Triển ERP・MES",
+    "shortTitle": "ERP/MES",
+    "heroSubtitle": "Tối Ưu Hóa Hoạt Động Kinh Doanh Với Giải Pháp Tùy Chỉnh",
+    "heroDescription": "Hệ thống hoạch định nguồn lực doanh nghiệp và thực thi sản xuất được thiết kế riêng cho doanh nghiệp của bạn. Chúng tôi tối ưu hóa quy trình làm việc, cải thiện hiệu quả và cung cấp khả năng hiển thị thời gian thực vào hoạt động của bạn.",
+    "seo": {
+      "title": "Dịch Vụ Phát Triển ERP & MES | VAIX",
+      "description": "Giải pháp ERP và MES tùy chỉnh cho sản xuất và doanh nghiệp. Tối ưu hóa quy trình kinh doanh của bạn."
+    }
+  },
+  "robotics": {
+    "title": "Phát Triển Robotics",
+    "shortTitle": "Robotics",
+    "heroSubtitle": "Tự Động Hóa Với Giải Pháp Robotics Thông Minh",
+    "heroDescription": "Giải pháp robotics tiên tiến và hệ thống tự động hóa được thiết kế cho ứng dụng công nghiệp. Chúng tôi phát triển robot tùy chỉnh, hệ thống dựa trên ROS và tự động hóa thông minh để chuyển đổi hoạt động của bạn.",
+    "seo": {
+      "title": "Dịch Vụ Phát Triển Robotics | VAIX",
+      "description": "Giải pháp robotics và tự động hóa tùy chỉnh. Robot công nghiệp, phát triển ROS và hệ thống thông minh."
+    }
+  },
+  "ai-solutions": {
+    "title": "Giải Pháp AI",
+    "shortTitle": "Giải Pháp AI",
+    "heroSubtitle": "Chuyển Đổi Doanh Nghiệp Với Trí Tuệ Nhân Tạo",
+    "heroDescription": "Giải pháp AI và machine learning tùy chỉnh tạo ra giá trị kinh doanh thực sự. Từ computer vision đến NLP, phân tích dự đoán đến tự động hóa thông minh, chúng tôi giúp bạn tận dụng sức mạnh của AI.",
+    "seo": {
+      "title": "Dịch Vụ Giải Pháp AI & Machine Learning | VAIX",
+      "description": "Giải pháp AI và machine learning tùy chỉnh. Computer vision, NLP, phân tích dự đoán và tự động hóa thông minh."
+    }
+  },
+  "vr-ar": {
+    "title": "Phát Triển VR/AR",
+    "shortTitle": "VR/AR",
+    "heroSubtitle": "Tạo Trải Nghiệm Thực Tế Ảo & Tăng Cường Nhập Vai",
+    "heroDescription": "Giải pháp thực tế ảo và tăng cường nhập vai cho đào tạo, marketing và giải trí. Chúng tôi xây dựng trải nghiệm XR tiên tiến thu hút và lôi cuốn khán giả của bạn.",
+    "seo": {
+      "title": "Dịch Vụ Phát Triển VR/AR | VAIX",
+      "description": "Phát triển thực tế ảo và thực tế tăng cường. Trải nghiệm nhập vai cho đào tạo, marketing và giải trí."
+    }
+  },
+  "cad-cam-design": {
+    "title": "Thiết Kế CAD/CAM",
+    "shortTitle": "CAD/CAM",
+    "heroSubtitle": "Dịch Vụ Thiết Kế Kỹ Thuật Chính Xác",
+    "heroDescription": "Dịch vụ thiết kế CAD/CAM chuyên nghiệp cho sản xuất và kỹ thuật. Chúng tôi cung cấp mô hình 3D, thiết kế cơ khí và hỗ trợ sản xuất hoàn chỉnh để biến sản phẩm của bạn thành hiện thực.",
+    "seo": {
+      "title": "Dịch Vụ Thiết Kế CAD/CAM | VAIX",
+      "description": "Dịch vụ thiết kế CAD/CAM chuyên nghiệp. Mô hình 3D, thiết kế cơ khí và hỗ trợ sản xuất."
+    }
+  }
+}

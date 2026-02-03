@@ -3,18 +3,32 @@ import Image from "next/image"
 import { FadeIn, ScaleIn } from "@/components/ui/motion-wrapper"
 
 
-export function TieUpSection() {
+interface TieUpSectionProps {
+  translations: {
+    title: string;
+    intro: string;
+    imageCaptionSigning: string;
+    aboutTitle: string;
+    aboutDescription: string;
+    business1: string;
+    business2: string;
+    business3: string;
+    business4: string;
+    learnMore: string;
+    websiteLink: string;
+  };
+}
+
+export function TieUpSection({ translations: t }: TieUpSectionProps) {
   return (
     <section id="tie-up" className="scroll-mt-24 container">
       <FadeIn>
-        <h2 className="text-2xl font-bold text-gray-700 mb-6">Capital Tie-up with Systems Nakashima</h2>
+        <h2 className="text-2xl font-bold text-gray-700 mb-6">{t.title}</h2>
       </FadeIn>
 
       <div className="space-y-8 text-sm text-gray-600 leading-relaxed">
         <FadeIn delay={0.1}>
-          <p>
-            This capital tie-up brings great meaning to both organizations by merging VAIX's agile technical talent with Systems Nakashima's deep industrial expertise, creating a powerful synergy that accelerates innovation in CAD, robotics, and global digital transformation.
-          </p>
+          <p>{t.intro}</p>
         </FadeIn>
 
         <ScaleIn className="space-y-2" delay={0.2}>
@@ -26,12 +40,12 @@ export function TieUpSection() {
               className="object-cover"
             />
           </div>
-          <p className="text-center text-gray-500 text-xs mt-2">Signing Ceremony in 2020</p>
+          <p className="text-center text-gray-500 text-xs mt-2">{t.imageCaptionSigning}</p>
         </ScaleIn>
 
         <div className="space-y-4">
           <FadeIn delay={0.3}>
-            <h3 className="text-lg font-bold text-gray-700">About Systems Nakashima Company</h3>
+            <h3 className="text-lg font-bold text-gray-700">{t.aboutTitle}</h3>
           </FadeIn>
 
           <ScaleIn className="relative w-full aspect-[2/1] rounded-lg overflow-hidden shadow-sm" delay={0.4}>
@@ -44,23 +58,21 @@ export function TieUpSection() {
           </ScaleIn>
 
           <FadeIn delay={0.5}>
-            <p>
-              Founded in 1985 as part of the Nakashima Group, Systems Nakashima has evolved from its roots in marine propeller design into a leader in industrial IT solutions. Driven by the philosophy of &quot;Optimal Creation,&quot; Systems Nakashima delivers sophisticated technology that solves real-world engineering and business challenges through four businesses:
-            </p>
+            <p>{t.aboutDescription}</p>
           </FadeIn>
 
           <FadeIn delay={0.6}>
             <ol className="list-decimal pl-5 space-y-1">
-              <li>Optimal creation based on our original CAD.</li>
-              <li>Optimal creation through business system development and implementation support, leveraging the Nakashima Group's manufacturing expertise.</li>
-              <li>Optimal creation through flexible system development, being an early adopter of the no-code platform Kintone.</li>
-              <li>Optimal creation in municipal DX, centered on our founding location of Okayama.</li>
+              <li>{t.business1}</li>
+              <li>{t.business2}</li>
+              <li>{t.business3}</li>
+              <li>{t.business4}</li>
             </ol>
           </FadeIn>
 
           <FadeIn delay={0.7} className="pt-2">
             <p>
-              To learn more about our partner, explore the <a href="#" className="underline hover:text-green-600 transition-colors">Systems Nakashima official website</a>.
+              {t.learnMore} <a href="#" className="underline hover:text-green-600 transition-colors">{t.websiteLink}</a>.
             </p>
           </FadeIn>
         </div>

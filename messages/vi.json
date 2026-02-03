@@ -1,0 +1,308 @@
+{
+  "metadata": {
+    "siteName": "VAIX Group",
+    "title": "VAIX Group - Trao Quyền Cho Ngành Công Nghiệp Qua Phần Mềm, AI & Robotics",
+    "description": "VAIX Group là đối tác công nghệ đáng tin cậy chuyên phục vụ thị trường Nhật Bản, được thúc đẩy bởi niềm đam mê kết nối những thách thức kinh doanh phức tạp với giải pháp kỹ thuật hiệu quả.",
+    "keywords": "phát triển phần mềm, giải pháp AI, robotics, phát triển offshore, Việt Nam, Nhật Bản"
+  },
+  "header": {
+    "nav": {
+      "home": "Trang Chủ",
+      "company": "Công Ty",
+      "services": "Dịch Vụ",
+      "careers": "Tuyển Dụng",
+      "contact": "Liên Hệ"
+    },
+    "languageSwitcher": {
+      "label": "Ngôn Ngữ",
+      "en": "English",
+      "ja": "日本語",
+      "vi": "Tiếng Việt"
+    }
+  },
+  "footer": {
+    "contact": {
+      "title": "Liên Hệ",
+      "email": "Email",
+      "vietnam": "Việt Nam",
+      "japan": "Nhật Bản"
+    },
+    "services": {
+      "title": "Dịch Vụ Của Chúng Tôi",
+      "items": [
+        "Trung Tâm Phát Triển Offshore",
+        "Phát Triển Web App",
+        "Phát Triển Mobile App",
+        "Phát Triển ERP • MES",
+        "Phát Triển Robotics",
+        "Giải Pháp AI",
+        "Phát Triển VR/AR",
+        "Thiết Kế CAD/CAM"
+      ]
+    },
+    "offices": {
+      "title": "Văn Phòng",
+      "vaixVietnam": "VAIX VIỆT NAM",
+      "vaixJapan": "VAIX NHẬT BẢN",
+      "phone": "Điện Thoại",
+      "address": "Địa Chỉ",
+      "vietnamAddress": "Số 2A, Ngõ 4, Vọng Thị, Tây Hồ, Hà Nội, Việt Nam",
+      "japanAddress": "Tòa Nhà Ryoka, Tầng 11, 4-6-2 Muromachi, Nihonbashi, Chuo-ku, Tokyo, Nhật Bản"
+    },
+    "copyright": "Copyright 2026 VaixGroup | Bảo lưu mọi quyền.",
+    "connectUs": "Kết nối với chúng tôi"
+  },
+  "home": {
+    "hero": {
+      "title": "Trao Quyền Cho Ngành Công Nghiệp Qua Phần Mềm, AI & Robotics",
+      "description": "VAIX Group là đối tác công nghệ đáng tin cậy chuyên phục vụ thị trường Nhật Bản, được thúc đẩy bởi niềm đam mê kết nối những thách thức kinh doanh phức tạp với giải pháp kỹ thuật hiệu quả. Chúng tôi không chỉ đơn thuần cung cấp dịch vụ; chúng tôi hợp tác cùng khách hàng để tạo ra thành công dài hạn thông qua cam kết vững chắc, minh bạch và đội ngũ kỹ sư hàng đầu.",
+      "cta": "Liên hệ với chúng tôi",
+      "imageAlt": "Sự hợp tác của đội ngũ doanh nghiệp"
+    },
+    "services": {
+      "title": "Dịch Vụ",
+      "subtitle": "Đổi Mới Phần Mềm, Robotics và Giải Pháp Công Nghiệp Vượt Ranh Giới",
+      "items": [
+        {
+          "title": "Trung Tâm Phát Triển Offshore",
+          "description": "Đội ngũ quản lý và lập trình viên chuyên trách được tuyển chọn kỹ lưỡng để bổ sung cho kỹ năng và văn hóa của khách hàng."
+        },
+        {
+          "title": "Phát Triển Web & Ứng Dụng Web",
+          "description": "Chúng tôi cung cấp dịch vụ trọn gói từ lập kế hoạch sitemap và wireframe, thiết kế bố cục trang đến triển khai và bảo trì thực tế."
+        },
+        {
+          "title": "Phát Triển Ứng Dụng Di Động",
+          "description": "Chúng tôi xây dựng ứng dụng native, hybrid và đa nền tảng chạy trên tất cả các hệ điều hành chính như iOS, Android, Windows Phone, v.v."
+        },
+        {
+          "title": "Giải Pháp AI",
+          "description": "Chúng tôi trao quyền cho doanh nghiệp với tích hợp AI tiên tiến để tự động hóa các tác vụ phức tạp, tối ưu hóa quy trình sản xuất và thúc đẩy ra quyết định dựa trên dữ liệu."
+        },
+        {
+          "title": "Phát Triển ERP • MES",
+          "description": "Chúng tôi hỗ trợ bạn trong chuyển đổi số bằng cách đảm bảo khả năng hiển thị dữ liệu thời gian thực và quản lý tài nguyên được tối ưu hóa"
+        },
+        {
+          "title": "Phát Triển Robotics",
+          "description": "Chúng tôi cung cấp giải pháp điều khiển tiên tiến cho robot công nghiệp 4 trục và 5 trục, đảm bảo đồng bộ chuyển động liền mạch và độ chính xác tốc độ cao"
+        },
+        {
+          "title": "Phát Triển VR/AR",
+          "description": "Chúng tôi cung cấp giải pháp XR nhập vai biến đào tạo công nghiệp và hướng dẫn vận hành thành trải nghiệm kỹ thuật số tương tác độ trung thực cao"
+        },
+        {
+          "title": "Thiết Kế CAD/CAM",
+          "description": "Giải pháp CAD/CAM chuyên nghiệp của chúng tôi được thiết kế để tối ưu hóa vòng đời phát triển sản phẩm, giảm lãng phí vật liệu và đẩy nhanh thời gian ra thị trường."
+        }
+      ]
+    },
+    "coreCapabilities": {
+      "title": "Năng Lực Cốt Lõi",
+      "subtitle": "Khám phá các từ khóa cốt lõi xác định chuyên môn của chúng tôi: từ sản xuất thông minh dựa trên AI đến giải pháp kỹ thuật độ chính xác cao",
+      "categories": [
+        {
+          "title": "Phát Triển Web & Mobile App",
+          "items": [
+            "Phát triển Full-stack",
+            "Thiết kế UI/UX",
+            "Tùy chỉnh Kintone"
+          ]
+        },
+        {
+          "title": "Smart Factory & AI",
+          "items": [
+            "Ứng dụng computer vision dựa trên Roboflow",
+            "Giải pháp AI cải thiện hiệu quả quản lý sản xuất",
+            "AI Chatbot"
+          ]
+        },
+        {
+          "title": "Giải Pháp DX",
+          "items": [
+            "ERP",
+            "MES",
+            "Kho Thông Minh"
+          ]
+        },
+        {
+          "title": "Ứng Dụng VR/AR",
+          "items": [
+            "Đào tạo: Mô phỏng an toàn, đào tạo quy trình và các tình huống lỗi thường gặp",
+            "Công nghiệp & Sản xuất: mô phỏng quy trình sản xuất, hướng dẫn bảo trì"
+          ]
+        },
+        {
+          "title": "Lập Trình C/C++",
+          "items": [
+            "Windows",
+            "Linux",
+            "Hệ Thống Nhúng"
+          ]
+        },
+        {
+          "title": "Lập Trình FPGA",
+          "items": [
+            "Thiết kế và phát triển VHDL & Verilog",
+            "Triển khai DSP",
+            "Hệ thống nhúng và ứng dụng IoT dựa trên FPGA"
+          ]
+        }
+      ]
+    },
+    "ourClients": {
+      "title": "Khách Hàng Của Chúng Tôi",
+      "description": "Chúng tôi tự hào phục vụ danh mục đa dạng hơn 20 doanh nghiệp Nhật Bản hoạt động tại cả Nhật Bản và Việt Nam, trải rộng trên nhiều lĩnh vực công nghệ cao như Bán lẻ, Logistics, Chăm sóc Sức khỏe, Giáo dục, Bán dẫn & Điện tử, Kỹ thuật Chính xác, v.v."
+    },
+    "contactForm": {
+      "title": "Hãy Cùng Xây Dựng Điều Tuyệt Vời",
+      "subtitle": "Dù tham vọng của bạn là gì, chúng tôi rất mong được thiết kế và xây dựng ý tưởng lớn tiếp theo của bạn hoặc hỗ trợ dự án hiện tại.",
+      "fields": {
+        "firstName": "Tên",
+        "lastName": "Họ",
+        "email": "Email",
+        "phone": "Số Điện Thoại",
+        "company": "Công Ty",
+        "role": "Chức Vụ",
+        "message": "Tin Nhắn"
+      },
+      "submit": "Gửi"
+    }
+  },
+  "company": {
+    "intro": {
+      "title": "Về Chúng Tôi"
+    },
+    "about": {
+      "title": "Về VAIX Vietnam",
+      "paragraph1": "Được thành lập vào năm 2020 với tư cách là liên doanh với Công ty Systems Nakashima, VAIX Vietnam là một trung tâm kỹ thuật chuyên biệt dành riêng cho sự thành công của các doanh nghiệp Nhật Bản. Thế mạnh của chúng tôi nằm ở đội ngũ kỹ sư ưu tú, chủ yếu là cựu sinh viên Đại học Bách khoa Hà Nội (HUST), nắm vững cả công nghệ cao cấp và đạo đức làm việc Nhật Bản. Chúng tôi chuyên về các dịch vụ thuê ngoài như Trung tâm Phát triển Offshore (ODC), Phát triển Web & Mobile App, ERP/MES, Robotics Công nghiệp (điều khiển 4/5 trục) và thiết kế CAD/CAM. Bằng cách tập trung vào mô hình \"Nhỏ nhưng Chuyên biệt\", chúng tôi đảm bảo mọi dự án đều nhận được sự quan tâm toàn diện và chuyên môn kỹ thuật sâu rộng.",
+      "paragraph2": "Tại VAIX, chúng tôi vượt xa việc thuê ngoài truyền thống thông qua cam kết với tinh thần Monozukuri của nghề thủ công. Chúng tôi không chỉ giao code; chúng tôi đồng hành cùng khách hàng như một đối tác đáng tin cậy trong suốt toàn bộ chu kỳ phát triển và giai đoạn bảo trì dài hạn. Sự hài lòng của khách hàng là ưu tiên hàng đầu của chúng tôi, đảm bảo rằng các giải pháp của chúng tôi không chỉ chất lượng cao mà còn hoàn toàn phù hợp với mục tiêu kinh doanh của họ. Dù ở Nhật Bản hay Việt Nam, VAIX cam kết cung cấp hỗ trợ cá nhân hóa và giá trị bền vững kéo dài lâu sau khi hoàn thành dự án."
+    },
+    "message": {
+      "title": "Thông Điệp Từ CEO",
+      "subtitle": "\"Thành Công Của Khách Hàng Trên Hết – Trao Quyền Bởi AI, Thúc Đẩy Bởi  Niềm Tin\"",
+      "paragraph1": "Hành trình của tôi bắt đầu tại Đại học Bách khoa Hà Nội (HUST), nơi tôi xây dựng nền tảng về kỷ luật kỹ thuật. Với 10 năm kinh nghiệm trong ngành bán dẫn và robotics của Nhật Bản, tôi luôn tin vào một nguyên tắc: Công nghệ phải giải quyết những vấn đề thực tế.",
+      "paragraph2": "Tại VAIX, chúng tôi đang vượt xa thuê ngoài IT truyền thống. Trong kỷ nguyên mới này, chúng tôi tích hợp Giải pháp AI vào cốt lõi của mọi dự án để nâng cao hiệu quả và tạo ra giá trị đột phá cho các đối tác Nhật Bản. Chúng tôi kết hợp độ chính xác nghiêm ngặt của Nhật Bản với đổi mới AI tốc độ cao của Việt Nam.",
+      "paragraph3": "Triết lý của chúng tôi rất đơn giản: \"Thành Công Của Khách Hàng Trên Hết.\" Chúng tôi không chỉ cung cấp phần mềm; chúng tôi mang lại \"Sự An Tâm\" thông qua năng lực kỹ thuật và độ tin cậy tuyệt đối. Trong thời đại AI, VAIX cam kết trở thành đối tác kỹ thuật đáng tin cậy nhất của bạn. Chúng tôi lắng nghe, hiểu rõ và thực hiện với độ chính xác cao.",
+      "date": "Hà Nội, ngày 6 tháng 1 năm 2026",
+      "ceoName": "NGUYỄN VIỆT HÙNG",
+      "ceoTitle": "Nhà Sáng Lập & CEO"
+    },
+    "corporateInfo": {
+      "title": "Thông Tin Doanh Nghiệp",
+      "companyName": {
+        "label": "Tên Công Ty",
+        "value1": "Công Ty TNHH Trí Tuệ Nhân Tạo VAIX Việt Nam",
+        "value2": "VAIX CO., LTD"
+      },
+      "established": {
+        "label": "Ngày Thành Lập",
+        "value": "Ngày 11 tháng 11 năm 2020"
+      },
+      "capital": {
+        "label": "Vốn Điều Lệ",
+        "value": "2 tỷ VNĐ"
+      },
+      "business": {
+        "label": "Ngành Nghề Kinh Doanh",
+        "value1": "Dịch Vụ Thuê Ngoài Phần Mềm",
+        "value2": "Phát Triển Robotics",
+        "value3": "Thiết Kế CAD/CAM"
+      },
+      "representative": {
+        "label": "Người Đại Diện",
+        "value": "NGUYỄN VIỆT HÙNG"
+      },
+      "headquarter": {
+        "label": "Trụ Sở Chính",
+        "value": "Số 2A, Ngõ 4, Vọng Thị, Tây Hồ, Hà Nội, Việt Nam"
+      },
+      "branch": {
+        "label": "Chi Nhánh",
+        "value1": "VAIX JAPAN CO., LTD",
+        "value2": "Tòa Nhà Ryoka, Tầng 11, 4-6-2 Muromachi, Nihonbashi, Chuo-ku, Tokyo, Nhật Bản"
+      },
+      "tel": {
+        "label": "Điện Thoại"
+      },
+      "email": {
+        "label": "Email"
+      }
+    },
+    "philosophy": {
+      "title": "Triết Lý Của Chúng Tôi",
+      "vision": {
+        "title": "TẦM NHÌN",
+        "content": "Cung cấp các giải pháp kỹ thuật và phần mềm độ chính xác cao thu hẹp khoảng cách kỹ thuật giữa Nhật Bản và Việt Nam, mang lại độ tin cậy \"chất lượng Nhật\" với tốc độ \"Agile-Việt Nam\"."
+      },
+      "mission": {
+        "title": "SỨ MỆNH",
+        "content": "Trở thành đối tác chuyên biệt đáng tin cậy nhất cho các doanh nghiệp Nhật Bản trong ngành Bán dẫn và Tự động hóa, được công nhận không phải bởi quy mô mà bởi độ phức tạp của các thách thức mà chúng tôi giải quyết."
+      },
+      "values": {
+        "title": "GIÁ TRỊ CỐT LÕI",
+        "value1": "Tư Duy Monozukuri",
+        "value2": "Hỗ Trợ Sâu Sắc",
+        "value3": "Chính Trực & Minh Bạch",
+        "value4": "Xuất Sắc Từ HUST"
+      }
+    },
+    "tieUp": {
+      "title": "Liên Doanh Vốn Với Systems Nakashima",
+      "intro": "Liên doanh vốn này mang lại ý nghĩa lớn lao cho cả hai tổ chức bằng cách kết hợp tài năng kỹ thuật linh hoạt của VAIX với chuyên môn công nghiệp sâu rộng của Systems Nakashima, tạo ra sức mạnh hiệp đồng thúc đẩy đổi mới trong CAD, robotics và chuyển đổi số toàn cầu.",
+      "imageCaptionSigning": "Lễ Ký Kết năm 2020",
+      "aboutTitle": "Về Công Ty Systems Nakashima",
+      "aboutDescription": "Được thành lập vào năm 1985 như một phần của Tập đoàn Nakashima, Systems Nakashima đã phát triển từ nguồn gốc thiết kế cánh quạt tàu biển thành công ty dẫn đầu trong giải pháp CNTT công nghiệp. Được thúc đẩy bởi triết lý \"Tạo Dựng Tối Ưu\", Systems Nakashima cung cấp công nghệ tinh vi giải quyết các thách thức kỹ thuật và kinh doanh thực tế thông qua bốn lĩnh vực kinh doanh:",
+      "business1": "Tạo dựng tối ưu dựa trên CAD độc quyền.",
+      "business2": "Tạo dựng tối ưu thông qua phát triển hệ thống kinh doanh và hỗ trợ triển khai, tận dụng chuyên môn sản xuất của Tập đoàn Nakashima.",
+      "business3": "Tạo dựng tối ưu thông qua phát triển hệ thống linh hoạt, là người tiên phong áp dụng nền tảng no-code Kintone.",
+      "business4": "Tạo dựng tối ưu trong chuyển đổi số đô thị, tập trung tại nơi sáng lập Okayama.",
+      "learnMore": "Để tìm hiểu thêm về đối tác của chúng tôi, khám phá",
+      "websiteLink": "trang web chính thức của Systems Nakashima"
+    }
+  },
+  "careers": {
+    "hero": {
+      "title1": "Lập Trình Tương Lai Của Bạn",
+      "title2": "Tạo Tác Động Đến Thế Giới",
+      "description": "VAIX tin tưởng vào tiềm năng của mỗi cá nhân. Chúng tôi coi trọng việc học hỏi, hợp tác và cùng nhau phát triển. Chia sẻ hồ sơ của bạn với chúng tôi. Nếu phù hợp, chúng tôi sẽ liên hệ và thực hiện bước tiếp theo cùng bạn.",
+      "cta": "Ứng tuyển ngay"
+    },
+    "jobListings": {
+      "searchPlaceholder": "Tìm kiếm công việc",
+      "noResults": "Không tìm thấy công việc phù hợp với tiêu chí tìm kiếm của bạn."
+    },
+    "growWithUs": {
+      "title": "Cùng Phát Triển Với Chúng Tôi",
+      "subtitle": "Chúng tôi đã xây dựng một môi trường làm việc nuôi dưỡng, nơi chúng tôi quan tâm đến sự phát triển của bạn và trao quyền cho bạn phát triển đam mê công nghệ.",
+      "benefits": {
+        "healthcare": {
+          "title": "Chăm Sóc Sức Khỏe Cá Nhân",
+          "description": "Tất cả nhân viên được hưởng chương trình chăm sóc sức khỏe cao cấp, họ có thể lựa chọn nơi khám và điều trị theo quy định của chính phủ"
+        },
+        "enhancement": {
+          "title": "Nâng Cao Năng Lực Cá Nhân",
+          "description": "Chúng tôi tập trung chuyên sâu vào nguồn nhân lực và cung cấp cơ hội học tập để phát triển cá nhân liên tục. Chúng tôi có chương trình đào tạo phù hợp với từng nhân viên."
+        },
+        "career": {
+          "title": "Lộ Trình Sự Nghiệp Tiến Bộ",
+          "description": "Chúng tôi luôn quan sát và ghi nhận hiệu suất của mỗi nhân viên. Chúng tôi tạo cơ hội bình đẳng cho mọi người để mở rộng triển vọng nghề nghiệp và thăng tiến lên các vị trí phù hợp với năng lực đã chứng minh của họ."
+        },
+        "beyond": {
+          "title": "Phá Vỡ Giới Hạn & Vượt Xa",
+          "description": "Chúng tôi tin vào khả năng vô hạn của trí tuệ con người và liên tục phấn đấu đạt đến những đỉnh cao công nghệ mới. VAIX thúc đẩy và tạo điều kiện cho sự phát triển để bạn luôn ở trạng thái tốt nhất."
+        }
+      }
+    },
+    "weAreVaixers": {
+      "title": "Chúng Tôi Là",
+      "titleHighlight": "VAIXERS",
+      "subtitle": "Tham gia đội ngũ của chúng tôi để làm việc trong môi trường thống nhất cao, nơi chúng ta cùng nhau phát triển như một.",
+      "card": {
+        "title1": "VAIX không chỉ là",
+        "title2": "một nơi làm việc !",
+        "description": "Chúng tôi là một gia đình với mục tiêu chung là mang công nghệ vào cuộc sống. Với tư cách là một đội, chúng tôi làm việc, chúng tôi phát triển và chúng tôi vui vẻ cùng nhau !"
+      }
+    }
+  }
+}
