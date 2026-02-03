@@ -32,7 +32,17 @@ const serviceStaticData = {
   "mobile-app": {
     slug: "mobile-app",
     href: "/services/mobile-app",
-    heroImage: "/images/services/mobile-app-hero.jpg"
+    heroImage: "/images/services/mobile-app-hero.jpg",
+    shortTitle: "Mobile App",
+    heroSubtitle: "Create Engaging Mobile Experiences for iOS & Android",
+    heroDescription:
+      "Native and cross-platform mobile applications built with React Native and Flutter. We create intuitive, performant apps that engage users and drive business results.",
+    seo: {
+      title: "Mobile App Development Services | VAIX",
+      description:
+        "iOS and Android app development. Native and cross-platform solutions using React Native and Flutter.",
+      keywords: ["mobile app", "iOS development", "Android development", "React Native", "Flutter"]
+    }
   },
   "erp-mes": {
     slug: "erp-mes",
