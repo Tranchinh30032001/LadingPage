@@ -56,7 +56,7 @@ export const services: Service[] = [
     heroSubtitle: "Create Engaging Mobile Experiences for iOS & Android",
     heroDescription:
       "Native and cross-platform mobile applications built with React Native and Flutter. We create intuitive, performant apps that engage users and drive business results.",
-    heroImage: "/images/services/mobile-app-hero.jpg",
+    heroImage: "/images/services/mobile-app/mobile-app-hero.png",
     seo: {
       title: "Mobile App Development Services | VAIX",
       description:

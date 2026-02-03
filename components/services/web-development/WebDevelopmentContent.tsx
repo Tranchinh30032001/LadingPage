@@ -4,6 +4,7 @@ import { BenefitCard, ServiceFeatureCard } from "@/components/services/cards";
 import { FadeIn, ScaleIn, StaggerContainer } from "@/components/ui/motion-wrapper";
 import Image from "next/image";
 import { CTABannerService } from "../CTABannerService";
+import TechnologiesSection from "../TechnologiesSection";
 
 const whyVaixItems = [
   {
@@ -43,6 +44,51 @@ const kintoneProcessItems = [
     title: "Optimize",
     icon: "/images/services/web-development/kintone-optimize.png",
     description: "After using the app, if you need to change a workflow or update the information of your database app, we can support you to redesign and relaunch the app that best suits your company."
+  }
+];
+
+const technologies = [
+  {
+    category: "Frontend",
+    items: [
+      { name: "HTML5", logo: "/images/services/common/technologies/html5.png" },
+      { name: "JavaScript", logo: "/images/services/common/technologies/javascript.png" },
+      { name: "CSS3", logo: "/images/services/common/technologies/css3.png" },
+      { name: "Vue", logo: "/images/services/common/technologies/vue.png" },
+      { name: "TypeScript", logo: "/images/services/common/technologies/typescript.png" },
+      { name: "React", logo: "/images/services/common/technologies/react.png" },
+    ]
+  },
+  {
+    category: "Backend",
+    items: [
+      { name: "PHP", logo: "/images/services/common/technologies/php.png" },
+      { name: "Ruby", logo: "/images/services/common/technologies/ruby.png" },
+      { name: "Java", logo: "/images/services/common/technologies/java.png" },
+      { name: "Node.js", logo: "/images/services/common/technologies/nodejs.png" },
+      { name: "Redis", logo: "/images/services/common/technologies/redis.png" },
+      { name: "JavaScript", logo: "/images/services/common/technologies/javascript.png" },
+    ]
+  },
+  {
+    category: "Frameworks",
+    items: [
+      { name: "Laravel", logo: "/images/services/common/technologies/laravel.png" },
+      { name: "Rails", logo: "/images/services/common/technologies/rails.png" },
+      { name: "Hibernate", logo: "/images/services/common/technologies/hibernate.png" },
+      { name: "Spring", logo: "/images/services/common/technologies/spring.png" },
+    ]
+  },
+  {
+    category: "Database",
+    items: [
+      { name: "PostgreSQL", logo: "/images/services/common/technologies/postgresql.png" },
+      { name: "MySQL", logo: "/images/services/common/technologies/mysql.png" },
+      { name: "SQL Server", logo: "/images/services/common/technologies/sqlserver.png" },
+      { name: "Oracle", logo: "/images/services/common/technologies/oracle.png" },
+      { name: "MongoDB", logo: "/images/services/common/technologies/mongodb.png" },
+      { name: "Redis", logo: "/images/services/common/technologies/redis.png" },
+    ]
   }
 ];
 
@@ -195,7 +241,10 @@ export function WebDevelopmentContent() {
           </div>
         </FadeIn>
       </section>
-      
+
+      {/* Technologies Section */}
+      <TechnologiesSection technologies={technologies} />
+      {/* CTA Banner */}
       <CTABannerService />
     </>
   );
