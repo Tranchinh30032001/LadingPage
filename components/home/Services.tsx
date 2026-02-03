@@ -21,49 +21,49 @@ const services = [
     title: "Offshore Development Center",
     description:
       "A dedicated team of managers and developers who have been handpicked to complement the client's skill set and culture.",
-    icon: Globe,
+    icon: "/images/home/offshore.png",
   },
   {
     title: "Web & Web Application Development",
     description:
       "We offer end-to-end services from planning sitemap and wire-frame, design page layouts to actual implementation and maintenance.",
-    icon: Monitor,
+    icon: "/images/home/web.png",
   },
   {
     title: "Mobile Application Development",
     description:
       "We build native, hybrid, and cross-platform apps that run on all major operating systems like iOS, Android, Window Phone, etc.",
-    icon: Smartphone,
+    icon: "/images/home/mobile.png",
   },
   {
     title: "AI Solutions",
     description:
       "We empower enterprises with cutting-edge AI integration to automate complex tasks, optimize manufacturing workflows, and drive data-led decision making.",
-    icon: Bot,
+    icon: "/images/home/ai.png",
   },
   {
     title: "ERP • MES Development",
     description:
       "We assist you in digital transformation by ensuring real-time data visibility and optimized resource management",
-    icon: Factory,
+    icon: "/images/home/erp.png",
   },
   {
     title: "Robotics Development",
     description:
       "We provide cutting-edge control solutions for 4-axis and 5-axis industrial robots, ensuring seamless motion synchronization and high-speed accuracy",
-    icon: Cpu,
+    icon: "/images/home/robotics.png",
   },
   {
     title: "VR/AR Development",
     description:
       "We deliver immersive XR solutions that transform industrial training and operational guidance into high-fidelity, interactive digital experiences",
-    icon: Glasses,
+    icon: "/images/home/vr.png",
   },
   {
     title: "CAD/CAM Design",
     description:
       "Our expert CAD/CAM solutions are designed to streamline your product development lifecycle, reducing material waste and accelerating time-to-market.",
-    icon: Cog,
+    icon: "/images/home/cad.png",
   },
 ];
 
