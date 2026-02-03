@@ -17,8 +17,7 @@ interface ServiceHighlightCardProps {
 }
 
 /**
- * ServiceHighlightCard - Card with colored accent border at top, icon, italic title, description
- * Used for highlighting key services with visual emphasis
+ * ServiceHighlightCard - Đã cập nhật layout với Icon nằm đè lên viền (Floating Icon)
  */
 export function ServiceHighlightCard({
   title,
@@ -34,34 +33,34 @@ export function ServiceHighlightCard({
   return (
     <motion.div
       className={cn(
-        "flex flex-col items-center rounded-lg border border-border bg-card overflow-hidden h-full",
+        "flex flex-col items-center rounded-lg border border-border bg-card h-full transition-shadow relative pt-16",
+        "hover:shadow-lg pb-8", 
         className
       )}
       whileHover={{
         y: -5,
-        boxShadow: "0 10px 30px -10px rgba(0,0,0,0.1)"
       }}
       transition={{ duration: 0.2 }}
     >
-      {/* Accent Border Top */}
-      <div className={cn("w-full h-1", accentColor)} />
 
-      <div className="flex flex-col items-center p-6 text-center flex-1">
-        {/* Icon */}
-        {icon && (
-          <div className={cn("relative mb-8 h-28 w-auto", iconClassName)}>
-            <Image
-              src={icon || "/placeholder.svg"}
-              alt={iconAlt || title}
-              width={140}
-              height={112}
-              className="object-contain h-full w-auto"
-            />
-          </div>
-        )}
+      {icon && (
+        <div className={cn(
+          "absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 h-24 w-24 z-10", 
+          iconClassName
+        )}>
+          <Image
+            src={icon || "/placeholder.svg"}
+            alt={iconAlt || title}
+            width={96}
+            height={96}
+            className="object-contain w-full h-full"
+          />
+        </div>
+      )}
 
+      <div className="flex flex-col items-center p-6 text-center flex-1 w-full">
         {/* Title */}
-        <h4 className={cn("font-bold italic text-foreground text-xl mb-6", titleClassName)}>
+        <h4 className={cn("font-bold text-foreground text-lg mb-4", titleClassName)}>
           {title}
         </h4>
 
