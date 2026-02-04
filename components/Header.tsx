@@ -2,7 +2,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import * as React from "react";
-import { Globe } from "lucide-react";
+import { Globe, ChevronDown } from "lucide-react";
 import {
   NavigationMenu,
   NavigationMenuContent,
@@ -34,6 +34,10 @@ export function Header() {
   const locale = useLocale();
   const pathname = usePathname();
   const router = useRouter();
+  const [servicesOpen, setServicesOpen] = React.useState(false);
+  const servicesMenuRef = React.useRef<HTMLDivElement>(null);
+  const [localeOpen, setLocaleOpen] = React.useState(false);
+  const localeMenuRef = React.useRef<HTMLDivElement>(null);
 
   // Create service navigation items from translations
   const serviceNavItems = SERVICE_SLUGS.map(slug => ({
@@ -48,6 +52,32 @@ export function Header() {
     // Navigate to new locale
     router.push(`/${newLocale}${pathWithoutLocale}`);
   };
+
+  // Close services menu when pathname changes
+  React.useEffect(() => {
+    setServicesOpen(false);
+    setLocaleOpen(false);
+  }, [pathname]);
+
+  // Handle click outside to close menus
+  React.useEffect(() => {
+    const handleClickOutside = (event: MouseEvent) => {
+      if (servicesMenuRef.current && !servicesMenuRef.current.contains(event.target as Node)) {
+        setServicesOpen(false);
+      }
+      if (localeMenuRef.current && !localeMenuRef.current.contains(event.target as Node)) {
+        setLocaleOpen(false);
+      }
+    };
+
+    if (servicesOpen || localeOpen) {
+      document.addEventListener('mousedown', handleClickOutside);
+    }
+
+    return () => {
+      document.removeEventListener('mousedown', handleClickOutside);
+    };
+  }, [servicesOpen, localeOpen]);
 
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/80 backdrop-blur-md supports-[backdrop-filter]:bg-background/60 flex justify-center">
@@ -71,34 +101,64 @@ export function Header() {
           <NavigationMenu key={pathname} viewport={false}>
             <NavigationMenuList className="gap-6">
               <NavigationMenuItem>
-                <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>
+                <NavigationMenuLink asChild className={cn(navigationMenuTriggerStyle(), "hover:text-primary")}>
                   <Link href={`/${locale}`}>{t('header.nav.home')}</Link>
                 </NavigationMenuLink>
               </NavigationMenuItem>
               <NavigationMenuItem>
-                <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>
+                <NavigationMenuLink asChild className={cn(navigationMenuTriggerStyle(), "hover:text-primary")}>
                   <Link href={`/${locale}/company`}>{t('header.nav.company')}</Link>
                 </NavigationMenuLink>
               </NavigationMenuItem>
+              <div ref={servicesMenuRef} className="relative">
+                <button
+                  type="button"
+                  className={cn(
+                    navigationMenuTriggerStyle(),
+                    "hover:text-primary inline-flex items-center gap-1",
+                    servicesOpen && "text-primary"
+                  )}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    setServicesOpen(!servicesOpen);
+                  }}
+                  onPointerEnter={(e) => e.stopPropagation()}
+                  onPointerMove={(e) => e.stopPropagation()}
+                  onPointerLeave={(e) => e.stopPropagation()}
+                >
+                  {t('header.nav.services')}
+                  <ChevronDown 
+                    className={cn(
+                      "size-3 transition-transform duration-300",
+                      servicesOpen && "rotate-180"
+                    )}
+                  />
+                </button>
+                {servicesOpen && (
+                  <div className="absolute top-full left-0 mt-1.5 w-[280px] p-4 bg-[#565656] rounded-md shadow-lg animate-in fade-in-0 zoom-in-95">
+                    <ul className="flex flex-col gap-2">
+                      {serviceNavItems.map((service, index) => (
+                        <li key={service.href}>
+                          <Link
+                            href={`/${locale}${service.href}`}
+                            className="block select-none text-base font-semibold leading-none no-underline outline-none shadow-2xl transition-colors text-white hover:text-primary focus:text-primary mb-3"
+                          >
+                            {service.title}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+              </div>
               <NavigationMenuItem>
-                <NavigationMenuTrigger>{t('header.nav.services')}</NavigationMenuTrigger>
-                <NavigationMenuContent>
-                  <ul className="flex flex-col w-[280px] p-4 bg-[#565656] ">
-                    {serviceNavItems.map((service) => (
-                      <ListItem key={service.href} href={`/${locale}${service.href}`}>
-                        {service.title}
-                      </ListItem>
-                    ))}
-                  </ul>
-                </NavigationMenuContent>
-              </NavigationMenuItem>
-              <NavigationMenuItem>
-                <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>
+                <NavigationMenuLink asChild className={cn(navigationMenuTriggerStyle(), "hover:text-primary")}>
                   <Link href={`/${locale}/careers`}>{t('header.nav.careers')}</Link>
                 </NavigationMenuLink>
               </NavigationMenuItem>
               <NavigationMenuItem>
-                <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>
+                <NavigationMenuLink asChild className={cn(navigationMenuTriggerStyle(), "hover:text-primary")}>
                   <Link href={`/${locale}/contact`}>{t('header.nav.contact')}</Link>
                 </NavigationMenuLink>
               </NavigationMenuItem>
@@ -108,33 +168,52 @@ export function Header() {
 
         {/* Language Selector - Right Aligned */}
         <div className="flex w-[200px] justify-end items-center space-x-4">
-          <NavigationMenu>
-            <NavigationMenuList>
-              <NavigationMenuItem>
-                <NavigationMenuTrigger className="flex items-center gap-1 font-medium">
-                  <Globe className="h-4 w-4" />
-                  <span>{locale.toUpperCase()}</span>
-                </NavigationMenuTrigger>
-                <NavigationMenuContent>
-                  <ul className="flex flex-col w-[150px] p-2 bg-background">
-                    {locales.map((loc) => (
-                      <li key={loc}>
-                        <button
-                          onClick={() => switchLocale(loc)}
-                          className={cn(
-                            "w-full text-left px-3 py-2 text-sm rounded-sm hover:bg-accent transition-colors",
-                            locale === loc && "bg-accent"
-                          )}
-                        >
-                          {localeNames[loc]}
-                        </button>
-                      </li>
-                    ))}
-                  </ul>
-                </NavigationMenuContent>
-              </NavigationMenuItem>
-            </NavigationMenuList>
-          </NavigationMenu>
+          <div ref={localeMenuRef} className="relative">
+            <button
+              type="button"
+              className={cn(
+                navigationMenuTriggerStyle(),
+                "flex items-center gap-1 font-medium hover:text-primary",
+                localeOpen && "text-primary"
+              )}
+              onClick={(e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                setLocaleOpen(!localeOpen);
+              }}
+            >
+              <Globe className="h-4 w-4" />
+              <span>{locale.toUpperCase()}</span>
+              <ChevronDown 
+                className={cn(
+                  "size-3 transition-transform duration-300",
+                  localeOpen && "rotate-180"
+                )}
+              />
+            </button>
+            {localeOpen && (
+              <div className="absolute top-full right-0 mt-1.5 w-[180px] p-4 bg-[#565656] rounded-md shadow-lg animate-in fade-in-0 zoom-in-95">
+                <ul className="flex flex-col gap-2">
+                  {locales.map((loc) => (
+                    <li key={loc}>
+                      <button
+                        onClick={() => {
+                          switchLocale(loc);
+                          setLocaleOpen(false);
+                        }}
+                        className={cn(
+                          "w-full text-left text-base font-semibold leading-none no-underline outline-none transition-colors text-white hover:text-primary focus:text-primary mb-3",
+                          locale === loc && "text-primary"
+                        )}
+                      >
+                        {localeNames[loc]}
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+          </div>
         </div>
       </div>
     </header>

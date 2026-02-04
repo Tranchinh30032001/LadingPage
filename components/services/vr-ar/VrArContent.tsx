@@ -1,7 +1,7 @@
 "use client";
 
 import { BenefitCard } from "@/components/services/cards";
-import { ServiceIconCard } from "@/components/services/cards";
+import { ServiceHighlightCard } from "@/components/services/cards";
 import { FadeIn, ScaleIn } from "@/components/ui/motion-wrapper";
 import Image from "next/image";
 import { CTABannerService } from "../CTABannerService";
@@ -131,52 +131,25 @@ export function VrArContent({ whyVaix, ourServices, coreTechnologies: coreTech, 
         </FadeIn>
 
         <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4 mt-12">
-          {ourServices.items.map((item, index) => (
-            <FadeIn key={item.title} direction="up" delay={index * 0.08}>
-              <div className="flex flex-col h-full">
-                <ServiceIconCard
+          {ourServices.items.map((item, index) => {
+            // Build description array with Focus, Application, and Key Value
+            const descriptionItems = [];
+            if (item.focus) descriptionItems.push(`Focus: ${item.focus}`);
+            if (item.application) descriptionItems.push(`Application: ${item.application}`);
+            if (item.benefit) descriptionItems.push(`Key Value: ${item.benefit}`);
+            
+            return (
+              <FadeIn key={item.title} direction="up" delay={index * 0.08}>
+                <ServiceHighlightCard
                   title={item.title}
+                  description={descriptionItems}
                   icon={serviceIconMap[item.title] || "/images/services/vr-ar/vr-industrial-safety-mastery.png"}
                   iconAlt={item.title}
-                  className="mb-6"
+                  showBullets={true}
                 />
-
-                {/* Details list below the card */}
-                <ul className="space-y-2 text-sm text-muted-foreground">
-                  {item.focus && (
-                    <li className="flex items-start">
-                      <span className="mr-2">•</span>
-                      <span><strong>Focus:</strong> {item.focus}</span>
-                    </li>
-                  )}
-                  {item.content && (
-                    <li className="flex items-start">
-                      <span className="mr-2">•</span>
-                      <span><strong>Content:</strong> {item.content}</span>
-                    </li>
-                  )}
-                  {item.benefit && (
-                    <li className="flex items-start">
-                      <span className="mr-2">•</span>
-                      <span><strong>Benefit:</strong> {item.benefit}</span>
-                    </li>
-                  )}
-                  {item.howItWorks && (
-                    <li className="flex items-start">
-                      <span className="mr-2">•</span>
-                      <span><strong>How It Works:</strong> {item.howItWorks}</span>
-                    </li>
-                  )}
-                  {item.application && (
-                    <li className="flex items-start">
-                      <span className="mr-2">•</span>
-                      <span><strong>Application:</strong> {item.application}</span>
-                    </li>
-                  )}
-                </ul>
-              </div>
-            </FadeIn>
-          ))}
+              </FadeIn>
+            );
+          })}
         </div>
       </section>
 

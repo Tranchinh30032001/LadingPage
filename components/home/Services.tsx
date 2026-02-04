@@ -16,14 +16,14 @@ import { FadeIn, StaggerContainer } from "@/components/ui/motion-wrapper";
 
 export function Services({ translations }: { translations: any }) {
   const services = [
-    { icon: Globe },
-    { icon: Monitor },
-    { icon: Smartphone },
-    { icon: Bot },
-    { icon: Factory },
-    { icon: Cpu },
-    { icon: Glasses },
-    { icon: Cog },
+    { icon: "/images/home/offshore.png" },
+    { icon: "/images/home/web.png" },
+    { icon: "/images/home/mobile.png" },
+    { icon: "/images/home/erp.png" },
+    { icon: "/images/home/robotics.png" },
+    { icon: "/images/home/ai.png" },
+    { icon: "/images/home/vr.png" },
+    { icon: "/images/home/cad.png" },
   ];
 
   return (
