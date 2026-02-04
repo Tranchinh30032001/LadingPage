@@ -1,7 +1,5 @@
-import * as React from "react"
 import { FadeIn, ScaleIn } from "@/components/ui/motion-wrapper"
 import Image from "next/image";
-
 
 interface MessageCEOSectionProps {
   title: string;
@@ -53,15 +51,6 @@ export function MessageCEOSection({
               className="object-cover"
               priority
             />
-
-            {/* Replace with actual CEO image */}
-            {/* <Image
-              src="/hero-image.png"
-              alt="Corporate team collaboration"
-              fill
-              className="object-cover"
-              priority
-            /> */}
           </div>
           <div className="text-center">
             <h4 className="text-xl font-bold text-gray-800">{ceoName}</h4>

@@ -1,15 +1,5 @@
 "use client";
 
-import {
-  Globe,
-  Monitor,
-  Smartphone,
-  Bot,
-  Factory,
-  Cpu,
-  Glasses,
-  Cog,
-} from "lucide-react";
 import { ServiceCard } from "./ServiceCard";
 import { FadeIn, StaggerContainer } from "@/components/ui/motion-wrapper";
 

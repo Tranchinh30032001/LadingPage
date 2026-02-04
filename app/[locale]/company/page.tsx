@@ -8,7 +8,6 @@ import { PhilosophySection } from "@/components/company/PhilosophySection";
 import { TieUpSection } from "@/components/company/TieUpSection";
 import { ManagementBoardSection } from "@/components/company/ManagementBoardSection";
 import { ContactSection } from "@/components/company/ContactSection";
-import { Separator } from "@/components/Separator";
 import type { Locale } from "@/i18n-config";
 
 interface PageProps {

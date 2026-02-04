@@ -1,6 +1,4 @@
-import * as React from "react"
 import { FadeIn, StaggerContainer } from "@/components/ui/motion-wrapper"
-
 
 interface CorporateInfoSectionProps {
   translations: {

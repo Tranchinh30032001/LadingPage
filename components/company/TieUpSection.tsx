@@ -1,7 +1,5 @@
-import * as React from "react"
 import Image from "next/image"
 import { FadeIn, ScaleIn } from "@/components/ui/motion-wrapper"
-
 
 interface TieUpSectionProps {
   translations: {

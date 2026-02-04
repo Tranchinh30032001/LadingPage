@@ -2,7 +2,6 @@ import * as React from "react"
 import { ScanEye, Goal, HandHeart } from 'lucide-react';
 import { FadeIn, StaggerContainer } from "@/components/ui/motion-wrapper"
 
-
 function PhilosophyCard({ title, icon: Icon, children }: { title: string, icon: any, children: React.ReactNode }) {
   return (
     <div className="bg-gray-50/50 rounded-lg p-8 flex flex-col items-center text-center h-full">

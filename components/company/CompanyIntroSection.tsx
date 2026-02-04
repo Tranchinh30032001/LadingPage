@@ -5,7 +5,6 @@ import Image from "next/image"
 import { FadeIn, ScaleIn } from "@/components/ui/motion-wrapper"
 import { Separator } from "../Separator"
 
-
 interface CompanyIntroSectionProps {
   title: string;
 }

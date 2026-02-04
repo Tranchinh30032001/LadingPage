@@ -1,7 +1,6 @@
 import Image from "next/image"
 import { FadeIn, StaggerContainer } from "@/components/ui/motion-wrapper"
 
-
 const boardMembers = [
   { name: "NGUYEN VIET HUNG", role: "Founder & CEO", image: "/images/company/CEO.jpg" },
   { name: "LE THANH NGHI", role: "Vice President of Vaix Japan", image: '/images/company/LeThanhNghi.svg' },

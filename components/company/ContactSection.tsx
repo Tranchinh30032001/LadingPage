@@ -1,5 +1,4 @@
-import * as React from "react"
-import { FadeIn, ScaleIn } from "@/components/ui/motion-wrapper"
+import { FadeIn } from "@/components/ui/motion-wrapper"
 import { Button } from "../ui/button"
 
 export function ContactSection() {
@@ -85,14 +84,6 @@ export function ContactSection() {
             ></textarea>
           </div>
 
-          {/* <div className="text-center pt-2">
-            <button
-              type="submit"
-              className="px-12 py-3 bg-gray-500 hover:bg-gray-600 text-white font-medium rounded-lg transition-colors cursor-pointer"
-            >
-              Submit
-            </button>
-          </div> */}
           <FadeIn delay={0.5}>
             <div className="flex justify-center pt-4">
               <Button
