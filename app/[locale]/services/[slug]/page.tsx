@@ -47,7 +47,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 }
 
 // Map slugs to their content components
-const serviceContentMap: Record<string, React.ComponentType> = {
+const serviceContentMap: Record<string, React.ComponentType<any>> = {
   "offshore": OffshoreContent,
   "web-development": WebDevelopmentContent,
   "mobile-app": MobileAppContent,
@@ -68,6 +68,12 @@ export default async function ServicePage({ params }: PageProps) {
   }
 
   const ContentComponent = serviceContentMap[slug];
+  // Get service-specific translations
+  const serviceTranslations = messages.services?.[slug]?.detail || {};
+  // Get common translations (e.g., technologies section)
+  const commonTranslations = {
+    technologiesSection: messages.services?.common?.technologies
+  };
 
   return (
     <main>
@@ -82,7 +88,7 @@ export default async function ServicePage({ params }: PageProps) {
       />
 
       {/* Service-specific content */}
-      {ContentComponent && <ContentComponent />}
+      {ContentComponent && <ContentComponent {...serviceTranslations} {...commonTranslations} />}
     </main>
   );
 }

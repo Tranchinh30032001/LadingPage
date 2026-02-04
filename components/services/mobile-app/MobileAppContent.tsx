@@ -6,54 +6,66 @@ import Image from "next/image";
 import { CTABannerService } from "../CTABannerService";
 import TechnologiesSection from "../TechnologiesSection";
 
-const whyVaixItems = [
-  {
-    title: "End-to-End Support",
-    icon: "/images/services/mobile-app/end-to-end-support.png",
-    description: "From concept consulting to App Store/Google Play submission."
-  },
-  {
-    title: "QA Excellence",
-    icon: "/images/services/mobile-app/qa-excellence.png",
-    description: "We have a total array of standard devices to ensure compatibility across all screen sizes and OS version."
-  },
-  {
-    title: "Post-Launch Companion",
-    icon: "/images/services/mobile-app/post-launch-companion.png",
-    description: "We provide continuous updates to keep up with new OS releases."
-  },
-  {
-    title: "Latest Technology Adoption",
-    icon: "/images/services/mobile-app/latest-technology-adoption.png",
-    description: "We always keep up-to-date with the latest technologies to improve development efficiency, system stability and long-term maintainability."
-  }
-];
+interface WhyVaixItem {
+  title: string;
+  description: string;
+}
 
-const appDevProcessSrc = "/images/services/mobile-app/mobile-app-process.png"
+interface CoreServiceItem {
+  title: string;
+  description: string;
+}
 
-const coreServicesItems = [
-  {
-    title: "Native App Development",
-    icon: "/images/services/mobile-app/native-app-development.png",
-    description: "iOS and Android-based Mobile App Development & Maintenance. VAIX provides full-scale native mobile app development services. Our Mobile App experts combine sophisticated tools and components, flexible user-friendly approaches to design apps that can easily be navigated with comfort and ease by any customers."
-  },
-  {
-    title: "Hybrid App Development",
-    icon: "/images/services/mobile-app/hybrid-app-development.png",
-    description: "The demand for cross-platform functional applications continues to grow, and Hybrid helps save time from developing this alike for any new platforms coupled to maximise the promotion of Multiple Applications, which leave room to target larger audience and boost performance for mobile environments."
-  },
-  {
-    title: "App Maintenance & Support",
-    icon: "/images/services/mobile-app/app-maintenance-support.png",
-    description: "We will help to upgrade old apps to modern versions and maintain the next wave of applications on on-going after launch by monitoring performance, fixing bugs, covering tech new, migrating to new languages or better cloud and supporting small later needs and business-focused."
-  }
-];
+interface MobileAppContentProps {
+  whyVaix: {
+    title: string;
+    items: WhyVaixItem[];
+  };
+  process: {
+    title: string;
+  };
+  coreServices: {
+    title: string;
+    items: CoreServiceItem[];
+  };
+  technologiesSection?: {
+    title: string;
+    description: string;
+  };
+}
+
+const iconMap: Record<string, string> = {
+  "End-to-End Support": "/images/services/mobile-app/end-to-end-support.png",
+  "エンドツーエンドサポート": "/images/services/mobile-app/end-to-end-support.png",
+  "Hỗ trợ toàn diện": "/images/services/mobile-app/end-to-end-support.png",
+  "QA Excellence": "/images/services/mobile-app/qa-excellence.png",
+  "Xuất sắc về QA": "/images/services/mobile-app/qa-excellence.png",
+  "Post-Launch Companion": "/images/services/mobile-app/post-launch-companion.png",
+  "ローンチ後のパートナー": "/images/services/mobile-app/post-launch-companion.png",
+  "Đồng hành sau ra mắt": "/images/services/mobile-app/post-launch-companion.png",
+  "Latest Technology Adoption": "/images/services/mobile-app/latest-technology-adoption.png",
+  "最新テクノロジーの採用": "/images/services/mobile-app/latest-technology-adoption.png",
+  "Áp dụng công nghệ mới nhất": "/images/services/mobile-app/latest-technology-adoption.png"
+};
+
+const serviceIconMap: Record<string, string> = {
+  "Native App Development": "/images/services/mobile-app/native-app-development.png",
+  "ネイティブアプリ開発": "/images/services/mobile-app/native-app-development.png",
+  "Phát Triển Ứng Dụng Native": "/images/services/mobile-app/native-app-development.png",
+  "Hybrid App Development": "/images/services/mobile-app/hybrid-app-development.png",
+  "ハイブリッドアプリ開発": "/images/services/mobile-app/hybrid-app-development.png",
+  "Phát Triển Ứng Dụng Hybrid": "/images/services/mobile-app/hybrid-app-development.png",
+  "App Maintenance & Support": "/images/services/mobile-app/app-maintenance-support.png",
+  "アプリ保守・サポート": "/images/services/mobile-app/app-maintenance-support.png",
+  "Bảo Trì & Hỗ Trợ Ứng Dụng": "/images/services/mobile-app/app-maintenance-support.png"
+};
+
+const appDevProcessSrc = "/images/services/mobile-app/mobile-app-process.png";
 
 const technologies = [
   {
     category: "Frontend",
     items: [
-      { name: "Flutter", logo: "/images/services/common/technologies/flutter.png" },
       { name: "JavaScript", logo: "/images/services/common/technologies/javascript.png" },
       { name: "React", logo: "/images/services/common/technologies/react.png" },
       { name: "Vue", logo: "/images/services/common/technologies/vue.png" },
@@ -93,24 +105,24 @@ const technologies = [
   }
 ];
 
-export function MobileAppContent() {
+export function MobileAppContent({ whyVaix, process, coreServices, technologiesSection }: MobileAppContentProps) {
   return (
     <>
       {/* Why VAIX? Section */}
       <section className="container py-12 md:py-16">
         <FadeIn>
           <h2 className="text-2xl font-bold text-foreground mb-8 md:text-3xl">
-            Why VAIX?
+            {whyVaix.title}
           </h2>
         </FadeIn>
 
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {whyVaixItems.map((item, index) => (
+          {whyVaix.items.map((item, index) => (
             <ScaleIn key={item.title} delay={index * 0.1}>
               <BenefitCard
                 title={item.title}
                 description={item.description}
-                icon={item.icon}
+                icon={iconMap[item.title] || "/images/services/mobile-app/end-to-end-support.png"}
                 iconAlt={item.title}
               />
             </ScaleIn>
@@ -122,7 +134,7 @@ export function MobileAppContent() {
       <section className="py-12 md:py-16 bg-[#eff3f8]">
         <FadeIn>
           <h2 className="container text-2xl font-bold text-foreground mb-8 md:text-3xl">
-            Mobile App Development Process
+            {process.title}
           </h2>
         </FadeIn>
 
@@ -131,7 +143,7 @@ export function MobileAppContent() {
             <div className="w-full max-w-4xl rounded-lg p-8 flex items-center justify-center min-h-[500px] bg-gray-50">
               <Image
                 src={appDevProcessSrc}
-                alt="Mobile App Development Process"
+                alt={process.title}
                 width={1000}
                 height={500}
                 className="object-contain"
@@ -145,17 +157,17 @@ export function MobileAppContent() {
       <section className="container py-12 md:py-16">
         <FadeIn>
           <h2 className="text-2xl font-bold text-foreground mb-8 md:text-3xl">
-            Core Services
+            {coreServices.title}
           </h2>
         </FadeIn>
 
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {coreServicesItems.map((item, index) => (
+          {coreServices.items.map((item, index) => (
             <FadeIn key={item.title} direction="up" delay={index * 0.08}>
               <ServiceFeatureCard
                 title={item.title}
                 description={item.description}
-                icon={item.icon}
+                icon={serviceIconMap[item.title] || "/images/services/mobile-app/native-app-development.png"}
                 iconAlt={item.title}
               />
             </FadeIn>
@@ -164,7 +176,12 @@ export function MobileAppContent() {
       </section>
 
       {/* Technologies Section */}
-      <TechnologiesSection technologies={technologies} minBoxes={6} />
+      <TechnologiesSection
+        technologies={technologies}
+        minBoxes={6}
+        title={technologiesSection?.title}
+        description={technologiesSection?.description}
+      />
 
       {/* CTA Banner */}
       <CTABannerService />

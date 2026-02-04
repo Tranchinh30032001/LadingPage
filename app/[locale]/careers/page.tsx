@@ -37,6 +37,8 @@ export default async function CareersPage({ params }: PageProps) {
       <JobListings
         searchPlaceholder={t.jobListings?.searchPlaceholder || "Search job"}
         noResults={t.jobListings?.noResults || "No jobs found matching your search criteria."}
+        locale={locale}
+        jobs={t.jobListings?.jobs || []}
       />
       <Separator />
       <GrowWithUs

@@ -11,7 +11,7 @@ export default async function Home({ params }: LocaleParams) {
   const messages = await getMessages({ locale }) as any;
 
   return (
-    <main className="flex min-h-screen flex-col items-center justify-between bg-zinc-50 dark:bg-black">
+    <main className="flex min-h-screen flex-col items-center justify-between dark:bg-black">
       <Hero translations={messages.home.hero} />
       <Services translations={messages.home.services} />
       <CoreCapabilities translations={messages.home.coreCapabilities} />

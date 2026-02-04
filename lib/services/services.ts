@@ -32,7 +32,7 @@ const serviceStaticData = {
   "mobile-app": {
     slug: "mobile-app",
     href: "/services/mobile-app",
-    heroImage: "/images/services/mobile-app-hero.jpg",
+    heroImage: "/images/services/mobile-app/mobile-app-hero.png",
     shortTitle: "Mobile App",
     heroSubtitle: "Create Engaging Mobile Experiences for iOS & Android",
     heroDescription:
@@ -67,7 +67,7 @@ const serviceStaticData = {
   "cad-cam-design": {
     slug: "cad-cam-design",
     href: "/services/cad-cam-design",
-    heroImage: "/images/services/cad-cam-design/cad-cam-hero.png"
+    heroImage: "/images/services/cad-cam/cad-cam-hero.png"
   }
 } as const;
 

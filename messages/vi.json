@@ -270,7 +270,105 @@
     },
     "jobListings": {
       "searchPlaceholder": "Tìm kiếm công việc",
-      "noResults": "Không tìm thấy công việc phù hợp với tiêu chí tìm kiếm của bạn."
+      "noResults": "Không tìm thấy công việc phù hợp với tiêu chí tìm kiếm của bạn.",
+      "jobs": [
+        {
+          "id": "1",
+          "image": "/images/careers/card-careers1.png",
+          "slug": "account-manager-vaix-japan",
+          "location": "Tokyo",
+          "title": "Quản Lý Tài Khoản, N2+",
+          "description": "Chịu trách nhiệm bán hàng và chăm sóc khách hàng hiện tại. Điều phối giữa nhóm dịch vụ vào tài khoản..."
+        },
+        {
+          "id": "2",
+          "image": "/images/careers/card-careers1.png",
+          "slug": "cpp-developer",
+          "location": "Hà Nội",
+          "title": "Lập Trình Viên C/C++, N3+",
+          "description": "Thực hiện lập trình C/C++ trên hệ điều hành Windows. Phát triển, sửa đổi và triển khai phần mềm tuân thủ các tiêu chuẩn mã hóa chất lượng cao..."
+        },
+        {
+          "id": "3",
+          "image": "/images/careers/card-careers1.png",
+          "location": "Hà Nội",
+          "slug": "project-manager-n2",
+          "title": "Quản Lý Dự Án - N2+",
+          "description": "Điều phối nguồn lực nội bộ và các bên thứ ba/nhà cung cấp để thực hiện dự án hoàn hảo. Đảm bảo rằng tất cả..."
+        },
+        {
+          "id": "4",
+          "image": "/images/careers/card-careers1.png",
+          "slug": "php-laravel-lead",
+          "location": "Hà Nội",
+          "title": "Trưởng Nhóm PHP Laravel",
+          "description": "Phát triển tính năng mới, điều khiển cho các ứng dụng phục vụ hàng nghìn người dùng toàn cầu. Xây dựng các công cụ phần mềm mới và cho trải nghiệm người dùng nâng cao..."
+        },
+        {
+          "id": "5",
+          "image": "/images/careers/card-careers1.png",
+          "slug": "comtor-n2",
+          "location": "Hà Nội",
+          "title": "Comtor, N2+",
+          "description": "Tham gia các dự án cho khách hàng trong và ngoài nước để giao tiếp kinh doanh, hệ thống bảo hiểm, quản lý sử dụng..."
+        },
+        {
+          "id": "6",
+          "image": "/images/careers/card-careers1.png",
+          "slug": "test-lead-it",
+          "location": "Hà Nội",
+          "title": "Trưởng Nhóm Test",
+          "description": "Đọc và hiểu các yêu cầu của dự án IT. Phân tích/thu thập yêu cầu. Tạo tài liệu kiểm thử TEST, tài liệu người dùng..."
+        },
+        {
+          "id": "7",
+          "image": "/images/careers/card-careers1.png",
+          "slug": "react-native-developer",
+          "location": "Hà Nội",
+          "title": "Lập Trình Viên React Native",
+          "description": "Thiết kế và xây dựng ứng dụng cho mobile apps. Cộng tác với các nhóm phát triển sản phẩm đa chức năng để xác định tính năng và..."
+        },
+        {
+          "id": "8",
+          "image": "/images/careers/card-careers1.png",
+          "slug": "python-developer",
+          "location": "Hà Nội",
+          "title": "Lập Trình Viên Python",
+          "description": "Tham gia phát triển website và thiết kế backend từ đầu hoặc dựa trên yêu cầu từ khách hàng Nhật Bản. Cộng tác và quản lý công việc..."
+        },
+        {
+          "id": "9",
+          "image": "/images/careers/card-careers1.png",
+          "slug": "test-lead-mechanical",
+          "location": "Hà Nội",
+          "title": "Kỹ Sư CAD, N2+",
+          "description": "Thiết kế cấu trúc cơ khí, bộ phận và lắp ráp phụ theo đặc tả ở 2D hoặc 3D, sử dụng AutoCAD 2D, Inventor hoặc phần mềm CAD..."
+        },
+        {
+          "id": "10",
+          "image": "/images/careers/card-careers1.png",
+          "slug": "c-plus-plus-fresher",
+          "location": "Hà Nội",
+          "title": "Fresher C C++",
+          "description": "Lập trình C/C++ trên Hệ điều hành Windows. Phát triển, sửa đổi và triển khai phần mềm tuân thủ chất lượng cao..."
+        },
+        {
+          "id": "11",
+          "image": "/images/careers/card-careers1.png",
+          "slug": "flutter-developer",
+          "location": "Hà Nội",
+          "title": "Lập Trình Viên Flutter",
+          "description": "Thiết kế, phát triển, kiểm thử, bảo trì và triển khai phần mềm trong framework Flutter tận dụng giao diện người dùng..."
+        },
+        {
+          "id": "12",
+          "image": "/images/careers/card-careers1.png",
+          "slug": "javascript-developer",
+          "location": "Hà Nội",
+          "title": "Lập Trình Viên JavaScript",
+          "description": "Phát triển backend hiệu suất cao theo yêu cầu BA. Thiết kế và phát triển bố cục đối tượng tích hợp trên tiếng Việt..."
+        }
+      ]
     },
     "growWithUs": {
       "title": "Cùng Phát Triển Với Chúng Tôi",

@@ -5,51 +5,98 @@ import { FadeIn, ScaleIn } from "@/components/ui/motion-wrapper";
 import Image from "next/image";
 import { CTABannerService } from "../CTABannerService";
 
-const whyVaixItems = [
-  {
-    title: "Japanese Quality Standards",
-    icon: "/images/services/erp-mes/japanese-quality-standards.png",
-    description: "We don't just write code: we build solutions with adherence to the highest QAQC standards required by Japanese stakeholders."
-  },
-  {
-    title: "Deep Integration Expertise",
-    icon: "/images/services/erp-mes/deep-integration-expertise.png",
-    description: "We bridge the gap between IT and OT (Information Technology / Operational Technology), ensuring your ERP seamlessly to factory operations and PLCs systems."
-  },
-  {
-    title: "Post-Launch Companion",
-    icon: "/images/services/erp-mes/post-launch-companion.png",
-    description: "We provide continuous support including bug fixes and upgrading after delivery."
-  },
-  {
-    title: "Optimized Cost-to-Quality Ratio",
-    icon: "/images/services/erp-mes/optimized-cost-quality.png",
-    description: "High-level Vietnamese engineering talent paired with fast, agile project management (Agile/Waterfall) tailored by Japanese expectation."
-  }
-];
+interface WhyVaixItem {
+  title: string;
+  description: string;
+}
+
+interface IssueItem {
+  title: string;
+  text: string;
+}
+
+interface ComparisonRow {
+  criteria: string;
+  erp: string;
+  mes: string;
+}
+
+interface ErpMesContentProps {
+  whyVaix: {
+    title: string;
+    items: WhyVaixItem[];
+  };
+  whatIsErpMes: {
+    title: string;
+    definition: {
+      subtitle: string;
+      erp: string;
+      mes: string;
+    };
+    comparison: {
+      subtitle: string;
+      headers: string[];
+      rows: ComparisonRow[];
+    };
+    challenge: {
+      subtitle: string;
+      description: string;
+      issues: IssueItem[];
+    };
+    solution: {
+      subtitle: string;
+      erp: {
+        title: string;
+        scope: string;
+        value: string;
+      };
+      mes: {
+        title: string;
+        scope: string;
+        value: string;
+        moduleTitle: string;
+      };
+    };
+  };
+}
+
+const iconMap: Record<string, string> = {
+  "Japanese Quality Standards": "/images/services/erp-mes/japanese-quality-standards.png",
+  "日本品質基準": "/images/services/erp-mes/japanese-quality-standards.png",
+  "Tiêu Chuẩn Chất Lượng Nhật Bản": "/images/services/erp-mes/japanese-quality-standards.png",
+  "Deep Integration Expertise": "/images/services/erp-mes/deep-integration-expertise.png",
+  "深い統合専門知識": "/images/services/erp-mes/deep-integration-expertise.png",
+  "Chuyên Môn Tích Hợp Sâu": "/images/services/erp-mes/deep-integration-expertise.png",
+  "Post-Launch Companion": "/images/services/erp-mes/post-launch-companion.png",
+  "ローンチ後のパートナー": "/images/services/erp-mes/post-launch-companion.png",
+  "Đồng hành sau ra mắt": "/images/services/erp-mes/post-launch-companion.png",
+  "Optimized Cost-to-Quality Ratio": "/images/services/erp-mes/optimized-cost-quality.png",
+  "コスト対品質比の最適化": "/images/services/erp-mes/optimized-cost-quality.png",
+  "Tỷ Lệ Chi Phí-Chất Lượng Tối Ưu": "/images/services/erp-mes/optimized-cost-quality.png"
+};
 
 const blackHoleImageSrc = "/images/services/erp-mes/black-hole-production.png";
 const ourSolutionImageSrc = "/images/services/erp-mes/out-solution.png";
 const mesModuleDiagramSrc = "/images/services/erp-mes/mes-module-diagram.png";
 
-export function ErpMesContent() {
+export function ErpMesContent({ whyVaix, whatIsErpMes }: ErpMesContentProps) {
   return (
     <>
       {/* Why VAIX? Section */}
       <section className="container py-12 md:py-16">
         <FadeIn>
           <h2 className="text-2xl font-bold text-foreground mb-8 md:text-3xl">
-            Why VAIX?
+            {whyVaix.title}
           </h2>
         </FadeIn>
 
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {whyVaixItems.map((item, index) => (
+          {whyVaix.items.map((item, index) => (
             <ScaleIn key={item.title} delay={index * 0.1}>
               <BenefitCard
                 title={item.title}
                 description={item.description}
-                icon={item.icon}
+                icon={iconMap[item.title] || "/images/services/erp-mes/japanese-quality-standards.png"}
                 iconAlt={item.title}
               />
             </ScaleIn>
@@ -61,7 +108,7 @@ export function ErpMesContent() {
       <section className="container py-12 md:py-16">
         <FadeIn>
           <h2 className="text-2xl font-bold text-foreground mb-8 md:text-3xl">
-            What is ERP and MES?
+            {whatIsErpMes.title}
           </h2>
         </FadeIn>
 
@@ -70,14 +117,14 @@ export function ErpMesContent() {
           <FadeIn direction="up">
             <div>
               <h3 className="text-lg font-semibold text-foreground mb-3">
-                Definition
+                {whatIsErpMes.definition.subtitle}
               </h3>
               <div className="space-y-4 text-sm text-muted-foreground leading-relaxed">
                 <p>
-                  <strong className="text-foreground">ERP</strong> (Enterprise Resource Planning) is an integrated system that manages and automates core business processes such as finance, procurement, sales, inventory, and human resources. ERP provides a centralized view of business operations, enabling better data sharing, resource optimization, and decision-making across an entire organization.
+                  <strong className="text-foreground">ERP</strong> {whatIsErpMes.definition.erp}
                 </p>
                 <p>
-                  <strong className="text-foreground">MES</strong> (Manufacturing Execution System) is a system that monitors, controls, and optimizes manufacturing operations at the shop floor in real-time. MES connects production planning with actual execution, ensuring accuracy, traceability, and production efficiency.
+                  <strong className="text-foreground">MES</strong> {whatIsErpMes.definition.mes}
                 </p>
               </div>
             </div>
@@ -87,68 +134,33 @@ export function ErpMesContent() {
           <FadeIn direction="up" delay={0.1}>
             <div>
               <h3 className="text-lg font-semibold text-foreground mb-4">
-                Comparison between ERP & MES
+                {whatIsErpMes.comparison.subtitle}
               </h3>
               <div className="overflow-x-auto">
                 <table className="w-full border-collapse border border-gray-600 text-sm">
                   <thead>
                     <tr className="bg-gray-50">
-                      <th className="border border-gray-300 px-4 py-3 text-left font-semibold text-foreground">
-                        Criteria
-                      </th>
-                      <th className="border border-gray-300 px-4 py-3 text-left font-semibold text-foreground">
-                        ERP System
-                      </th>
-                      <th className="border border-gray-300 px-4 py-3 text-left font-semibold text-foreground">
-                        MES System
-                      </th>
+                      {whatIsErpMes.comparison.headers.map((header, index) => (
+                        <th key={index} className="border border-gray-300 px-4 py-3 text-left font-semibold text-foreground">
+                          {header}
+                        </th>
+                      ))}
                     </tr>
                   </thead>
                   <tbody>
-                    <tr>
-                      <td className="border border-gray-300 px-4 py-3 text-muted-foreground">
-                        Role
-                      </td>
-                      <td className="border border-gray-300 px-4 py-3 text-muted-foreground">
-                        Strategic Command
-                      </td>
-                      <td className="border border-gray-300 px-4 py-3 text-muted-foreground">
-                        Front-line Execution
-                      </td>
-                    </tr>
-                    <tr className="bg-gray-50">
-                      <td className="border border-gray-300 px-4 py-3 text-muted-foreground">
-                        Time Horizon
-                      </td>
-                      <td className="border border-gray-300 px-4 py-3 text-muted-foreground">
-                        Periodic (Days/Months)
-                      </td>
-                      <td className="border border-gray-300 px-4 py-3 text-muted-foreground">
-                        Real-time (Seconds/Minutes)
-                      </td>
-                    </tr>
-                    <tr>
-                      <td className="border border-gray-300 px-4 py-3 text-muted-foreground">
-                        Data Touch
-                      </td>
-                      <td className="border border-gray-300 px-4 py-3 text-muted-foreground">
-                        Financials, Orders, Logistics
-                      </td>
-                      <td className="border border-gray-300 px-4 py-3 text-muted-foreground">
-                        Machine status, WIP Parameters
-                      </td>
-                    </tr>
-                    <tr className="bg-gray-50">
-                      <td className="border border-gray-300 px-4 py-3 text-muted-foreground">
-                        Primary Goal
-                      </td>
-                      <td className="border border-gray-300 px-4 py-3 text-muted-foreground">
-                        Resource & Cost Optimization
-                      </td>
-                      <td className="border border-gray-300 px-4 py-3 text-muted-foreground">
-                        Productivity & Quality Excellence
-                      </td>
-                    </tr>
+                    {whatIsErpMes.comparison.rows.map((row, index) => (
+                      <tr key={index} className={index % 2 === 0 ? '' : 'bg-gray-50'}>
+                        <td className="border border-gray-300 px-4 py-3 text-muted-foreground">
+                          {row.criteria}
+                        </td>
+                        <td className="border border-gray-300 px-4 py-3 text-muted-foreground">
+                          {row.erp}
+                        </td>
+                        <td className="border border-gray-300 px-4 py-3 text-muted-foreground">
+                          {row.mes}
+                        </td>
+                      </tr>
+                    ))}
                   </tbody>
                 </table>
               </div>
@@ -160,14 +172,14 @@ export function ErpMesContent() {
         <FadeIn direction="up" delay={0.2}>
           <div className="mb-10">
             <h3 className="text-lg font-semibold text-foreground mb-4">
-              The Core Challenge: The &quot;Black Hole&quot; in Production
+              {whatIsErpMes.challenge.subtitle}
             </h3>
-            
+
             <div className="flex flex-col items-center mb-6">
               <div className="w-full max-w-2xl rounded-lg overflow-hidden">
                 <Image
                   src={blackHoleImageSrc}
-                  alt="The Black Hole in Production"
+                  alt={whatIsErpMes.challenge.subtitle}
                   width={800}
                   height={400}
                   className="object-contain w-full"
@@ -177,24 +189,14 @@ export function ErpMesContent() {
 
             <div className="space-y-3 text-sm text-muted-foreground leading-relaxed">
               <p>
-                While many Japanese manufacturers in Vietnam or abroad struggle to meet tough productivity despite having management systems in place?
+                {whatIsErpMes.challenge.description}
               </p>
               <ul className="list-disc pl-6 space-y-2">
-                <li>
-                  <strong className="text-foreground">The Information Gap:</strong> ERP knows the schedule for 1,000+ units. But if data doesn't flow, 
-                  plans and realities diverge. Value is lost.
-                </li>
-                <li>
-                  <strong className="text-foreground">Down-Line Black Hole:</strong> Physical workflow of data remains unsure when quality 
-                  defects occur.
-                </li>
-                <li>
-                  <strong className="text-foreground">Traceability Issues:</strong> Difficulty to traced manual process when defects occur: 
-                  operator, time, or hidden issues.
-                </li>
-                <li>
-                  <strong className="text-foreground">Resource Waste:</strong> Unskilled machine downtime causes detection late due to hidden issues.
-                </li>
+                {whatIsErpMes.challenge.issues.map((issue, index) => (
+                  <li key={index}>
+                    <strong className="text-foreground">{issue.title}:</strong> {issue.text}
+                  </li>
+                ))}
               </ul>
             </div>
           </div>
@@ -204,25 +206,25 @@ export function ErpMesContent() {
         <FadeIn direction="up" delay={0.3}>
           <div>
             <h3 className="text-lg font-semibold text-foreground mb-4">
-              Our Solution
+              {whatIsErpMes.solution.subtitle}
             </h3>
-            
+
             <div className="mb-6">
               <p className="text-sm text-muted-foreground leading-relaxed mb-4">
-                <strong className="text-foreground">ERP (Enterprise Resource Planning) – The Strategic Brain</strong>
+                <strong className="text-foreground">{whatIsErpMes.solution.erp.title}</strong>
               </p>
               <p className="text-sm text-muted-foreground leading-relaxed mb-6">
-                <strong className="text-foreground">Scope:</strong> Finances, HR, Procurement, Sales, and Master Planning.
+                <strong className="text-foreground">Scope:</strong> {whatIsErpMes.solution.erp.scope}
               </p>
               <p className="text-sm text-muted-foreground leading-relaxed mb-6">
-                <strong className="text-foreground">Value:</strong> Centralizes data across departments, ensuring transparency and compliance with strict Japanese accounting and management standards. It provides the &quot;big picture&quot; of the business.
+                <strong className="text-foreground">Value:</strong> {whatIsErpMes.solution.erp.value}
               </p>
               {/* Strategic Brain Image */}
               <div className="flex items-center justify-center">
                 <div className="flex justify-center">
                   <Image
                     src={ourSolutionImageSrc}
-                    alt="ERP Strategic Brain"
+                    alt={whatIsErpMes.solution.erp.title}
                     width={400}
                     height={300}
                     className="object-contain"
@@ -237,27 +239,27 @@ export function ErpMesContent() {
         <FadeIn direction="up" delay={0.4}>
           <div>
             <h3 className="text-lg font-semibold text-foreground mb-4">
-              MES (Manufacturing Execution System) – The Execution Muscle
+              {whatIsErpMes.solution.mes.title}
             </h3>
-            
+
             <p className="text-sm text-muted-foreground leading-relaxed mb-6">
-              <strong className="text-foreground">Scope:</strong> Bridges the gap between ERP (Planned Environment/ERP) Execution and the factory floor, real-time monitoring and Quality Control.
+              <strong className="text-foreground">Scope:</strong> {whatIsErpMes.solution.mes.scope}
             </p>
             <p className="text-sm text-muted-foreground leading-relaxed mb-6">
-              <strong className="text-foreground">Value:</strong> Directly supports Maneuver by eliminating waste (Muda), ensuring zero-defect production, and providing real-time feedback from the lines and operations.
+              <strong className="text-foreground">Value:</strong> {whatIsErpMes.solution.mes.value}
             </p>
 
             <div className="space-y-8">
               {/* MES Manufacturing Resource System */}
               <div>
                 <h4 className="text-base font-semibold text-foreground mb-4">
-                  MES Manufacturing Resource System
+                  {whatIsErpMes.solution.mes.moduleTitle}
                 </h4>
                 <div className="flex items-center justify-center">
                   <div className="flex justify-center">
                     <Image
                       src={mesModuleDiagramSrc}
-                      alt="MES Module Diagram 1"
+                      alt={whatIsErpMes.solution.mes.moduleTitle}
                       width={400}
                       height={300}
                       className="object-contain"

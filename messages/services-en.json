@@ -1,5 +1,11 @@
 {
   "cta": "Contact us",
+  "common": {
+    "technologies": {
+      "title": "Technologies",
+      "description": "Advanced technological stacks available to satisfy any development requirements from your business"
+    }
+  },
   "offshore": {
     "title": "Offshore Development Center",
     "shortTitle": "ODC",

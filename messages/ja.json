@@ -270,7 +270,105 @@
     },
     "jobListings": {
       "searchPlaceholder": "求人を検索",
-      "noResults": "検索条件に一致する求人が見つかりませんでした。"
+      "noResults": "検索条件に一致する求人が見つかりませんでした。",
+      "jobs": [
+        {
+          "id": "1",
+          "image": "/images/careers/card-careers1.png",
+          "slug": "account-manager-vaix-japan",
+          "location": "東京",
+          "title": "アカウントマネージャー、N2+",
+          "description": "新規クライアントへの営業と既存クライアントのケアを担当。サービスチームとアカウント間のコーディネーター..."
+        },
+        {
+          "id": "2",
+          "image": "/images/careers/card-careers1.png",
+          "slug": "cpp-developer",
+          "location": "ハノイ",
+          "title": "C/C++開発者、N3+",
+          "description": "WindowsオペレーティングシステムでのC/C++プログラミングを実行。高品質なコーディング基準に準拠してソフトウェアを開発、変更、展開..."
+        },
+        {
+          "id": "3",
+          "image": "/images/careers/card-careers1.png",
+          "location": "ハノイ",
+          "slug": "project-manager-n2",
+          "title": "プロジェクトマネージャー - N2+",
+          "description": "プロジェクトの完璧な実行のために内部リソースとサードパーティ/ベンダーを調整。すべてが..."
+        },
+        {
+          "id": "4",
+          "image": "/images/careers/card-careers1.png",
+          "slug": "php-laravel-lead",
+          "location": "ハノイ",
+          "title": "PHP Laravelリーダー",
+          "description": "グローバルユーザー数千人にサービスを提供するアプリの新機能、コントロールを開発。高度なユーザーエクスペリエンスのための新しいソフトウェアツールを構築..."
+        },
+        {
+          "id": "5",
+          "image": "/images/careers/card-careers1.png",
+          "slug": "comtor-n2",
+          "location": "ハノイ",
+          "title": "コムトール、N2+",
+          "description": "国内外のクライアント向けプロジェクトに参加し、ビジネス、保険システム、使用管理をコミュニケーション..."
+        },
+        {
+          "id": "6",
+          "image": "/images/careers/card-careers1.png",
+          "slug": "test-lead-it",
+          "location": "ハノイ",
+          "title": "テストリーダー",
+          "description": "ITプロジェクトの要件を読んで理解。要件を分析/収集。テストドキュメント、ユーザードキュメントを作成..."
+        },
+        {
+          "id": "7",
+          "image": "/images/careers/card-careers1.png",
+          "slug": "react-native-developer",
+          "location": "ハノイ",
+          "title": "React Native開発者",
+          "description": "モバイルアプリのアプリケーションを設計および構築。機能を定義するためにクロスファンクショナルな製品開発チームと協力..."
+        },
+        {
+          "id": "8",
+          "image": "/images/careers/card-careers1.png",
+          "slug": "python-developer",
+          "location": "ハノイ",
+          "title": "Python開発者",
+          "description": "日本のクライアントからのゼロまたは要件に基づいてウェブサイト開発とバックエンド設計に参加。作業を協力して管理..."
+        },
+        {
+          "id": "9",
+          "image": "/images/careers/card-careers1.png",
+          "slug": "test-lead-mechanical",
+          "location": "ハノイ",
+          "title": "CADエンジニア、N2+",
+          "description": "AutoCAD 2D、Inventor、またはCADソフトウェアを使用して、2Dまたは3Dで仕様に従って機械構造、部品、サブアセンブリを設計..."
+        },
+        {
+          "id": "10",
+          "image": "/images/careers/card-careers1.png",
+          "slug": "c-plus-plus-fresher",
+          "location": "ハノイ",
+          "title": "C C++フレッシャー",
+          "description": "WindowsオペレーティングシステムでのC/C++プログラミング。高品質に準拠してソフトウェアを開発、変更、展開..."
+        },
+        {
+          "id": "11",
+          "image": "/images/careers/card-careers1.png",
+          "slug": "flutter-developer",
+          "location": "ハノイ",
+          "title": "Flutter開発者",
+          "description": "ユーザーインターフェースを活用するFlutterフレームワークでのソフトウェアの設計、開発、テスト、保守、展開..."
+        },
+        {
+          "id": "12",
+          "image": "/images/careers/card-careers1.png",
+          "slug": "javascript-developer",
+          "location": "ハノイ",
+          "title": "JavaScript開発者",
+          "description": "BA要件に従ってパフォーマンスの高いバックエンドを開発。ベトナム語で統合されたオーディエンスレイアウトを設計および開発..."
+        }
+      ]
     },
     "growWithUs": {
       "title": "私たちと共に成長しましょう",

@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { Facebook, Linkedin, Twitter } from "lucide-react";
 import { useTranslations, useLocale } from 'next-intl';
+import Image from "next/image";
 
 export function Footer() {
   const t = useTranslations();
@@ -12,18 +13,16 @@ export function Footer() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
           {/* Brand Column */}
-          <div className="flex flex-col space-y-4">
-            <Link href={`/${locale}`} className="inline-block">
-              <div className="relative w-fit">
-                <span className="text-5xl font-bold tracking-tighter text-white">
-                  VA<span className="text-primary">IX</span>
-                </span>
-                {/* Decorative dots to match logo style */}
-                <div className="absolute -top-1 right-0 flex gap-0.5">
-                  <div className="w-1.5 h-1.5 rounded-full bg-primary/80"></div>
-                  <div className="w-1.5 h-1.5 rounded-full bg-primary"></div>
-                </div>
-              </div>
+          <div className="flex w-80 justify-start shrink-0">
+            <Link href={`/${locale}`}>
+              <Image
+                src="/vaix-logo.svg"
+                alt="VAIX Logo"
+                width={100}
+                height={32}
+                className="h-20 w-auto"
+                priority
+              />
             </Link>
           </div>
 

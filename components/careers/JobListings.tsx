@@ -1,13 +1,11 @@
 "use client";
 
 import React from "react";
-
 import { useState, useMemo } from "react";
 import { Search } from "lucide-react";
 import { JobCard } from "./JobCard";
 import { Pagination } from "./Pagination";
 import { FadeIn, StaggerContainer } from "../ui/motion-wrapper";
-import Link from "next/link";
 
 interface Job {
   id: string;
@@ -16,154 +14,31 @@ interface Job {
   location: string;
   title: string;
   description: string;
-  href: string;
 }
-
-export const JOBS_DATA: Job[] = [
-  {
-    id: "1",
-    image: "/images/careers/card-careers1.png",
-    slug: "account-manager-vaix-japan",
-    location: "Tokyo",
-    title: "Account Manager, N2+",
-    description:
-      "Responsible for selling and take care of the current clients. Coordinator between service team into the account ...",
-    href: "/careers/account-manager"
-  },
-  {
-    id: "2",
-    image: "/images/careers/card-careers1.png",
-    slug: "cpp-developer",
-    location: "Hanoi",
-    title: "C/C ++ Developer, N3+",
-    description:
-      "Perform C/C++ programming on Windows operating systems. Develop, modify, and deploy software adhering to high-quality coding standards ...",
-    href: "/careers/cpp-developer"
-  },
-  {
-    id: "3",
-    image: "/images/careers/card-careers1.png",
-    location: "Hanoi",
-    slug: "project-manager-n2",
-    title: "Project Manager - N2+",
-    description:
-      "Coordinate internal resources and third parties/vendors for the flawless execution of projects. Ensure that all ...",
-    href: "/careers/project-manager"
-  },
-  {
-    id: "4",
-    image: "/images/careers/card-careers1.png",
-    slug: "php-laravel-lead",
-    location: "Hanoi",
-    title: "PHP Laravel Lead",
-    description:
-      "Develop new features, controls for apps that serve thousands of global users. Build new software tools and for advanced user experience ...",
-    href: "/careers/php-laravel-lead"
-  },
-  {
-    id: "5",
-    image: "/images/careers/card-careers1.png",
-    slug: "comtor-n2",
-    location: "Hanoi",
-    title: "Comtor, N2+",
-    description:
-      "Participate in projects for domestic and international clients to communicate business, insurance systems, used management ...",
-    href: "/careers/comtor"
-  },
-  {
-    id: "6",
-    image: "/images/careers/card-careers1.png",
-    slug: "test-lead-it",
-    location: "Hanoi",
-    title: "Test Lead",
-    description:
-      "Read and understand the requirements of an IT project. Analyze/gather requirements. Create TEST test, user documents ...",
-    href: "/careers/test-lead"
-  },
-  {
-    id: "7",
-    image: "/images/careers/card-careers1.png",
-    slug: "react-native-developer",
-    location: "Hanoi",
-    title: "React Native Developer",
-    description:
-      "Design and build applications for mobile apps. Collaborate with cross-functional product development teams to define features and ...",
-    href: "/careers/react-native-developer"
-  },
-  {
-    id: "8",
-    image: "/images/careers/card-careers1.png",
-    slug: "python-developer",
-    location: "Hanoi",
-    title: "Python Developer",
-    description:
-      "Participate in website development and backend design from Scratch or based on requirements from Japanese clients. Collaborate and manage work ...",
-    href: "/careers/python-developer"
-  },
-  {
-    id: "9",
-    image: "/images/careers/card-careers1.png",
-    slug: "cpp-developer",
-    location: "Hanoi",
-    title: "CAD Engineer, N2+",
-    description:
-      "Design mechanical structures, parts, and sub-assemblies in accordance with specifications in 2D or 3D, using AutoCAD 2D, Inventor, or CAD software ...",
-    href: "/careers/cad-engineer"
-  },
-  {
-    id: "10",
-    image: "/images/careers/card-careers1.png",
-    slug: "c-plus-plus-fresher",
-    location: "Hanoi",
-    title: "C C++ Fresher",
-    description:
-      "C/C++ Programming on Windows Operating System. Develop, modify, and deploy software adhering to high quality ...",
-    href: "/careers/cpp-fresher"
-  },
-  {
-    id: "11",
-    image: "/images/careers/card-careers1.png",
-    slug: "flutter-developer",
-    location: "Hanoi",
-    title: "Flutter Developer",
-    description:
-      "Designing, developing, testing, maintaining, and deploying software in the Flutter framework that leverages user interface ...",
-    href: "/careers/flutter-developer"
-  },
-  {
-    id: "12",
-    image: "/images/careers/card-careers1.png",
-    slug: "javascript-developer",
-    location: "Hanoi",
-    title: "JavaScript Developer",
-    description:
-      "Develop performant backend according to BA requirements. Design and develop a integrated audience layout on vietnamese ...",
-    href: "/careers/javascript-developer"
-  }
-];
 
 const ITEMS_PER_PAGE = 6;
 
 interface JobListingsProps {
   searchPlaceholder: string;
   noResults: string;
+  locale: string;
+  jobs: Job[];
 }
 
-export function JobListings({ searchPlaceholder, noResults }: JobListingsProps) {
+export function JobListings({ searchPlaceholder, noResults, locale, jobs }: JobListingsProps) {
   const [searchQuery, setSearchQuery] = useState("");
   const [currentPage, setCurrentPage] = useState(1);
-  // const [selectedJobId, setSelectedJobId] = useState<string | null>("2");
 
   const filteredJobs = useMemo(() => {
-    if (!searchQuery.trim()) return JOBS_DATA;
+    if (!searchQuery.trim()) return jobs;
     const query = searchQuery.toLowerCase();
-    return JOBS_DATA.filter(
+    return jobs.filter(
       (job) =>
         job.title.toLowerCase().includes(query) ||
         job.location.toLowerCase().includes(query) ||
         job.description.toLowerCase().includes(query)
     );
-  }, [searchQuery]);
+  }, [searchQuery, jobs]);
 
   const totalPages = Math.ceil(filteredJobs.length / ITEMS_PER_PAGE);
 
@@ -213,7 +88,7 @@ export function JobListings({ searchPlaceholder, noResults }: JobListingsProps) 
                 location={job.location}
                 title={job.title}
                 description={job.description}
-                href={`/careers/${job.slug}`}
+                href={`/${locale}/careers/${job.slug}`}
               />
             </FadeIn>
           ))}

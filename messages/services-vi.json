@@ -1,5 +1,11 @@
 {
   "cta": "Liên hệ với chúng tôi",
+  "common": {
+    "technologies": {
+      "title": "Công Nghệ",
+      "description": "Các stack công nghệ tiên tiến có sẵn để đáp ứng mọi yêu cầu phát triển từ doanh nghiệp của bạn"
+    }
+  },
   "offshore": {
     "title": "Trung Tâm Phát Triển Offshore",
     "shortTitle": "ODC",
@@ -8,6 +14,77 @@
     "seo": {
       "title": "Dịch Vụ Trung Tâm Phát Triển Offshore (ODC) | VAIX",
       "description": "Xây dựng đội ngũ phát triển chuyên trách tại Việt Nam. Phát triển phần mềm offshore tiết kiệm chi phí với các kỹ sư lành nghề."
+    },
+    "detail": {
+      "whatIsOdc": {
+        "title": "ODC là gì?",
+        "definition": {
+          "subtitle": "Định nghĩa",
+          "text": "ODC là viết tắt của Offshore Development Center (Trung tâm Phát triển Offshore). Đây là mô hình thuê ngoài dài hạn trong đó một đội ngũ phát triển phần mềm chuyên trách được thành lập ở nước ngoài để làm việc riêng cho một khách hàng. Đội ngũ hoạt động như một phần mở rộng của tổ chức nội bộ của khách hàng, tuân theo các quy trình, tiêu chuẩn và văn hóa làm việc giống nhau."
+        },
+        "whoShouldUse": {
+          "subtitle": "Ai nên sử dụng ODC?",
+          "text": "ODC phù hợp với các công ty cần phát triển phần mềm liên tục, sự ổn định nguồn lực lâu dài và năng lực kỹ thuật có thể mở rộng. Nó lý tưởng cho các doanh nghiệp, startup và tổ chức muốn giảm chi phí hoạt động trong khi vẫn duy trì chất lượng và kiểm soát. Các công ty đang mở rộng sản phẩm kỹ thuật số hoặc hiện đại hóa hệ thống cũ có thể hưởng lợi rất nhiều từ mô hình ODC."
+        },
+        "prosAndCons": {
+          "subtitle": "Ưu điểm và Nhược điểm",
+          "pros": "ODC cung cấp hiệu quả chi phí, đội ngũ ổn định và chuyên trách, khả năng mở rộng linh hoạt và kiểm soát quy trình mạnh mẽ. Nó cho phép hợp tác lâu dài và lưu giữ kiến thức, dẫn đến năng suất cao hơn và chất lượng nhất quán.",
+          "cons": "Thiết lập ban đầu có thể cần thời gian để sắp xếp và đào tạo, và quản lý giao tiếp hiệu quả là cần thiết để vượt qua sự khác biệt về múi giờ và văn hóa."
+        }
+      },
+      "whyVaix": {
+        "title": "Tại sao chọn VAIX?",
+        "items": [
+          {
+            "title": "Tiết kiệm chi phí",
+            "description": "Tiết kiệm 35%-50% so với đội ngũ onsite."
+          },
+          {
+            "title": "Giao tiếp mượt mà",
+            "description": "BrSE của chúng tôi đóng vai trò là người phiên dịch văn hóa và kỹ thuật, đảm bảo yêu cầu được nắm bắt hoàn hảo bằng tiếng Nhật."
+          },
+          {
+            "title": "Nhân tài ưu tú",
+            "description": "Chúng tôi tuyển dụng các sinh viên tốt nghiệp hàng đầu, chủ yếu từ HUST, đảm bảo tư duy logic cao và sự nhanh nhẹn về kỹ thuật."
+          },
+          {
+            "title": "Mở rộng linh hoạt",
+            "description": "Bạn có thể nhanh chóng tăng hoặc giảm quy mô theo nhu cầu mà không lo lắng về chi phí cố định."
+          }
+        ]
+      },
+      "offshoreServices": {
+        "title": "Các Dịch Vụ Offshore Của Chúng Tôi",
+        "items": [
+          {
+            "title": "Phát Triển Ứng Dụng Di Động Offshore"
+          },
+          {
+            "title": "Phát Triển Web & Ứng Dụng Web Offshore"
+          },
+          {
+            "title": "Phát Triển ERP/MES Offshore"
+          },
+          {
+            "title": "Kiểm Thử Offshore"
+          },
+          {
+            "title": "Phát Triển Robotics Offshore"
+          },
+          {
+            "title": "Thiết Kế CAD/CAM Offshore"
+          },
+          {
+            "title": "Phát Triển VR/AR Offshore"
+          },
+          {
+            "title": "Phát Triển AI Offshore"
+          },
+          {
+            "title": "Phát Triển Sản Phẩm Offshore"
+          }
+        ]
+      }
     }
   },
   "web-development": {
@@ -18,6 +95,69 @@
     "seo": {
       "title": "Dịch Vụ Phát Triển Web & Ứng Dụng Web | VAIX",
       "description": "Phát triển ứng dụng web tùy chỉnh sử dụng React, Next.js và công nghệ hiện đại. Giải pháp có khả năng mở rộng và hiệu suất cao."
+    },
+    "detail": {
+      "whyVaix": {
+        "title": "Tại sao chọn VAIX?",
+        "items": [
+          {
+            "title": "Tối ưu hóa chi phí",
+            "description": "Tiết kiệm 35%-50% so với đội ngũ onsite."
+          },
+          {
+            "title": "Giao hàng một lần",
+            "description": "Chúng tôi giao dự án phát triển dựa trên phạm vi, lịch trình và yêu cầu chất lượng được xác định rõ ràng."
+          },
+          {
+            "title": "Mô hình hợp tác phát triển đa dạng",
+            "description": "Chúng tôi cung cấp các mô hình hợp tác phát triển đa dạng để đáp ứng linh hoạt các phạm vi dự án, thời hạn và nhu cầu kinh doanh khác nhau"
+          },
+          {
+            "title": "Khả năng cải tiến",
+            "description": "Chúng tôi thiết kế web & ứng dụng web có khả năng cải tiến để nâng cao hiệu suất, khả năng sử dụng và sự ổn định lâu dài."
+          }
+        ]
+      },
+      "tailorMade": {
+        "title": "Giải Pháp Web Tùy Chỉnh",
+        "paragraphs": [
+          "Chúng tôi cung cấp dịch vụ phát triển web và ứng dụng web cho các doanh nghiệp Nhật Bản tại Nhật Bản và Việt Nam, tập trung vào phản ứng linh hoạt với các yêu cầu kinh doanh riêng lẻ. Là một đội ngũ thuê ngoài nhỏ gọn và chuyên trách, chúng tôi làm việc chặt chẽ với khách hàng để phát triển các trang web doanh nghiệp nhấn mạnh vào sự rõ ràng, khả năng sử dụng và độ tin cậy, cũng như các ứng dụng web thực tế hỗ trợ hoạt động hàng ngày và quy trình làm việc nội bộ.",
+          "Cách tiếp cận phát triển của chúng tôi ưu tiên các thiết kế đơn giản và dễ bảo trì, đảm bảo khả năng sử dụng và khả năng mở rộng lâu dài. Chúng tôi tuân thủ cẩn thận các thông số kỹ thuật, lịch trình và tiêu chuẩn chất lượng đã thỏa thuận trong suốt mỗi dự án. Giao tiếp rõ ràng và hiểu biết chung được duy trì để tránh rủi ro và hiểu lầm. Bảo mật, sự ổn định của hệ thống và tính liên tục hoạt động luôn được xem xét. Thông qua hỗ trợ liên tục và bảo trì sau khi phát hành, chúng tôi hướng đến việc xây dựng quan hệ đối tác lâu dài và đáng tin cậy với khách hàng Nhật Bản."
+        ]
+      },
+      "kintone": {
+        "title": "Tùy Chỉnh Kintone",
+        "whatIsKintone": {
+          "subtitle": "Kintone là gì?",
+          "text": "Kintone là dịch vụ đám mây xây dựng ứng dụng kinh doanh kiểu cơ sở dữ liệu web được cung cấp bởi Cybozu, Inc. Các ứng dụng như quản lý dự án, quản lý tiến độ và quản lý báo cáo hàng ngày có thể được tạo mà không cần lập trình. Chủ doanh nghiệp có thể sửa đổi nó khi cần thiết và có thể vận hành ứng dụng phù hợp hơn với hoạt động kinh doanh. Nó cũng có thể chứa SNS kích hoạt kết nối giữa các nhân viên; vì vậy bạn có thể nhanh chóng chia sẻ thông tin trong nhóm hoặc tổ chức của mình."
+        },
+        "whatVaixCanDo": {
+          "subtitle": "VAIX có thể làm gì?",
+          "items": [
+            "Tích hợp API: Kết nối Kintone với ERP hiện có hoặc dịch vụ web bên ngoài của bạn.",
+            "Phát triển Plugin: Tạo các tính năng tùy chỉnh mà nền tảng Kintone tiêu chuẩn thiếu.",
+            "Tùy chỉnh JavaScript/CSS: Đại tu UI/UX để phù hợp với thương hiệu chuyên nghiệp của bạn."
+          ]
+        },
+        "process": {
+          "subtitle": "Quy trình phát triển ứng dụng Kintone",
+          "items": [
+            {
+              "title": "Tạo",
+              "description": "Xây dựng ứng dụng từ đầu hoặc sử dụng một trong các mẫu có sẵn cho bán hàng, quản trị, nhân sự và nhiều hơn nữa. Nếu bạn cần trợ giúp để tùy chỉnh ứng dụng Kintone của mình, hãy thoải mái thảo luận với chúng tôi bất cứ lúc nào."
+            },
+            {
+              "title": "Sử dụng",
+              "description": "Sau khi ứng dụng của bạn được xây dựng, bạn có thể theo dõi dữ liệu của mình thông qua các chế độ xem tùy chỉnh để xem các chỉ số quan trọng nhất đối với doanh thu của bạn. Nếu cần, bạn thậm chí có thể yêu cầu chúng tôi thêm quy trình làm việc tùy chỉnh để quản lý nhiệm vụ của bạn một cách hiệu quả."
+            },
+            {
+              "title": "Tối ưu hóa",
+              "description": "Sau khi sử dụng ứng dụng, nếu bạn cần thay đổi quy trình làm việc hoặc cập nhật thông tin của ứng dụng cơ sở dữ liệu, chúng tôi có thể hỗ trợ bạn thiết kế lại và khởi chạy lại ứng dụng phù hợp nhất với công ty của bạn."
+            }
+          ]
+        },
+        "videoTitle": "Video Giới Thiệu Kintone"
+      }
     }
   },
   "mobile-app": {
@@ -28,6 +168,49 @@
     "seo": {
       "title": "Dịch Vụ Phát Triển Ứng Dụng Di Động | VAIX",
       "description": "Phát triển ứng dụng iOS và Android. Giải pháp native và đa nền tảng sử dụng React Native và Flutter."
+    },
+    "detail": {
+      "whyVaix": {
+        "title": "Tại sao chọn VAIX?",
+        "items": [
+          {
+            "title": "Hỗ trợ toàn diện",
+            "description": "Từ tư vấn ý tưởng đến nộp lên App Store/Google Play."
+          },
+          {
+            "title": "Xuất sắc về QA",
+            "description": "Chúng tôi có đầy đủ các thiết bị tiêu chuẩn để đảm bảo tương thích trên mọi kích thước màn hình và phiên bản OS."
+          },
+          {
+            "title": "Đồng hành sau ra mắt",
+            "description": "Chúng tôi cung cấp cập nhật liên tục để theo kịp các bản phát hành OS mới."
+          },
+          {
+            "title": "Áp dụng công nghệ mới nhất",
+            "description": "Chúng tôi luôn cập nhật các công nghệ mới nhất để cải thiện hiệu quả phát triển, sự ổn định của hệ thống và khả năng bảo trì lâu dài."
+          }
+        ]
+      },
+      "process": {
+        "title": "Quy Trình Phát Triển Ứng Dụng Di Động"
+      },
+      "coreServices": {
+        "title": "Dịch Vụ Cốt Lõi",
+        "items": [
+          {
+            "title": "Phát Triển Ứng Dụng Native",
+            "description": "Phát triển & Bảo trì Ứng dụng Di động dựa trên iOS và Android. VAIX cung cấp dịch vụ phát triển ứng dụng di động native toàn diện. Các chuyên gia ứng dụng di động của chúng tôi kết hợp các công cụ và thành phần tinh vi, cách tiếp cận linh hoạt và thân thiện với người dùng để thiết kế các ứng dụng có thể dễ dàng điều hướng một cách thoải mái và dễ dàng bởi bất kỳ khách hàng nào."
+          },
+          {
+            "title": "Phát Triển Ứng Dụng Hybrid",
+            "description": "Nhu cầu về các ứng dụng chức năng đa nền tảng tiếp tục tăng trưởng, và Hybrid giúp tiết kiệm thời gian phát triển tương tự cho bất kỳ nền tảng mới nào kết hợp để tối đa hóa việc quảng bá nhiều ứng dụng, điều này để lại không gian nhắm mục tiêu khán giả lớn hơn và tăng hiệu suất cho môi trường di động."
+          },
+          {
+            "title": "Bảo Trì & Hỗ Trợ Ứng Dụng",
+            "description": "Chúng tôi sẽ giúp nâng cấp các ứng dụng cũ lên phiên bản hiện đại và duy trì làn sóng ứng dụng tiếp theo sau khi ra mắt bằng cách giám sát hiệu suất, sửa lỗi, bao quát công nghệ mới, di chuyển sang ngôn ngữ mới hoặc đám mây tốt hơn và hỗ trợ các nhu cầu nhỏ sau này và tập trung vào kinh doanh."
+          }
+        ]
+      }
     }
   },
   "erp-mes": {
@@ -38,6 +221,103 @@
     "seo": {
       "title": "Dịch Vụ Phát Triển ERP & MES | VAIX",
       "description": "Giải pháp ERP và MES tùy chỉnh cho sản xuất và doanh nghiệp. Tối ưu hóa quy trình kinh doanh của bạn."
+    },
+    "detail": {
+      "whyVaix": {
+        "title": "Tại sao chọn VAIX?",
+        "items": [
+          {
+            "title": "Tiêu Chuẩn Chất Lượng Nhật Bản",
+            "description": "Chúng tôi không chỉ viết code: chúng tôi xây dựng giải pháp tuân thủ các tiêu chuẩn QAQC cao nhất mà các bên liên quan Nhật Bản yêu cầu."
+          },
+          {
+            "title": "Chuyên Môn Tích Hợp Sâu",
+            "description": "Chúng tôi lấp đầy khoảng cách giữa IT và OT (Công Nghệ Thông Tin / Công Nghệ Vận Hành), đảm bảo ERP của bạn tích hợp liền mạch với hoạt động nhà máy và hệ thống PLC."
+          },
+          {
+            "title": "Đồng hành sau ra mắt",
+            "description": "Chúng tôi cung cấp hỗ trợ liên tục bao gồm sửa lỗi và nâng cấp sau khi giao hàng."
+          },
+          {
+            "title": "Tỷ Lệ Chi Phí-Chất Lượng Tối Ưu",
+            "description": "Nhân tài kỹ thuật Việt Nam cấp cao kết hợp với quản lý dự án nhanh chóng, linh hoạt (Agile/Waterfall) được điều chỉnh theo kỳ vọng của Nhật Bản."
+          }
+        ]
+      },
+      "whatIsErpMes": {
+        "title": "ERP và MES là gì?",
+        "definition": {
+          "subtitle": "Định nghĩa",
+          "erp": "ERP (Enterprise Resource Planning) là một hệ thống tích hợp quản lý và tự động hóa các quy trình kinh doanh cốt lõi như tài chính, mua sắm, bán hàng, tồn kho và nhân sự. ERP cung cấp cái nhìn tổng thể về hoạt động kinh doanh, cho phép chia sẻ dữ liệu tốt hơn, tối ưu hóa nguồn lực và ra quyết định trên toàn tổ chức.",
+          "mes": "MES (Manufacturing Execution System) là một hệ thống giám sát, kiểm soát và tối ưu hóa hoạt động sản xuất tại xưởng sản xuất theo thời gian thực. MES kết nối lập kế hoạch sản xuất với thực thi thực tế, đảm bảo độ chính xác, khả năng truy xuất nguồn gốc và hiệu quả sản xuất."
+        },
+        "comparison": {
+          "subtitle": "So sánh giữa ERP & MES",
+          "headers": [
+            "Tiêu chí",
+            "Hệ thống ERP",
+            "Hệ thống MES"
+          ],
+          "rows": [
+            {
+              "criteria": "Vai trò",
+              "erp": "Chỉ huy chiến lược",
+              "mes": "Thực thi tuyến đầu"
+            },
+            {
+              "criteria": "Thời gian",
+              "erp": "Định kỳ (Ngày/Tháng)",
+              "mes": "Thời gian thực (Giây/Phút)"
+            },
+            {
+              "criteria": "Dữ liệu",
+              "erp": "Tài chính, Đơn hàng, Logistics",
+              "mes": "Trạng thái máy, Tham số WIP"
+            },
+            {
+              "criteria": "Mục tiêu chính",
+              "erp": "Tối ưu hóa Nguồn lực & Chi phí",
+              "mes": "Năng suất & Chất lượng Xuất sắc"
+            }
+          ]
+        },
+        "challenge": {
+          "subtitle": "Thách thức cốt lõi: \"Lỗ đen\" trong sản xuất",
+          "description": "Tại sao nhiều nhà sản xuất Nhật Bản tại Việt Nam hoặc nước ngoài gặp khó khăn trong việc đạt năng suất cao mặc dù đã có hệ thống quản lý?",
+          "issues": [
+            {
+              "title": "Khoảng cách thông tin",
+              "text": "ERP biết lịch trình cho hơn 1.000 đơn vị. Nhưng nếu dữ liệu không chảy, kế hoạch và thực tế sẽ khác biệt. Giá trị bị mất."
+            },
+            {
+              "title": "Lỗ đen dòng chảy",
+              "text": "Quy trình làm việc vật lý của dữ liệu vẫn không chắc chắn khi xảy ra lỗi chất lượng."
+            },
+            {
+              "title": "Vấn đề truy xuất nguồn gốc",
+              "text": "Khó khăn trong việc truy xuất quy trình thủ công khi xảy ra lỗi: người vận hành, thời gian hoặc vấn đề ẩn."
+            },
+            {
+              "title": "Lãng phí nguồn lực",
+              "text": "Thời gian ngừng hoạt động của máy không có kỹ năng gây ra phát hiện muộn do vấn đề ẩn."
+            }
+          ]
+        },
+        "solution": {
+          "subtitle": "Giải pháp của chúng tôi",
+          "erp": {
+            "title": "ERP (Enterprise Resource Planning) – Bộ não chiến lược",
+            "scope": "Tài chính, Nhân sự, Mua sắm, Bán hàng và Lập kế hoạch chính.",
+            "value": "Tập trung dữ liệu giữa các phòng ban, đảm bảo tính minh bạch và tuân thủ các tiêu chuẩn kế toán và quản lý nghiêm ngặt của Nhật Bản. Nó cung cấp \"bức tranh toàn cảnh\" của doanh nghiệp."
+          },
+          "mes": {
+            "title": "MES (Manufacturing Execution System) – Cơ bắp thực thi",
+            "scope": "Lấp đầy khoảng cách giữa ERP (Môi trường Lập kế hoạch/ERP) Thực thi và xưởng sản xuất, giám sát thời gian thực và Kiểm soát Chất lượng.",
+            "value": "Hỗ trợ trực tiếp Cơ động bằng cách loại bỏ lãng phí (Muda), đảm bảo sản xuất không lỗi và cung cấp phản hồi thời gian thực từ các dây chuyền và hoạt động.",
+            "moduleTitle": "Hệ thống Nguồn lực Sản xuất MES"
+          }
+        }
+      }
     }
   },
   "robotics": {
@@ -48,6 +328,85 @@
     "seo": {
       "title": "Dịch Vụ Phát Triển Robotics | VAIX",
       "description": "Giải pháp robotics và tự động hóa tùy chỉnh. Robot công nghiệp, phát triển ROS và hệ thống thông minh."
+    },
+    "detail": {
+      "whyVaix": {
+        "title": "Tại sao chọn VAIX?",
+        "items": [
+          {
+            "title": "Thành thạo về Động học Tiên tiến",
+            "description": "Chuyên môn đặc biệt trong các hệ thống 6 trục và n trục, đảm bảo chuyển động trơn tru qua các toạ độ không gian phức tạp."
+          },
+          {
+            "title": "Độ chính xác cao tốc",
+            "description": "Bộ điều khiển của chúng tôi duy trì độ chính xác cấp micromet ngay cả ở vận tốc hoạt động đỉnh cao."
+          },
+          {
+            "title": "Tích hợp liền mạch",
+            "description": "Được thiết kế để kết nối vào các dây chuyền sản xuất hiện có với thời gian ngừng hoạt động tối thiểu và khả năng tương thích tối đa."
+          },
+          {
+            "title": "Độ tin cậy vững chắc",
+            "description": "Được xây dựng để chịu đượcchu kỳ công nghiệp 24/7 trong khi giảm mòn cơ học thông qua lập kế hoạch quỹ đạo được tối ưu hóa."
+          }
+        ]
+      },
+      "ourServices": {
+        "title": "Dịch vụ của chúng tôi",
+        "items": [
+          {
+            "title": "Thiết kế Hệ thống Điều khiển Tùy chỉnh",
+            "description": "Kiến trúc được thiết kế riêng cho các robot chuyên biệt, bao gồm cả SCARA, Delta và cánh tay 6 trục khớp nối."
+          },
+          {
+            "title": "Đồng bộ chuyển động",
+            "description": "Thuật toán tiên tiến đảm bảo tất cả các trục hoạt động hài hòa hoàn hảo, loại bỏ rung động và độ trễ."
+          },
+          {
+            "title": "Tối ưu hóa Quỹ đạo và Đường đi",
+            "description": "Lập trình các đường đi thông minh giảm thời gian chu kỳ và tiêu thụ năng lượng."
+          },
+          {
+            "title": "Phát triển Phần mềm nhúng và Phần mềm",
+            "description": "Phát triển giao diện trực quan và phần mềm xử lý thời gian thực cho các tác vụ robot phức tạp."
+          }
+        ]
+      },
+      "technologies": {
+        "title": "Công nghệ",
+        "headers": [
+          "Lĩnh vực",
+          "Công cụ và Công nghệ",
+          "Mục đích"
+        ],
+        "rows": [
+          {
+            "domain": "Kỹ thuật Cơ khí",
+            "tools": "SolidWorks, Autodesk Fusion 360, CATIA",
+            "purpose": "Mô hình 3D, phân tích kết cấu (FEA), và mô phỏng chuyển động động cho các khớp nối robot."
+          },
+          {
+            "domain": "Thiết kế Điện và PCB",
+            "tools": "Altium Designer, EPLAN, KiCad",
+            "purpose": "Thiết kế sơ đồ, bố trí PCB cho bộ điều khiển tùy chỉnh, và dây điện tủ điện công nghiệp."
+          },
+          {
+            "domain": "Lập trình Cốt lõi",
+            "tools": "C, C++, Python, Linux (Ubuntu)",
+            "purpose": "Phát triển phần mềm nhúng hiệu suất cao, xử lý thời gian thực, và tích hợp AI cho hệ thống thị giác."
+          },
+          {
+            "domain": "Hệ thống Điều khiển",
+            "tools": "MATLAB/Simulink, ROS/ROS2, PLC (Siemens/Beckhoff)",
+            "purpose": "Mô hình động học, điều chỉnh điều khiển PID, và lập kế hoạch đường đi cho đồng bộ đa trục."
+          },
+          {
+            "domain": "Truyền thông Công nghiệp",
+            "tools": "EtherCAT, CANopen, Modbus TCP/IP",
+            "purpose": "Các giao thức truyền thông tốc độ cao để đảm bảo độ trễ dưới mili giây giữa các trục."
+          }
+        ]
+      }
     }
   },
   "ai-solutions": {
@@ -58,6 +417,81 @@
     "seo": {
       "title": "Dịch Vụ Giải Pháp AI & Machine Learning | VAIX",
       "description": "Giải pháp AI và machine learning tùy chỉnh. Computer vision, NLP, phân tích dự đoán và tự động hóa thông minh."
+    },
+    "detail": {
+      "whyVaix": {
+        "title": "Tại sao chọn VAIX?",
+        "items": [
+          {
+            "title": "Tùy chỉnh là cốt lõi",
+            "description": "Chúng tôi xây dựng các mô hình được thiết kế riêng cho dữ liệu và thách thức của ngành công nghiệp của bạn."
+          },
+          {
+            "title": "Triển khai nhanh chóng",
+            "description": "Bằng cách tận dụng các framework đã được chứng minh như Roboflow và kiến trúc LLM tiên tiến, chúng tôi chuyển từ Bằng chứng Khái niệm (PoC) sang sản xuất trong thời gian kỷ lục."
+          },
+          {
+            "title": "Kiến trúc có thể mở rộng",
+            "description": "Các giải pháp của chúng tôi được thiết kế để phát triển cùng với doanh nghiệp của bạn, đảm bảo hiệu suất cao cho dù bạn đang xử lý mười hay mười triệu hình ảnh."
+          },
+          {
+            "title": "Bảo mật & Quyền riêng tư Dữ liệu",
+            "description": "Chúng tôi ưu tiên tính toàn vẹn của dữ liệu độc quyền của bạn, triển khai mã hóa mạnh mẽ và các tùy chọn triển khai cục bộ cho thông tin doanh nghiệp nhạy cảm."
+          }
+        ]
+      },
+      "ourServices": {
+        "title": "Dịch vụ của chúng tôi",
+        "items": [
+          {
+            "title": "Computer Vision Tiên tiến (Được hỗ trợ bởi Roboflow)",
+            "description": "Chuyển đổi dữ liệu hình ảnh thành quyết định tự động. Chúng tôi sử dụng hệ sinh thái Roboflow để quản lý tập dữ liệu và triển khai các mô hình có độ chính xác cao."
+          },
+          {
+            "title": "Chatbot AI",
+            "description": "Mở khóa kiến thức tập thể của tổ chức bạn. Chúng tôi xây dựng trợ lý AI riêng tư, an toàn hoạt động như \"Bộ não thứ hai\" cho nhân viên của bạn."
+          },
+          {
+            "title": "Giải pháp AI tùy chỉnh",
+            "description": "Tối ưu hóa xưởng và chuỗi cung ứng của bạn với phân tích dựa trên AI. Giải pháp của chúng tôi giúp bạn chuyển từ quản lý phản ứng sang chủ động."
+          }
+        ]
+      },
+      "technologies": {
+        "title": "Công nghệ",
+        "headers": [
+          "Lĩnh vực",
+          "Công cụ và Công nghệ",
+          "Mục đích"
+        ],
+        "rows": [
+          {
+            "domain": "Kỹ thuật Cơ khí",
+            "tools": "SolidWorks, Autodesk Fusion 360, CATIA",
+            "purpose": "Mô hình 3D, phân tích kết cấu (FEA), và mô phỏng chuyển động động cho các khớp nối robot."
+          },
+          {
+            "domain": "Thiết kế Điện và PCB",
+            "tools": "Altium Designer, EPLAN, KiCad",
+            "purpose": "Thiết kế sơ đồ, bố trí PCB cho bộ điều khiển tùy chỉnh, và dây điện tủ điện công nghiệp."
+          },
+          {
+            "domain": "Lập trình Cốt lõi",
+            "tools": "C, C++, Python, Linux (Ubuntu)",
+            "purpose": "Phát triển phần mềm nhúng hiệu suất cao, xử lý thời gian thực, và tích hợp AI cho hệ thống thị giác."
+          },
+          {
+            "domain": "Hệ thống Điều khiển",
+            "tools": "MATLAB/Simulink, ROS/ROS2, PLC (Siemens/Beckhoff)",
+            "purpose": "Mô hình động học, điều chỉnh điều khiển PID, và lập kế hoạch đường đi cho đồng bộ đa trục."
+          },
+          {
+            "domain": "Truyền thông Công nghiệp",
+            "tools": "EtherCAT, CANopen, Modbus TCP/IP",
+            "purpose": "Các giao thức truyền thông tốc độ cao để đảm bảo độ trễ dưới mili giây giữa các trục."
+          }
+        ]
+      }
     }
   },
   "vr-ar": {
@@ -67,7 +501,105 @@
     "heroDescription": "Giải pháp thực tế ảo và tăng cường nhập vai cho đào tạo, marketing và giải trí. Chúng tôi xây dựng trải nghiệm XR tiên tiến thu hút và lôi cuốn khán giả của bạn.",
     "seo": {
       "title": "Dịch Vụ Phát Triển VR/AR | VAIX",
-      "description": "Phát triển thực tế ảo và thực tế tăng cường. Trải nghiệm nhập vai cho đào tạo, marketing và giải trí."
+      "description": "Phát triển thực tế ảo và thực tế tằng cường. Trải nghiệm nhập vai cho đào tạo, marketing và giải trí."
+    },
+    "detail": {
+      "whyVaix": {
+        "title": "Tại sao chọn VAIX?",
+        "items": [
+          {
+            "title": "Thành thạo An toàn Không rủi ro",
+            "description": "Làm chủ mô phỏng an toàn và các tình huống lỗi phổ biến trong môi trường ảo an toàn, không có rủi ro để loại bỏ tai nạn lao động và tính mạng con người."
+          },
+          {
+            "title": "Hiệu quả Quy trình Tối ưu hóa",
+            "description": "Hợp lý hóa hoạt động với sản xuất độ chính xác cao, phản hồi thời gian thực được nhúng và vòng lặp kịch bản để tác động đến dây chuyền lắp ráp vật lý của bạn."
+          },
+          {
+            "title": "Bảo trì AR Chính xác",
+            "description": "Giảm thời gian ngừng hoạt động bằng cách sử dụng hướng dẫn AR thời gian thực, cảnh báo dịch vụ và hợp tác chuyên gia từ xa. Duy trì tiêu chuẩn kỹ thuật với các thủ tục trực quan hóa từng bước."
+          },
+          {
+            "title": "Độ ổn định Cấp doanh nghiệp",
+            "description": "Triển khai môi trường 3D có khả năng mở rộng, ổn định cao được xây dựng cho độ tin cậy công nghiệp dài hạn và hợp tác đa người dùng liền mạch."
+          }
+        ]
+      },
+      "ourServices": {
+        "title": "Dịch vụ của chúng tôi",
+        "items": [
+          {
+            "title": "Thành thạo An toàn Công nghiệp VR",
+            "focus": "Đào tạo văn hóa không tai nạn",
+            "content": "Mô phỏng các tình huống rủi ro cao và nguy hiểm trong không gian ảo cực kỳ thực tế để thử nghiệm và tinh chỉnh luồng giao thức, mà không đặt sản xuất thực tế gặp rủi ro."
+          },
+          {
+            "title": "Đào tạo Quy trình Kỹ thuật VR",
+            "focus": "Chuẩn hóa kỹ năng và theo dõi năng lực",
+            "benefit": "Giảm 50% thời gian học bằng cách cung cấp dây chuyền lắp ráp VR từng bước với kiểm soát chất lượng thời gian thực cho toàn bộ quy trình làm việc."
+          },
+          {
+            "title": "Hỗ trợ Bảo trì Thông minh AR",
+            "focus": "Giảm thiểu thời gian ngừng hoạt động và chi phí bảo trì",
+            "howItWorks": "AR phủ lên các hướng dẫn sử dụng kỹ thuật số, sơ đồ và hướng dẫn chuyên gia từ xa lên thiết bị thực—cho phép kỹ thuật viên thực hiện công việc cấp độ sửa chữa tại chỗ."
+          },
+          {
+            "title": "Mô phỏng Quy trình Nhà máy Thông minh",
+            "focus": "Hiệu quả hoạt động và kiểm tra căng thẳng kịch bản",
+            "application": "Mô phỏng quy trình sản xuất tiên tiến cho phép bạn kiểm tra dây chuyền phức tạp trước khi triển khai để phát hiện vắng mặt sớm trong quá trình khởi động hoặc mở rộng nhà máy."
+          }
+        ]
+      },
+      "coreTechnologies": {
+        "title": "Công nghệ Cốt lõi"
+      },
+      "techEngine": {
+        "title": "Công cụ Công nghệ",
+        "items": [
+          {
+            "title": "MÔ HÌNH 3D",
+            "tools": [
+              "3DS MAX",
+              "ZBRUSH",
+              "SUBSTANCE PAINTER",
+              "PHOTOSHOP",
+              "MARVELOUS DESIGNER"
+            ]
+          },
+          {
+            "title": "TƯƠNG TÁC 3D & ĐÀO TẠO VR",
+            "tools": [
+              "UNREAL ENGINE",
+              "UNITY",
+              "OCULUS, META QUEST",
+              "VIVE/VIVEPORT",
+              "PICO NEO",
+              "SKYWORTH"
+            ]
+          },
+          {
+            "title": "HOẠT HÌNH 3D",
+            "tools": [
+              "CINEMA 4D",
+              "3DS MAX",
+              "MAYA",
+              "PHOTOSHOP",
+              "AFTER EFFECT"
+            ]
+          },
+          {
+            "title": "THIẾT KẾ UX/UI",
+            "tools": [
+              "SKETCHAPP",
+              "ADOBE XD",
+              "FIGMA",
+              "ILLUSTRATOR",
+              "PHOTOSHOP",
+              "AFTER EFFECT"
+            ]
+          }
+        ]
+      }
     }
   },
   "cad-cam-design": {
@@ -78,6 +610,53 @@
     "seo": {
       "title": "Dịch Vụ Thiết Kế CAD/CAM | VAIX",
       "description": "Dịch vụ thiết kế CAD/CAM chuyên nghiệp. Mô hình 3D, thiết kế cơ khí và hỗ trợ sản xuất."
+    },
+    "detail": {
+      "whyVaix": {
+        "title": "Tại sao chọn VAIX?",
+        "items": [
+          {
+            "title": "Tuân thủ Tiêu chuẩn Nhật Bản",
+            "description": "Chúng tôi thông thạo JIS (Tiêu chuẩn Công nghiệp Nhật Bản) và sở hữu sự thành thạo văn hóa để làm việc hài hòa với các nhóm thiết kế và kỹ thuật toàn cầu."
+          },
+          {
+            "title": "Hiệu quả Chi phí & Khả năng mở rộng",
+            "description": "Giảm đáng kể chi phí chung mà không ảnh hưởng đến tốc độ hoặc chất lượng của sản phẩm cuối cùng."
+          },
+          {
+            "title": "Bảo mật & Bảo mật Thông tin",
+            "description": "Chúng tôi triển khai các giao thức bảo vệ dữ liệu cấp doanh nghiệp để đảm bảo tài sản trí tuệ và bản vẽ thiết kế của bạn vẫn an toàn."
+          },
+          {
+            "title": "Giao tiếp Liền mạch",
+            "description": "Các nhà quản lý dự án của chúng tôi thành thạo tiếng Nhật, đảm bảo hiểu  hoàn hảo các yêu cầu kỹ thuật và thực hiện phản hồi ngay lập tức."
+          }
+        ]
+      },
+      "ourServices": {
+        "title": "Dịch vụ của chúng tôi",
+        "items": [
+          {
+            "title": "Thiết kế CAD",
+            "description": "Cung cấp dịch vụ thiết kế CAD 2D và 3D toàn diện được điều chỉnh cho sản xuất chính xác và phát triển công cụ/khuôn mẫu. Cho dù bạn cần phác thảo khái niệm hay bản vẽ kỹ thuật chi tiết, chúng tôi cung cấp kết quả hàng đầu sẵn sàng cho sản xuất."
+          },
+          {
+            "title": "Mô hình 3D",
+            "description": "Chúng tôi cung cấp dịch vụ mô hình 3D cho sản xuất công nghiệp, các bộ phận cơ khí tùy chỉnh và trực quan hóa sản phẩm. Biến khái niệm thành mô hình 3D chính xác và chi tiết."
+          },
+          {
+            "title": "Vẽ lại CAD",
+            "description": "Chúng tôi vẽ lại các bản vẽ cũ từ bản sao giấy, tệp PDF hoặc hình ảnh raster (mờ) thành dữ liệu CAD 2D. Dịch vụ này rất phù hợp cho khách hàng trong ngành cơ khí hoặc ô tô để thực hiện nâng cấp, phụ tùng lỗi thời hoặc chế tạo khuôn."
+          },
+          {
+            "title": "Bản vẽ Tháo rời",
+            "description": "Chúng tôi chuyên trích xuất bản vẽ bộ phận từ mô hình lắp ráp để tạo bản vẽ bộ phận chi tiết cho sản xuất."
+          }
+        ]
+      },
+      "toolsAndSoftwares": {
+        "title": "Công cụ & Phần mềm"
+      }
     }
   }
 }

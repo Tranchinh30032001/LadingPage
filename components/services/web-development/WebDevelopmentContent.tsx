@@ -6,46 +6,73 @@ import Image from "next/image";
 import { CTABannerService } from "../CTABannerService";
 import TechnologiesSection from "../TechnologiesSection";
 
-const whyVaixItems = [
-  {
-    title: "Cost optimization",
-    icon: "/images/services/web-development/cost-optimization.png",
-    description: "Saving 35%-50% compared to onsite team."
-  },
-  {
-    title: "One-time Delivery",
-    icon: "/images/services/web-development/one-time-delivery.png",
-    description: "We deliver development projects based on clearly defined scope, schedule, and quality requirements."
-  },
-  {
-    title: "Diverse development engagement models",
-    icon: "/images/services/web-development/diverse-dev-engagement-models.png",
-    description: "We offer diverse development engagement models to flexibly meet different project scopes, timelines, and business needs"
-  },
-  {
-    title: "Improvement Capability",
-    icon: "/images/services/web-development/improvement-capability.png",
-    description: "We design the web & web apps that are able to improve to enhance performance, usability, and long-term stability."
-  }
-];
+interface WhyVaixItem {
+  title: string;
+  description: string;
+}
 
-const kintoneProcessItems = [
-  {
-    title: "Create",
-    icon: "/images/services/web-development/kintone-create.png",
-    description: "Build an app from scratch or use one of available templates for sales, admin, HR, and more. If you need help to customize your Kintone application, feel free to discuss with us anytime."
-  },
-  {
-    title: "Use",
-    icon: "/images/services/web-development/kintone-use.png",
-    description: "Once your apps are built, you can track your data through custom views to see the metrics that matter most for your bottom line. If necessary, you can even request us to add custom workflows to effectively manage your tasks."
-  },
-  {
-    title: "Optimize",
-    icon: "/images/services/web-development/kintone-optimize.png",
-    description: "After using the app, if you need to change a workflow or update the information of your database app, we can support you to redesign and relaunch the app that best suits your company."
-  }
-];
+interface KintoneProcessItem {
+  title: string;
+  description: string;
+}
+
+interface WebDevelopmentContentProps {
+  whyVaix: {
+    title: string;
+    items: WhyVaixItem[];
+  };
+  tailorMade: {
+    title: string;
+    paragraphs: string[];
+  };
+  kintone: {
+    title: string;
+    whatIsKintone: {
+      subtitle: string;
+      text: string;
+    };
+    whatVaixCanDo: {
+      subtitle: string;
+      items: string[];
+    };
+    process: {
+      subtitle: string;
+      items: KintoneProcessItem[];
+    };
+    videoTitle: string;
+  };
+  technologiesSection?: {
+    title: string;
+    description: string;
+  };
+}
+
+const iconMap: Record<string, string> = {
+  "Cost optimization": "/images/services/web-development/cost-optimization.png",
+  "コスト最適化": "/images/services/web-development/cost-optimization.png",
+  "Tối ưu hóa chi phí": "/images/services/web-development/cost-optimization.png",
+  "One-time Delivery": "/images/services/web-development/one-time-delivery.png",
+  "一括納品": "/images/services/web-development/one-time-delivery.png",
+  "Giao hàng một lần": "/images/services/web-development/one-time-delivery.png",
+  "Diverse development engagement models": "/images/services/web-development/diverse-dev-engagement-models.png",
+  "多様な開発エンゲージメントモデル": "/images/services/web-development/diverse-dev-engagement-models.png",
+  "Mô hình hợp tác phát triển đa dạng": "/images/services/web-development/diverse-dev-engagement-models.png",
+  "Improvement Capability": "/images/services/web-development/improvement-capability.png",
+  "改善能力": "/images/services/web-development/improvement-capability.png",
+  "Khả năng cải tiến": "/images/services/web-development/improvement-capability.png"
+};
+
+const processIconMap: Record<string, string> = {
+  "Create": "/images/services/web-development/kintone-create.png",
+  "作成": "/images/services/web-development/kintone-create.png",
+  "Tạo": "/images/services/web-development/kintone-create.png",
+  "Use": "/images/services/web-development/kintone-use.png",
+  "使用": "/images/services/web-development/kintone-use.png",
+  "Sử dụng": "/images/services/web-development/kintone-use.png",
+  "Optimize": "/images/services/web-development/kintone-optimize.png",
+  "最適化": "/images/services/web-development/kintone-optimize.png",
+  "Tối ưu hóa": "/images/services/web-development/kintone-optimize.png"
+};
 
 const technologies = [
   {
@@ -92,24 +119,24 @@ const technologies = [
   }
 ];
 
-export function WebDevelopmentContent() {
+export function WebDevelopmentContent({ whyVaix, tailorMade, kintone, technologiesSection }: WebDevelopmentContentProps) {
   return (
     <>
       {/* Why VAIX? Section */}
       <section className="container py-12 md:py-16">
         <FadeIn>
           <h2 className="text-2xl font-bold text-foreground mb-8 md:text-3xl">
-            Why VAIX?
+            {whyVaix.title}
           </h2>
         </FadeIn>
 
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {whyVaixItems.map((item, index) => (
+          {whyVaix.items.map((item, index) => (
             <ScaleIn key={item.title} delay={index * 0.1}>
               <BenefitCard
                 title={item.title}
                 description={item.description}
-                icon={item.icon}
+                icon={iconMap[item.title] || "/images/services/web-development/cost-optimization.png"}
                 iconAlt={item.title}
               />
             </ScaleIn>
@@ -121,22 +148,18 @@ export function WebDevelopmentContent() {
       <section className="container py-12 md:py-16">
         <FadeIn>
           <h2 className="text-2xl font-bold text-foreground mb-8 md:text-3xl">
-            Tailor-made Web Solutions
+            {tailorMade.title}
           </h2>
         </FadeIn>
 
         <StaggerContainer className="space-y-6 text-foreground mb-12" staggerChildren={0.1}>
-          <FadeIn direction="up">
-            <p className="leading-relaxed">
-              We provide web and web application development services for Japanese enterprises both in Japan and in Vietnam, focusing on flexible responses to individual business requirements. As a compact and dedicated outsourcing team, we work closely with our clients to develop corporate websites that emphasize clarity, usability, and reliability, as well as practical web applications that support daily operations and internal workflows.
-            </p>
-          </FadeIn>
-
-          <FadeIn direction="up" delay={0.1}>
-            <p className="leading-relaxed">
-              Our development approach prioritizes simple and maintainable designs, ensuring long-term usability and scalability. We carefully follow agreed specifications, schedules, and quality standards throughout each project. Clear communication and shared understanding are maintained to avoid risks and misunderstandings. Security, system stability, and operational continuity are always taken into consideration. Through continuous support and post-release maintenance, we aim to build long-term, trusted partnerships with our Japanese clients.
-            </p>
-          </FadeIn>
+          {tailorMade.paragraphs.map((paragraph, index) => (
+            <FadeIn key={index} direction="up" delay={index * 0.1}>
+              <p className="leading-relaxed">
+                {paragraph}
+              </p>
+            </FadeIn>
+          ))}
         </StaggerContainer>
 
         {/* Web App Development Process Diagram */}
@@ -159,7 +182,7 @@ export function WebDevelopmentContent() {
       <section className="container py-12 md:py-16">
         <FadeIn>
           <h2 className="text-2xl font-bold text-foreground mb-6 md:text-3xl">
-            Kintone Customization
+            {kintone.title}
           </h2>
         </FadeIn>
 
@@ -167,10 +190,10 @@ export function WebDevelopmentContent() {
         <FadeIn direction="up">
           <div className="mb-8">
             <h3 className="text-lg font-semibold text-foreground mb-3">
-              What is Kintone?
+              {kintone.whatIsKintone.subtitle}
             </h3>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              Kintone is a web database type business application construction cloud service provided by Cybozu, Inc. Applications such as project management, progress management, and daily report management can be created without programming. Business owners can modify it as necessary, and it is possible to operate the application more in line with the business. It also can house SNS that activates connections between employees; so you can quickly share information within your team or your corporation.
+              {kintone.whatIsKintone.text}
             </p>
           </div>
         </FadeIn>
@@ -179,21 +202,15 @@ export function WebDevelopmentContent() {
         <FadeIn direction="up" delay={0.1}>
           <div className="mb-12">
             <h3 className="text-lg font-semibold text-foreground mb-3">
-              What VAIX can do?
+              {kintone.whatVaixCanDo.subtitle}
             </h3>
             <ul className="space-y-2 text-sm text-muted-foreground">
-              <li className="flex items-start">
-                <span className="mr-2">•</span>
-                <span>API Integration: Connecting Kintone with your existing ERP or external web services.</span>
-              </li>
-              <li className="flex items-start">
-                <span className="mr-2">•</span>
-                <span>Plugin Development: Creating custom features that the standard Kintone platform lacks.</span>
-              </li>
-              <li className="flex items-start">
-                <span className="mr-2">•</span>
-                <span>JavaScript/CSS Customization: Overhauling the UI/UX to match your professional branding.</span>
-              </li>
+              {kintone.whatVaixCanDo.items.map((item, index) => (
+                <li key={index} className="flex items-start">
+                  <span className="mr-2">•</span>
+                  <span>{item}</span>
+                </li>
+              ))}
             </ul>
           </div>
         </FadeIn>
@@ -202,17 +219,17 @@ export function WebDevelopmentContent() {
         <div className="mb-12">
           <FadeIn>
             <h3 className="text-lg font-semibold text-foreground mb-6">
-              Process of developing a Kintone application
+              {kintone.process.subtitle}
             </h3>
           </FadeIn>
-          
+
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {kintoneProcessItems.map((item, index) => (
+            {kintone.process.items.map((item, index) => (
               <FadeIn key={item.title} direction="up" delay={index * 0.08}>
                 <ServiceFeatureCard
                   title={item.title}
                   description={item.description}
-                  icon={item.icon}
+                  icon={processIconMap[item.title] || "/images/services/web-development/kintone-create.png"}
                   iconAlt={item.title}
                   className="bg-[#F5F5F5] mb-10"
                 />
@@ -225,16 +242,16 @@ export function WebDevelopmentContent() {
         <FadeIn delay={0.2}>
           <div>
             <h3 className="text-lg font-semibold text-foreground mb-6">
-              Kintone Introduction Video
+              {kintone.videoTitle}
             </h3>
-            
+
             <div className="w-full min-h-[500px] md:min-h-[600px] aspect-video rounded-lg overflow-hidden">
-              <iframe 
+              <iframe
                 className="w-full h-full"
-                src="https://www.youtube.com/embed/2Q5KTZuuqmo?si=0JIcuWzRHMJniElu&autoplay=1" 
-                title="YouTube video player" 
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                referrerPolicy="strict-origin-when-cross-origin" 
+                src="https://www.youtube.com/embed/2Q5KTZuuqmo?si=0JIcuWzRHMJniElu&autoplay=1"
+                title="YouTube video player"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerPolicy="strict-origin-when-cross-origin"
                 allowFullScreen
               />
             </div>
@@ -243,7 +260,11 @@ export function WebDevelopmentContent() {
       </section>
 
       {/* Technologies Section */}
-      <TechnologiesSection technologies={technologies} />
+      <TechnologiesSection
+        technologies={technologies}
+        title={technologiesSection?.title}
+        description={technologiesSection?.description}
+      />
       {/* CTA Banner */}
       <CTABannerService />
     </>

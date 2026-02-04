@@ -53,14 +53,14 @@ export function Header() {
     <header className="sticky top-0 z-50 w-full border-b bg-background/80 backdrop-blur-md supports-[backdrop-filter]:bg-background/60 flex justify-center">
       <div className="container flex h-16 items-center justify-between">
         {/* Logo Section */}
-        <div className="flex w-[200px] justify-start">
+        <div className="flex w-[200px] justify-start shrink-0">
           <Link href={`/${locale}`} className="flex items-center space-x-2">
             <Image
               src="/vaix-logo.svg"
               alt="VAIX Logo"
               width={100}
               height={32}
-              className="h-12 w-auto"
+              className="h-12 w-auto shrink-0"
               priority
             />
           </Link>
