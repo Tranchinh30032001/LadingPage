@@ -111,5 +111,349 @@
     "location": "Số 2, Ngõ 4, Vọng Thị, Tây Hồ, Hà Nội",
     "email": "contact@vaixgroup.com",
     "salary": "Thỏa thuận"
+  },
+  "test-lead-mechanical": {
+    "title": "Kỹ Sư Thiết Kế Cơ Khí (CAD Engineer)",
+    "jobDescription": [
+      "Thiết kế các cấu trúc cơ khí, bộ phận và cụm lắp ráp phụ theo sách hướng dẫn.",
+      "Tạo bản vẽ gia công cho các cụm lắp ráp phụ và bản vẽ lắp ráp tổng thể.",
+      "Tạo bản vẽ lắp ráp cho các bộ phận gia công chính xác, tấm uốn, khung hàn, đường ống trong thiết kế nhận được từ khách hàng.",
+      "Quy trình: Đọc email yêu cầu của khách hàng, phân tích nội dung công việc, hiểu sách hướng dẫn và liên hệ với người giám sát nếu có bất kỳ câu hỏi nào.",
+      "Xác định khối lượng công việc và trình tự các bước, sau đó triển khai công việc theo trình tự đã sắp xếp."
+    ],
+    "requirements": [
+      "25-35 tuổi.",
+      "Trình độ tiếng Nhật ở mức N3 trở lên, cộng với kỹ năng giao tiếp tốt.",
+      "Kỹ năng chuyên môn: Kiến thức về tạo bản vẽ sản xuất và lắp ráp theo tiêu chuẩn JIS, thành thạo sử dụng phần mềm AutoCAD và Office, có kinh nghiệm làm việc với phần mềm 3D như Inventor, ICAD và SolidWorks.",
+      "Kỹ năng mềm: Kỹ năng làm việc nhóm xuất sắc, tuân thủ nghiêm ngặt hướng dẫn từ cấp trên và khách hàng, nhanh nhẹn và tỉ mỉ trong công việc, sẵn sàng học thêm giờ để đáp ứng thời hạn khi cần, đam mê công việc và mong muốn dẫn dắt một đội nhóm.",
+      "Tính cách: Hòa đồng, thân thiện, có khả năng lắng nghe và chia sẻ mối quan tâm trong các hoạt động công việc, tôn trọng khách hàng, cấp trên và đồng nghiệp, nhiệt tình và tham gia tích cực vào mọi hoạt động của công ty.",
+      "Kinh nghiệm: Đã từng tham gia các dự án thiết kế máy móc, tạo bản vẽ gia công chi tiết và bản vẽ lắp ráp cho các công ty Nhật Bản."
+    ],
+    "benefits": [
+      "Cơ hội làm việc trong môi trường chuyên nghiệp, hiện đại và năng động. Thử thách bản thân với các dự án hấp dẫn, đủ lớn thách thức ở trong và ngoài nước.",
+      "Môi trường làm việc cởi mở và năng động, khuyến khích trao đổi ý tưởng, trao quyền, cho phép bạn làm việc và sáng tạo theo cách riêng của mình. Tài năng và thành tích của mỗi nhân viên được trân trọng, và nhân viên xuất sắc được khen thưởng hàng năm.",
+      "Cơ hội phát triển năng lực, hỗ trợ chứng chỉ chuyên môn phục vụ công việc. Một số chứng chỉ nâng cao sẽ được trang trải toàn bộ chi phí học tập và thi cử.",
+      "Nhận được đào tạo về kỹ năng kỹ thuật cũng như vận hành hệ thống bảo hiểm từ các chuyên gia hàng đầu trong công nghệ bảo hiểm.",
+      "Dự án có lĩnh vực hot-trend, liên tục cập nhật các công nghệ mới nhất",
+      "Làm việc trong môi trường quy trình chuyên nghiệp, với các chuyên gia công nghệ từ các quốc gia và khu vực khác nhau",
+      "Xem xét lương 1-2 lần/năm. Chính sách thưởng lương tháng 13. Thưởng lễ tết, 2/9, sinh nhật công ty,...",
+      "Chế độ nghỉ mát, team building.",
+      "Tham gia bảo hiểm xã hội đầy đủ theo quy định của Nhà nước",
+      "Chính sách thăm hỏi toàn diện cho nhân viên và người thân: sinh nhật, kết hôn, sinh con, ốm đau, v.v.",
+      "Các hoạt động thể thao và văn hóa đa dạng và phong phú: câu lạc bộ bóng đá, cờ, cầu lông, ...",
+      "Thời gian làm việc: 8h30 sáng đến 5h30 chiều Thứ Hai-Thứ Sáu"
+    ],
+    "location": "Số 2, Ngõ 4, Vọng Thị, Tây Hồ, Hà Nội",
+    "email": "contact@vaixgroup.com",
+    "salary": "Thỏa thuận"
+  },
+  "test-lead-it": {
+    "title": "Trưởng Nhóm Test",
+    "jobDescription": [
+      "Đọc và hiểu các yêu cầu của một dự án IT.",
+      "Phân tích yêu cầu dự án.",
+      "Tạo tài liệu test case.",
+      "Review test case cho các thành viên trong nhóm.",
+      "Đào tạo các thành viên về kỹ năng kiểm thử.",
+      "Phát triển quy trình kiểm thử.",
+      "Chịu trách nhiệm về chất lượng sản phẩm."
+    ],
+    "requirements": [
+      "Hơn 3 năm kinh nghiệm làm tester. Kinh nghiệm làm test leader là một lợi thế đáng kể.",
+      "Kiến thức tổng quan vững chắc về ngành IT.",
+      "Đã hoàn thành khóa học liên quan đến kiểm thử hệ thống.",
+      "Thành thạo Excel.",
+      "Khả năng làm việc nhóm, hướng dẫn và đào tạo tester junior là một lợi thế.",
+      "Khả năng đọc và hiểu tài liệu tiếng Anh/tiếng Nhật là một lợi thế."
+    ],
+    "benefits": [
+      "Cơ hội làm việc trong môi trường chuyên nghiệp, hiện đại và năng động. Thử thách bản thân với các dự án hấp dẫn, đủ lớn thách thức ở trong và ngoài nước.",
+      "Môi trường làm việc cởi mở và năng động, khuyến khích trao đổi ý tưởng, trao quyền, cho phép bạn làm việc và sáng tạo theo cách riêng của mình. Tài năng và thành tích của mỗi nhân viên được trân trọng, và nhân viên xuất sắc được khen thưởng hàng năm.",
+      "Cơ hội phát triển năng lực, hỗ trợ chứng chỉ chuyên môn phục vụ công việc. Một số chứng chỉ nâng cao sẽ được trang trải toàn bộ chi phí học tập và thi cử.",
+      "Nhận được đào tạo về kỹ năng kỹ thuật cũng như vận hành hệ thống bảo hiểm từ các chuyên gia hàng đầu trong công nghệ bảo hiểm.",
+      "Dự án có lĩnh vực hot-trend, liên tục cập nhật các công nghệ mới nhất",
+      "Làm việc trong môi trường quy trình chuyên nghiệp, với các chuyên gia công nghệ từ các quốc gia và khu vực khác nhau",
+      "Xem xét lương 1-2 lần/năm. Chính sách thưởng lương tháng 13. Thưởng lễ tết, 2/9, sinh nhật công ty,...",
+      "Chế độ nghỉ mát, team building.",
+      "Tham gia bảo hiểm xã hội đầy đủ theo quy định của Nhà nước",
+      "Chính sách thăm hỏi toàn diện cho nhân viên và người thân: sinh nhật, kết hôn, sinh con, ốm đau, v.v.",
+      "Các hoạt động thể thao và văn hóa đa dạng và phong phú: câu lạc bộ bóng đá, cờ, cầu lông, ...",
+      "Thời gian làm việc: 8h30 sáng đến 5h30 chiều Thứ Hai-Thứ Sáu"
+    ],
+    "location": "Số 2, Ngõ 4, Vọng Thị, Tây Hồ, Hà Nội",
+    "email": "contact@vaixgroup.com",
+    "salary": "Thỏa thuận"
+  },
+  "python-developer": {
+    "title": "Lập Trình Viên Python",
+    "jobDescription": [
+      "Tham gia phát triển website và phát triển tính năng dựa trên yêu cầu của khách hàng Nhật Bản.",
+      "Cộng tác và trao đổi công việc với các Thành viên nhóm và Trưởng nhóm.",
+      "Tham gia phân tích yêu cầu, coding, tài liệu API và unit testing sử dụng Python.",
+      "Tham gia thiết kế và kiến trúc cơ sở dữ liệu.",
+      "Có khả năng xử lý cả phát triển backend và frontend là một lợi thế."
+    ],
+    "requirements": [
+      "Từ 25 đến 35 tuổi.",
+      "Có kinh nghiệm lập trình với Python và framework Django từ 1 năm trở lên.",
+      "Có khả năng đưa ra giải pháp kỹ thuật cho dự án.",
+      "Có khả năng review code.",
+      "Kỹ năng làm việc nhóm và giao tiếp tốt.",
+      "Nhiệt tình và có trách nhiệm trong công việc.",
+      "Có kinh nghiệm dẫn dắt một nhóm là một lợi thế.",
+      "Kỹ năng tiếng Anh hoặc tiếng Nhật tốt là một lợi thế."
+    ],
+    "benefits": [
+      "Cơ hội làm việc trong môi trường chuyên nghiệp, hiện đại và năng động. Thử thách bản thân với các dự án hấp dẫn, đủ lớn thách thức ở trong và ngoài nước.",
+      "Môi trường làm việc cởi mở và năng động, khuyến khích trao đổi ý tưởng, trao quyền, cho phép bạn làm việc và sáng tạo theo cách riêng của mình. Tài năng và thành tích của mỗi nhân viên được trân trọng, và nhân viên xuất sắc được khen thưởng hàng năm.",
+      "Cơ hội phát triển năng lực, hỗ trợ chứng chỉ chuyên môn phục vụ công việc. Một số chứng chỉ nâng cao sẽ được trang trải toàn bộ chi phí học tập và thi cử.",
+      "Nhận được đào tạo về kỹ năng kỹ thuật cũng như vận hành hệ thống bảo hiểm từ các chuyên gia hàng đầu trong công nghệ bảo hiểm.",
+      "Dự án có lĩnh vực hot-trend, liên tục cập nhật các công nghệ mới nhất",
+      "Làm việc trong môi trường quy trình chuyên nghiệp, với các chuyên gia công nghệ từ các quốc gia và khu vực khác nhau",
+      "Xem xét lương 1-2 lần/năm. Chính sách thưởng lương tháng 13. Thưởng lễ tết, 2/9, sinh nhật công ty,...",
+      "Chế độ nghỉ mát, team building.",
+      "Tham gia bảo hiểm xã hội đầy đủ theo quy định của Nhà nước",
+      "Chính sách thăm hỏi toàn diện cho nhân viên và người thân: sinh nhật, kết hôn, sinh con, ốm đau, v.v.",
+      "Các hoạt động thể thao và văn hóa đa dạng và phong phú: câu lạc bộ bóng đá, cờ, cầu lông, ...",
+      "Thời gian làm việc: 8h30 sáng đến 5h30 chiều Thứ Hai-Thứ Sáu"
+    ],
+    "location": "Số 2, Ngõ 4, Vọng Thị, Tây Hồ, Hà Nội",
+    "email": "contact@vaixgroup.com",
+    "salary": "Thỏa thuận"
+  },
+  "php-laravel-lead": {
+    "title": "Trưởng Nhóm PHP Laravel",
+    "jobDescription": [
+      "Phát triển các dự án cho khách hàng trong và ngoài nước trong các hệ thống thương mại điện tử, sàn giao dịch tiền điện tử, hệ thống bảo hiểm, quản lý tài sản, quản lý vận chuyển, du lịch, sản xuất, v.v.",
+      "Phạm vi công việc bao gồm làm rõ yêu cầu của khách hàng, viết tài liệu thiết kế hệ thống để phát triển, kiểm thử, triển khai và vận hành hệ thống cho khách hàng.",
+      "Thiết kế cơ sở mã hệ thống.",
+      "Quản lý nhóm backend PHP và báo cáo trực tiếp cho quản lý dự án.",
+      "Phân chia nhiệm vụ, quản lý tiến độ của nhóm."
+    ],
+    "requirements": [
+      "Có kinh nghiệm lập trình PHP và framework Laravel từ 3 năm trở lên.",
+      "Có khả năng đưa ra giải pháp kỹ thuật cho dự án.",
+      "Có khả năng review code ở cấp độ spec.",
+      "Kỹ năng làm việc nhóm và giao tiếp xuất sắc.",
+      "Nhiệt tình và có trách nhiệm trong công việc.",
+      "Có kinh nghiệm dẫn dắt một nhóm là một lợi thế.",
+      "Kỹ năng tiếng Anh hoặc tiếng Nhật tốt là một lợi thế."
+    ],
+    "benefits": [
+      "Cơ hội làm việc trong môi trường chuyên nghiệp, hiện đại và năng động. Thử thách bản thân với các dự án hấp dẫn, đủ lớn thách thức ở trong và ngoài nước.",
+      "Môi trường làm việc cởi mở và năng động, khuyến khích trao đổi ý tưởng, trao quyền, cho phép bạn làm việc và sáng tạo theo cách riêng của mình. Tài năng và thành tích của mỗi nhân viên được trân trọng, và nhân viên xuất sắc được khen thưởng hàng năm.",
+      "Cơ hội phát triển năng lực, hỗ trợ chứng chỉ chuyên môn phục vụ công việc. Một số chứng chỉ nâng cao sẽ được trang trải toàn bộ chi phí học tập và thi cử.",
+      "Nhận được đào tạo về kỹ năng kỹ thuật cũng như vận hành hệ thống bảo hiểm từ các chuyên gia hàng đầu trong công nghệ bảo hiểm.",
+      "Dự án có lĩnh vực hot-trend, liên tục cập nhật các công nghệ mới nhất",
+      "Làm việc trong môi trường quy trình chuyên nghiệp, với các chuyên gia công nghệ từ các quốc gia và khu vực khác nhau",
+      "Xem xét lương 1-2 lần/năm. Chính sách thưởng lương tháng 13. Thưởng lễ tết, 2/9, sinh nhật công ty,...",
+      "Chế độ nghỉ mát, team building.",
+      "Tham gia bảo hiểm xã hội đầy đủ theo quy định của Nhà nước",
+      "Chính sách thăm hỏi toàn diện cho nhân viên và người thân: sinh nhật, kết hôn, sinh con, ốm đau, v.v.",
+      "Các hoạt động thể thao và văn hóa đa dạng và phong phú: câu lạc bộ bóng đá, cờ, cầu lông, ...",
+      "Thời gian làm việc: 8h30 sáng đến 5h30 chiều Thứ Hai-Thứ Sáu"
+    ],
+    "location": "Số 2, Ngõ 4, Vọng Thị, Tây Hồ, Hà Nội",
+    "email": "contact@vaixgroup.com",
+    "salary": "Thỏa thuận"
+  },
+  "account-manager-vaix-japan": {
+    "title": "Quản Lý Tài Khoản - Vaix Japan",
+    "jobDescription": [
+      "Tiếp cận khách hàng mới để bán hàng và chăm sóc khách hàng hiện tại.",
+      "Chuyển đổi các yêu cầu dịch vụ của khách hàng thành các chiến dịch thành công.",
+      "Phát triển kinh doanh: phân tích sự thật, đóng góp định hướng đúng đắn, lập kế hoạch truyền thông.",
+      "Tư vấn: đề xuất cho khách hàng định hướng đúng đắn.",
+      "Chịu trách nhiệm về các KPI của nhóm (khách hàng tiềm năng mới, thanh toán và lợi nhuận).",
+      "Hợp tác với các thành viên khác trong nhóm (thanh toán, lợi nhuận, xây dựng khách hàng, phát triển nhân sự và cải tiến quy trình).",
+      "Đóng góp vào cải tiến quy trình làm việc (nội bộ, liên công ty và bên ngoài)."
+    ],
+    "requirements": [
+      "Trình độ tiếng Nhật tương đương N2 trở lên, với kỹ năng giao tiếp xuất sắc trong môi trường công sở.",
+      "Có kinh nghiệm bán hàng B2B là một lợi thế (đặc biệt trong lĩnh vực IT, phần mềm và dịch vụ).",
+      "Ý thức trách nhiệm cao và chủ động trong công việc.",
+      "Sẵn sàng học hỏi độc lập và có tinh thần làm việc nhóm.",
+      "Khả năng làm việc độc lập và chịu được áp lực công việc cao.",
+      "Kỹ năng mềm: Kỹ năng thuyết trình, kỹ năng nói và quản lý thời gian tốt.",
+      "Kỹ năng giao tiếp và đối nhân xử thế mạnh mẽ để làm việc hiệu quả với các bên trong và ngoài công ty.",
+      "Có khả năng làm việc hiệu quả dưới áp lực cao với các nhóm đa chức năng.",
+      "Tôn trọng các cam kết và là người đáng tin cậy."
+    ],
+    "benefits": [
+      "Cơ hội làm việc trong môi trường chuyên nghiệp, hiện đại và năng động. Thử thách bản thân với các dự án hấp dẫn, đủ lớn thách thức ở trong và ngoài nước.",
+      "Môi trường làm việc cởi mở và năng động, khuyến khích trao đổi ý tưởng, trao quyền, cho phép bạn làm việc và sáng tạo theo cách riêng của mình. Tài năng và thành tích của mỗi nhân viên được trân trọng, và nhân viên xuất sắc được khen thưởng hàng năm.",
+      "Cơ hội phát triển năng lực, hỗ trợ chứng chỉ chuyên môn phục vụ công việc. Một số chứng chỉ nâng cao sẽ được trang trải toàn bộ chi phí học tập và thi cử.",
+      "Nhận được đào tạo về kỹ năng kỹ thuật cũng như vận hành hệ thống bảo hiểm từ các chuyên gia hàng đầu trong công nghệ bảo hiểm.",
+      "Dự án có lĩnh vực hot-trend, liên tục cập nhật các công nghệ mới nhất",
+      "Làm việc trong môi trường quy trình chuyên nghiệp, với các chuyên gia công nghệ từ các quốc gia và khu vực khác nhau",
+      "Xem xét lương 1-2 lần/năm. Chính sách thưởng lương tháng 13. Thưởng lễ tết, 2/9, sinh nhật công ty,...",
+      "Chế độ nghỉ mát, team building.",
+      "Tham gia bảo hiểm xã hội đầy đủ theo quy định của Nhà nước",
+      "Chính sách thăm hỏi toàn diện cho nhân viên và người thân: sinh nhật, kết hôn, sinh con, ốm đau, v.v.",
+      "Các hoạt động thể thao và văn hóa đa dạng và phong phú: câu lạc bộ bóng đá, cờ, cầu lông, ...",
+      "Thời gian làm việc: 8h30 sáng đến 5h30 chiều Thứ Hai-Thứ Sáu"
+    ],
+    "location": "Tầng 11, Tòa nhà Ryokoma, 4-6-2 Muromachi, Nihonbashi, Chuo-ku, Tokyo, Nhật Bản",
+    "email": "contact@vaixgroup.com",
+    "salary": "Thỏa thuận"
+  },
+  "project-manager-n2": {
+    "title": "Quản Lý Dự Án, N2+",
+    "jobDescription": [
+      "Phát triển các dự án cho khách hàng trong và ngoài nước trong các hệ thống thương mại điện tử, sàn giao dịch tiền điện tử, hệ thống bảo hiểm, quản lý tài sản, quản lý vận chuyển, du lịch và lưu trú.",
+      "Phạm vi công việc bao gồm làm rõ yêu cầu của khách hàng, viết tài liệu thiết kế hệ thống để phát triển, kiểm thử, triển khai và vận hành hệ thống cho khách hàng.",
+      "Thiết kế cơ sở mã cho hệ thống.",
+      "Quản lý dự án.",
+      "Phân chia nhiệm vụ và quản lý tiến độ công việc của nhóm, và báo cáo trực tiếp cho quản lý dự án."
+    ],
+    "requirements": [
+      "Có kinh nghiệm lập trình với PHP, Python, framework Laravel và Django từ 3 năm trở lên.",
+      "Có khả năng đưa ra giải pháp kỹ thuật cho dự án.",
+      "Có khả năng review code ở cấp độ spec.",
+      "Kỹ năng làm việc nhóm và giao tiếp xuất sắc.",
+      "Có kinh nghiệm dẫn dắt một nhóm là một lợi thế.",
+      "Trình độ tiếng Nhật từ N2 trở lên.",
+      "Có kinh nghiệm làm việc tại Nhật Bản là một lợi thế.",
+      "Kỹ năng tiếng Anh tốt là một điểm cộng."
+    ],
+    "benefits": [
+      "Cơ hội làm việc trong môi trường chuyên nghiệp, hiện đại và năng động. Thử thách bản thân với các dự án hấp dẫn, đủ lớn thách thức ở trong và ngoài nước.",
+      "Môi trường làm việc cởi mở và năng động, khuyến khích trao đổi ý tưởng, trao quyền, cho phép bạn làm việc và sáng tạo theo cách riêng của mình. Tài năng và thành tích của mỗi nhân viên được trân trọng, và nhân viên xuất sắc được khen thưởng hàng năm.",
+      "Cơ hội phát triển năng lực, hỗ trợ chứng chỉ chuyên môn phục vụ công việc. Một số chứng chỉ nâng cao sẽ được trang trải toàn bộ chi phí học tập và thi cử.",
+      "Nhận được đào tạo về kỹ năng kỹ thuật cũng như vận hành hệ thống bảo hiểm từ các chuyên gia hàng đầu trong công nghệ bảo hiểm.",
+      "Dự án có lĩnh vực hot-trend, liên tục cập nhật các công nghệ mới nhất",
+      "Làm việc trong môi trường quy trình chuyên nghiệp, với các chuyên gia công nghệ từ các quốc gia và khu vực khác nhau",
+      "Xem xét lương 1-2 lần/năm. Chính sách thưởng lương tháng 13. Thưởng lễ tết, 2/9, sinh nhật công ty,...",
+      "Chế độ nghỉ mát, team building.",
+      "Tham gia bảo hiểm xã hội đầy đủ theo quy định của Nhà nước",
+      "Chính sách thăm hỏi toàn diện cho nhân viên và người thân: sinh nhật, kết hôn, sinh con, ốm đau, v.v.",
+      "Các hoạt động thể thao và văn hóa đa dạng và phong phú: câu lạc bộ bóng đá, cờ, cầu lông, ...",
+      "Thời gian làm việc: 8h30 sáng đến 5h30 chiều Thứ Hai-Thứ Sáu"
+    ],
+    "location": "Số 2, Ngõ 4, Vọng Thị, Tây Hồ, Hà Nội",
+    "email": "contact@vaixgroup.com",
+    "salary": "Thỏa thuận"
+  },
+  "flutter-developer": {
+    "title": "Lập Trình Viên Flutter",
+    "jobDescription": [
+      "Thiết kế, phát triển, kiểm thử, bảo trì và triển khai phần mềm trong framework Flutter và ngôn ngữ Dart.",
+      "Phát triển các thành phần giao diện người dùng và triển khai chúng bằng cách tuân theo các quy trình và thực tiễn Flutter / Dart nổi tiếng.",
+      "Giao tiếp với trưởng nhóm sản phẩm và kỹ thuật để triển khai các mục tiêu kinh doanh và dự án.",
+      "Review code các commit của thành viên nhóm như một phần của quy trình CI/CD.",
+      "Tham gia kiểm thử, đảm bảo chất lượng và sửa lỗi như một phần của quy trình CI/CD."
+    ],
+    "requirements": [
+      "Từ 25 đến 35 tuổi.",
+      "Ít nhất 1-2 năm kinh nghiệm làm việc với Flutter.",
+      "Có kinh nghiệm sử dụng các công cụ như Android Studio, Xcode và Git.",
+      "Có kinh nghiệm tích hợp REST APIs hoặc GraphQL.",
+      "Kiến thức về NodeJS và Ionic là một lợi thế.",
+      "Nhiệt tình, ham học hỏi và có tham vọng.",
+      "Kỹ năng tư duy logic và lập trình mạnh mẽ.",
+      "Kỹ năng giao tiếp và thuyết trình xuất sắc.",
+      "Thành thạo tiếng Anh hoặc tiếng Nhật (đọc/viết và giao tiếp cơ bản) là một lợi thế.",
+      "Kiến thức về React Native là một lợi thế.",
+      "Có ứng dụng demo với hơn 1000 người dùng trên Apple Store hoặc Google Play là một lợi thế."
+    ],
+    "benefits": [
+      "Cơ hội làm việc trong môi trường chuyên nghiệp, hiện đại và năng động. Thử thách bản thân với các dự án hấp dẫn, đủ lớn thách thức ở trong và ngoài nước.",
+      "Môi trường làm việc cởi mở và năng động, khuyến khích trao đổi ý tưởng, trao quyền, cho phép bạn làm việc và sáng tạo theo cách riêng của mình. Tài năng và thành tích của mỗi nhân viên được trân trọng, và nhân viên xuất sắc được khen thưởng hàng năm.",
+      "Cơ hội phát triển năng lực, hỗ trợ chứng chỉ chuyên môn phục vụ công việc. Một số chứng chỉ nâng cao sẽ được trang trải toàn bộ chi phí học tập và thi cử.",
+      "Nhận được đào tạo về kỹ năng kỹ thuật cũng như vận hành hệ thống bảo hiểm từ các chuyên gia hàng đầu trong công nghệ bảo hiểm.",
+      "Dự án có lĩnh vực hot-trend, liên tục cập nhật các công nghệ mới nhất",
+      "Làm việc trong môi trường quy trình chuyên nghiệp, với các chuyên gia công nghệ từ các quốc gia và khu vực khác nhau",
+      "Xem xét lương 1-2 lần/năm. Chính sách thưởng lương tháng 13. Thưởng lễ tết, 2/9, sinh nhật công ty,...",
+      "Chế độ nghỉ mát, team building.",
+      "Tham gia bảo hiểm xã hội đầy đủ theo quy định của Nhà nước",
+      "Chính sách thăm hỏi toàn diện cho nhân viên và người thân: sinh nhật, kết hôn, sinh con, ốm đau, v.v.",
+      "Các hoạt động thể thao và văn hóa đa dạng và phong phú: câu lạc bộ bóng đá, cờ, cầu lông, ...",
+      "Thời gian làm việc: 8h30 sáng đến 5h30 chiều Thứ Hai-Thứ Sáu"
+    ],
+    "location": "Số 2, Ngõ 4, Vọng Thị, Tây Hồ, Hà Nội",
+    "email": "contact@vaixgroup.com",
+    "salary": "Thỏa thuận"
+  },
+  "c-plus-plus-fresher": {
+    "title": "Fresher C C++",
+    "jobDescription": [
+      "Lập trình C/C++ trên Hệ điều hành Windows.",
+      "Phát triển, sửa đổi và triển khai phần mềm tuân thủ các tiêu chuẩn mã hóa chất lượng cao và các phương pháp hay nhất trong phát triển và kiểm thử phần mềm (chẳng hạn như kiểm thử, kiểm soát nguồn, quản lý phát hành) để đảm bảo chất lượng phần mềm.",
+      "Duy trì các dự án hiện có và phát triển các tính năng bổ sung theo yêu cầu của khách hàng.",
+      "Thực hiện các nhiệm vụ được giao bởi trưởng nhóm.",
+      "Thiết kế, coding và kiểm thử các hệ thống/chức năng sau khi hoàn thành.",
+      "Phát triển và quản lý lịch trình lập trình theo kế hoạch.",
+      "Nghiên cứu và cập nhật các công nghệ mới."
+    ],
+    "requirements": [
+      "Bằng cử nhân trở lên về Khoa học Máy tính, Điện tử, Khoa học Thông tin, hoặc các lĩnh vực liên quan như Vật lý, Toán học, hoặc kỹ thuật khác.",
+      "Kiến thức cơ bản về C, C++ và lập trình hướng đối tượng (OOP).",
+      "Kiến thức cơ bản về cấu trúc dữ liệu và thuật toán.",
+      "Thành thạo sử dụng các công cụ quản lý mã nguồn như Git hoặc SVN.",
+      "Kiến thức về MFC là một lợi thế.",
+      "Đam mê triển khai các cải tiến kỹ thuật để nâng cao trải nghiệm khách hàng.",
+      "Kỹ năng tư duy logic mạnh mẽ.",
+      "Cở mở, ham học hỏi và là người chơi đội nhóm.",
+      "Khả năng nói tiếng Anh tốt là một lợi thế.",
+      "Kiến thức về tiếng Nhật là một lợi thế."
+    ],
+    "benefits": [
+      "Cơ hội làm việc trong môi trường chuyên nghiệp, hiện đại và năng động. Thử thách bản thân với các dự án hấp dẫn, đủ lớn thách thức ở trong và ngoài nước.",
+      "Môi trường làm việc cởi mở và năng động, khuyến khích trao đổi ý tưởng, trao quyền, cho phép bạn làm việc và sáng tạo theo cách riêng của mình. Tài năng và thành tích của mỗi nhân viên được trân trọng, và nhân viên xuất sắc được khen thưởng hàng năm.",
+      "Cơ hội phát triển năng lực, hỗ trợ chứng chỉ chuyên môn phục vụ công việc. Một số chứng chỉ nâng cao sẽ được trang trải toàn bộ chi phí học tập và thi cử.",
+      "Nhận được đào tạo về kỹ năng kỹ thuật cũng như vận hành hệ thống bảo hiểm từ các chuyên gia hàng đầu trong công nghệ bảo hiểm.",
+      "Dự án có lĩnh vực hot-trend, liên tục cập nhật các công nghệ mới nhất",
+      "Làm việc trong môi trường quy trình chuyên nghiệp, với các chuyên gia công nghệ từ các quốc gia và khu vực khác nhau",
+      "Xem xét lương 1-2 lần/năm. Chính sách thưởng lương tháng 13. Thưởng lễ tết, 2/9, sinh nhật công ty,...",
+      "Chế độ nghỉ mát, team building.",
+      "Tham gia bảo hiểm xã hội đầy đủ theo quy định của Nhà nước",
+      "Chính sách thăm hỏi toàn diện cho nhân viên và người thân: sinh nhật, kết hôn, sinh con, ốm đau, v.v.",
+      "Các hoạt động thể thao và văn hóa đa dạng và phong phú: câu lạc bộ bóng đá, cờ, cầu lông, ...",
+      "Thời gian làm việc: 8h30 sáng đến 5h30 chiều Thứ Hai-Thứ Sáu"
+    ],
+    "location": "Số 2, Ngõ 4, Vọng Thị, Tây Hồ, Hà Nội",
+    "email": "contact@vaixgroup.com",
+    "salary": "Thỏa thuận"
+  },
+  "javascript-developer": {
+    "title": "Lập Trình Viên JavaScript",
+    "jobDescription": [
+      "Phát triển microservice backend theo yêu cầu của BA.",
+      "Thiết kế các giải pháp tích hợp microservice dựa trên kiến trúc microservice.",
+      "Xây dựng và tối ưu hóa các API và web service (SOAP/REST, gRPC, GraphQL).",
+      "Đảm bảo an ninh, khả năng mở rộng và hiệu suất trong các giải pháp tích hợp.",
+      "Viết tài liệu kỹ thuật và hướng dẫn sử dụng.",
+      "Cộng tác với nhóm DevOps để triển khai CI/CD."
+    ],
+    "requirements": [
+      "Từ 25 đến 35 tuổi.",
+      "Ưu tiên kinh nghiệm từ 1 năm trở lên với JavaScript, các kỹ năng sau là một điểm cộng:",
+      "Thành thạo JavaScript thuần.",
+      "Kiến thức về các framework ReactJS hoặc VueJS là một lợi thế.",
+      "Kinh nghiệm làm việc với Kintone là một lợi thế.",
+      "Kỹ năng lập trình tốt như phân tích và đưa ra giải pháp cho các vấn đề.",
+      "Khả năng nhanh chóng hiểu và nắm bắt luồng dự án cũng như mã của người khác.",
+      "Kỹ năng tư duy logic và lập trình mạnh mẽ.",
+      "Kỹ năng giao tiếp và thuyết trình xuất sắc.",
+      "Kỹ năng đọc/viết và giao tiếp tiếng Anh hoặc tiếng Nhật cơ bản là một lợi thế.",
+      "Ưu tiên ứng viên có kỹ năng đọc/viết tiếng Nhật hoặc kinh nghiệm làm việc với khách hàng Nhật Bản."
+    ],
+    "benefits": [
+      "Cơ hội làm việc trong môi trường chuyên nghiệp, hiện đại và năng động. Thử thách bản thân với các dự án hấp dẫn, đủ lớn thách thức ở trong và ngoài nước.",
+      "Môi trường làm việc cởi mở và năng động, khuyến khích trao đổi ý tưởng, trao quyền, cho phép bạn làm việc và sáng tạo theo cách riêng của mình. Tài năng và thành tích của mỗi nhân viên được trân trọng, và nhân viên xuất sắc được khen thưởng hàng năm.",
+      "Cơ hội phát triển năng lực, hỗ trợ chứng chỉ chuyên môn phục vụ công việc. Một số chứng chỉ nâng cao sẽ được trang trải toàn bộ chi phí học tập và thi cử.",
+      "Nhận được đào tạo về kỹ năng kỹ thuật cũng như vận hành hệ thống bảo hiểm từ các chuyên gia hàng đầu trong công nghệ bảo hiểm.",
+      "Dự án có lĩnh vực hot-trend, liên tục cập nhật các công nghệ mới nhất",
+      "Làm việc trong môi trường quy trình chuyên nghiệp, với các chuyên gia công nghệ từ các quốc gia và khu vực khác nhau",
+      "Xem xét lương 1-2 lần/năm. Chính sách thưởng lương tháng 13. Thưởng lễ tết, 2/9, sinh nhật công ty,...",
+      "Chế độ nghỉ mát, team building.",
+      "Tham gia bảo hiểm xã hội đầy đủ theo quy định của Nhà nước",
+      "Chính sách thăm hỏi toàn diện cho nhân viên và người thân: sinh nhật, kết hôn, sinh con, ốm đau, v.v.",
+      "Các hoạt động thể thao và văn hóa đa dạng và phong phú: câu lạc bộ bóng đá, cờ, cầu lông, ...",
+      "Thời gian làm việc: 8h30 sáng đến 5h30 chiều Thứ Hai-Thứ Sáu"
+    ],
+    "location": "Số 2, Ngõ 4, Vọng Thị, Tây Hồ, Hà Nội",
+    "email": "contact@vaixgroup.com",
+    "salary": "Thỏa thuận"
   }
 }

@@ -13,30 +13,25 @@ import type { LocaleParams } from '@/lib/types/i18n';
 const workSans = localFont({
   src: [
     {
-      path: "../fonts/work-sans-v24-latin-regular.woff2",
+      path: "../fonts/work-sans-v24-latin_latin-ext_vietnamese-regular.woff2",
       weight: "400",
       style: "normal",
     },
     {
-      path: "../fonts/work-sans-v24-latin-500.woff2",
+      path: "../fonts/work-sans-v24-latin_latin-ext_vietnamese-500.woff2",
       weight: "500",
       style: "normal",
     },
     {
-      path: "../fonts/work-sans-v24-latin-600.woff2",
+      path: "../fonts/work-sans-v24-latin_latin-ext_vietnamese-600.woff2",
       weight: "600",
       style: "normal",
     },
     {
-      path: "../fonts/work-sans-v24-latin-700.woff2",
+      path: "../fonts/work-sans-v24-latin_latin-ext_vietnamese-700.woff2",
       weight: "700",
       style: "normal",
-    },
-    {
-      path: "../fonts/work-sans-v24-latin-800.woff2",
-      weight: "800",
-      style: "normal",
-    },
+    }
   ],
   variable: "--font-work-sans",
   display: "swap",

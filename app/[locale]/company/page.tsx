@@ -31,14 +31,13 @@ export default async function CompanyPage({ params }: PageProps) {
   const t = messages.company || {};
 
   return (
-    <main className="space-y-12 pb-16">
+    <main className="space-y-12">
       <CompanyIntroSection title={t.intro?.title || "About Us"} />
       <AboutSection
         title={t.about?.title || ""}
         paragraph1={t.about?.paragraph1 || ""}
         paragraph2={t.about?.paragraph2 || ""}
       />
-      <Separator />
       <MessageCEOSection
         title={t.message?.title || ""}
         subtitle={t.message?.subtitle || ""}
@@ -49,15 +48,10 @@ export default async function CompanyPage({ params }: PageProps) {
         ceoName={t.message?.ceoName || ""}
         ceoTitle={t.message?.ceoTitle || ""}
       />
-      <Separator />
       <CorporateInfoSection translations={t.corporateInfo || {}} />
-      <Separator />
       <PhilosophySection translations={t.philosophy || {}} />
-      <Separator />
       <TieUpSection translations={t.tieUp || {}} />
-      <Separator />
       <ManagementBoardSection />
-      <Separator />
       <ContactSection />
     </main>
   );

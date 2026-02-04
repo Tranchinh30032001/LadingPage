@@ -1,5 +1,6 @@
 import * as React from "react"
 import { FadeIn, ScaleIn } from "@/components/ui/motion-wrapper"
+import Image from "next/image";
 
 
 interface MessageCEOSectionProps {
@@ -45,6 +46,14 @@ export function MessageCEOSection({
         {/* Right: CEO Image */}
         <ScaleIn className="flex flex-col items-center justify-center" delay={0.3}>
           <div className="relative w-full aspect-[3/4] max-w-sm rounded-lg overflow-hidden shadow-lg bg-gray-200 mb-4">
+            <Image
+              src="/images/company/CEO.jpg"
+              alt={ceoName}
+              fill
+              className="object-cover"
+              priority
+            />
+
             {/* Replace with actual CEO image */}
             {/* <Image
               src="/hero-image.png"
