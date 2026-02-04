@@ -1,7 +1,5 @@
 "use client";
 
-import Link from "next/link";
-import { Button } from "@/components/ui/button";
 import { FadeIn, StaggerContainer } from "@/components/ui/motion-wrapper";
 import { motion } from "framer-motion";
 
@@ -12,7 +10,7 @@ export function CoreCapabilities({ translations }: { translations: any }) {
   };
 
   return (
-    <section className="py-10 bg-white">
+    <section className="py-6 bg-white">
       <div className="container">
         <FadeIn>
           <div className="flex flex-col items-center text-center mb-16 gap-4">
@@ -30,9 +28,14 @@ export function CoreCapabilities({ translations }: { translations: any }) {
             <motion.div
               variants={cardVariants}
               key={cap.title}
-              className="bg-[#555555] rounded-lg p-8 flex flex-col items-center text-center shadow-lg"
+              className="bg-[#555555] rounded-xl p-6 pb-8 flex flex-col shadow-lg min-h-[200px] cursor-pointer transition-all duration-200"
+              whileHover={{
+                scale: 1.03,
+                y: -5,
+                boxShadow: "0 20px 40px rgba(0, 0, 0, 0.3)"
+              }}
             >
-              <h3 className="text-primary font-bold text-xl uppercase mb-8 min-h-[56px] flex items-center justify-center">
+              <h3 className="text-primary font-bold text-base uppercase mb-8 mt-2">
                 {cap.title}
               </h3>
               <ul className="text-white space-y-2 text-sm leading-relaxed text-left w-full pl-4 list-disc marker:text-white">
