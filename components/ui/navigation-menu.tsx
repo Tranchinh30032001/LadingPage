@@ -9,9 +9,11 @@ function NavigationMenu({
   className,
   children,
   viewport = true,
+  clickOnly = false,
   ...props
 }: React.ComponentProps<typeof NavigationMenuPrimitive.Root> & {
   viewport?: boolean
+  clickOnly?: boolean
 }) {
   return (
     <NavigationMenuPrimitive.Root
@@ -21,6 +23,10 @@ function NavigationMenu({
         "group/navigation-menu relative flex max-w-max flex-1 items-center justify-center",
         className
       )}
+      delayDuration={clickOnly ? 99999 : 200}
+      skipDelayDuration={clickOnly ? 99999 : 300}
+      onPointerMove={clickOnly ? (e) => e.preventDefault() : undefined}
+      onPointerLeave={clickOnly ? (e) => e.preventDefault() : undefined}
       {...props}
     >
       {children}

@@ -1,7 +1,7 @@
 "use client";
 
 import { BenefitCard } from "@/components/services/cards";
-import { ServiceIconCard } from "@/components/services/cards";
+import { ServiceHighlightCard } from "@/components/services/cards";
 import { FadeIn, ScaleIn } from "@/components/ui/motion-wrapper";
 import Image from "next/image";
 import { CTABannerService } from "../CTABannerService";
@@ -110,19 +110,12 @@ export function CadCamContent({ whyVaix, ourServices, toolsAndSoftwares: tools }
         <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4 mt-12">
           {ourServices.items.map((item, index) => (
             <FadeIn key={item.title} direction="up" delay={index * 0.08}>
-              <div className="flex flex-col h-full">
-                <ServiceIconCard
-                  title={item.title}
-                  icon={serviceIconMap[item.title] || "/images/services/cad-cam/cad-design.png"}
-                  iconAlt={item.title}
-                  className="mb-6"
-                />
-
-                {/* Description below the card */}
-                <p className="text-sm text-muted-foreground leading-relaxed">
-                  {item.description}
-                </p>
-              </div>
+              <ServiceHighlightCard
+                title={item.title}
+                description={item.description}
+                icon={serviceIconMap[item.title] || "/images/services/cad-cam/cad-design.png"}
+                iconAlt={item.title}
+              />
             </FadeIn>
           ))}
         </div>

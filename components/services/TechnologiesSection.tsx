@@ -38,28 +38,30 @@ const TechnologiesSection: React.FC<TechnologiesSectionProps> = ({
         </p>
       </FadeIn>
 
-      <div className="space-y-2">
+      <div className="space-y-4">
         {technologies.map((tech, index) => (
-          <div key={tech.category} className="flex flex-col md:flex-row gap-3">
+          <div key={tech.category} className="grid grid-cols-[200px_1fr] gap-6 items-start">
             {/* Category Label with Green Bar */}
-            <div className="flex items-center gap-4 w-full md:w-16">
-              <div className="w-2 h-16 bg-primary rounded-full" />
-              <p className="text-base font-medium text-foreground">{tech.category}</p>
+            <div className="flex items-center gap-4">
+              <div className="w-2 h-full min-h-[80px] bg-primary rounded-full" />
+              <div className="bg-gray-100 px-6 py-3 rounded-md">
+                <p className="text-base font-medium text-foreground">{tech.category}</p>
+              </div>
             </div>
 
-            {/* Technology Grid */}
-            <div className="flex-1 flex flex-wrap gap-2">
+            {/* Technology Grid - Fixed 7 columns */}
+            <div className="grid grid-cols-7 gap-3">
               {tech.items.map((item, itemIndex) => (
                 <div 
                   key={item.name} 
-                  className="w-20 h-20 bg-gray-50 border border-gray-200 rounded-md p-1.5 flex items-center justify-center hover:shadow-md transition-shadow"
+                  className="aspect-square bg-gray-50 border border-gray-200 rounded-lg p-2 flex items-center justify-center hover:shadow-md transition-shadow"
                 >
                   <Image
                     src={item.logo}
                     alt={item.name}
-                    width={60}
-                    height={60}
-                    className="object-contain"
+                    width={50}
+                    height={50}
+                    className="object-contain w-full h-full"
                   />
                 </div>
               ))}
@@ -68,7 +70,7 @@ const TechnologiesSection: React.FC<TechnologiesSectionProps> = ({
               {Array.from({ length: Math.max(0, minBoxes - tech.items.length) }).map((_, i) => (
                 <div 
                   key={`empty-${i}`} 
-                  className="w-20 h-20 min-w-[4rem] min-h-[4rem] bg-gray-50 border border-gray-200 rounded-md opacity-30"
+                  className="aspect-square bg-gray-50 border border-gray-200 rounded-lg opacity-30"
                 />
               ))}
             </div>

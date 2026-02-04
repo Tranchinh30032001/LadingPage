@@ -6,10 +6,11 @@ import { motion } from "@/components/ui/motion-wrapper";
 
 interface ServiceHighlightCardProps {
   title: string;
-  description: string;
+  description: string | string[];
   icon?: string;
   iconAlt?: string;
   accentColor?: string;
+  showBullets?: boolean;
   className?: string;
   iconClassName?: string;
   titleClassName?: string;
@@ -25,16 +26,25 @@ export function ServiceHighlightCard({
   icon,
   iconAlt,
   accentColor = "bg-primary",
+  showBullets = false,
   className,
   iconClassName,
   titleClassName,
   descriptionClassName
 }: ServiceHighlightCardProps) {
+  // Check if description exists and is not empty
+  const hasDescription = description && (
+    Array.isArray(description) 
+      ? description.length > 0 
+      : description.trim().length > 0
+  );
+  
   return (
     <motion.div
       className={cn(
-        "flex flex-col items-center rounded-lg border border-border bg-card h-full transition-shadow relative pt-16",
-        "hover:shadow-lg pb-8", 
+        "flex flex-col items-center border border-border bg-card h-full transition-shadow relative pt-16",
+        "hover:shadow-lg",
+        hasDescription ? "rounded-lg pb-8" : "rounded-t-lg pb-8 border-b-0", 
         className
       )}
       whileHover={{
@@ -64,10 +74,32 @@ export function ServiceHighlightCard({
           {title}
         </h4>
 
-        {/* Description */}
-        <p className={cn("text-sm text-muted-foreground leading-relaxed", descriptionClassName)}>
-          {description}
-        </p>
+        {/* Description - conditional rendering based on showBullets */}
+        {hasDescription && (
+          <>
+            {showBullets ? (
+              <ul className={cn("text-sm text-muted-foreground leading-relaxed text-left w-full space-y-2 list-none", descriptionClassName)}>
+                {Array.isArray(description) ? (
+                  description.map((item, index) => (
+                    <li key={index} className="flex items-start">
+                      <span className="mr-2 mt-0.5">•</span>
+                      <span>{item}</span>
+                    </li>
+                  ))
+                ) : (
+                  <li className="flex items-start">
+                    <span className="mr-2 mt-0.5">•</span>
+                    <span>{description}</span>
+                  </li>
+                )}
+              </ul>
+            ) : (
+              <p className={cn("text-sm text-muted-foreground leading-relaxed", descriptionClassName)}>
+                {Array.isArray(description) ? description.join('. ') : description}
+              </p>
+            )}
+          </>
+        )}
       </div>
     </motion.div>
   );
