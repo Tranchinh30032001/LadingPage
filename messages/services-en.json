@@ -1,5 +1,10 @@
 {
   "cta": "Contact us",
+  "ctaBanner": {
+    "title": "Have an idea or request for price estimation?",
+    "subtitle": "Discuss with us now!",
+    "button": "Let's talk"
+  },
   "common": {
     "technologies": {
       "title": "Technologies",

@@ -1,5 +1,10 @@
 {
   "cta": "お問い合わせ",
+  "ctaBanner": {
+    "title": "アイデアや見積もりのご依頼がありますか？",
+    "subtitle": "今すぐ私たちと話し合いましょう！",
+    "button": "お問い合わせ"
+  },
   "common": {
     "technologies": {
       "title": "テクノロジー",

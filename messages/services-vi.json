@@ -1,5 +1,10 @@
 {
   "cta": "Liên hệ với chúng tôi",
+  "ctaBanner": {
+    "title": "Bạn có ý tưởng hoặc yêu cầu báo giá?",
+    "subtitle": "Thảo luận với chúng tôi ngay!",
+    "button": "Liên hệ ngay"
+  },
   "common": {
     "technologies": {
       "title": "Công Nghệ",

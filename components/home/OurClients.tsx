@@ -41,7 +41,7 @@ function InfiniteRow({ items, direction = "left", duration = 25 }: InfiniteRowPr
   return (
     <div className="relative w-full overflow-hidden">
       <motion.div
-        className="flex gap-8 md:gap-12"
+        className="flex gap-4 sm:gap-6 md:gap-12"
         animate={{ x: animateX }}
         transition={{
           x: {
@@ -55,7 +55,7 @@ function InfiniteRow({ items, direction = "left", duration = 25 }: InfiniteRowPr
         {duplicatedItems.map((client, index) => (
           <motion.div
             key={`${client.name}-${index}`}
-            className="flex-shrink-0 w-[180px] md:w-[220px] h-20 flex items-center justify-center p-4"
+            className="flex-shrink-0 w-[140px] sm:w-[160px] md:w-[220px] h-16 sm:h-18 md:h-20 flex items-center justify-center p-2 sm:p-3 md:p-4"
             whileHover={{ scale: 1.1 }}
           >
             <Image
@@ -63,7 +63,7 @@ function InfiniteRow({ items, direction = "left", duration = 25 }: InfiniteRowPr
               alt={`${client.name} logo`}
               width={client.width}
               height={client.height}
-              className="max-h-14 w-auto object-contain"
+              className="max-h-10 sm:max-h-12 md:max-h-14 w-auto object-contain"
             />
           </motion.div>
         ))}
@@ -74,7 +74,7 @@ function InfiniteRow({ items, direction = "left", duration = 25 }: InfiniteRowPr
 
 export function OurClients({ translations }: { translations: any }) {
   return (
-    <section className="py-10 bg-white overflow-hidden">
+    <section className="py-6 sm:py-8 md:py-10 bg-white overflow-hidden">
       <div className="container">
         <FadeIn>
           <div className="flex flex-col items-center text-center mb-12 gap-4">
@@ -88,7 +88,7 @@ export function OurClients({ translations }: { translations: any }) {
         </FadeIn>
 
         {/* 3 Row Infinite Carousel */}
-        <div className="space-y-8">
+        <div className="space-y-4 sm:space-y-6 md:space-y-8">
           <InfiniteRow items={row1} direction="left" duration={25} />
           <InfiniteRow items={row2} direction="right" duration={20} />
           <InfiniteRow items={row3} direction="left" duration={30} />
